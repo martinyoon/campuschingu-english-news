@@ -6609,6 +6609,11 @@
      "text": "nchez's",
      "meaning": "산체스의",
      "level": 0
+    },
+    {
+     "text": "illegitimate",
+     "meaning": "불법적인",
+     "level": 3
     }
    ],
    "views": [
@@ -7639,6 +7644,11 @@
      "text": "production",
      "meaning": "생산",
      "level": 2
+    },
+    {
+     "text": "illegitimate",
+     "meaning": "불법적인",
+     "level": 3
     }
    ],
    "views": [
@@ -18321,6 +18331,11 @@
      "text": "cap",
      "meaning": "상한",
      "level": 2
+    },
+    {
+     "text": "telemedicine",
+     "meaning": "원격 진료",
+     "level": 3
     }
    ],
    "views": [
@@ -20123,6 +20138,11 @@
     {
      "text": "flexible",
      "meaning": "유연한",
+     "level": 3
+    },
+    {
+     "text": "slate",
+     "meaning": "(활동) 일정",
      "level": 3
     }
    ],
@@ -24059,6 +24079,11 @@
      "text": "wealthy",
      "meaning": "부유한",
      "level": 2
+    },
+    {
+     "text": "paralysed",
+     "meaning": "마비된",
+     "level": 3
     }
    ],
    "views": [
@@ -44579,6 +44604,11 @@
      "text": "assessment",
      "meaning": "평가",
      "level": 1
+    },
+    {
+     "text": "disorient",
+     "meaning": "방향 감각을 잃게 하다",
+     "level": 3
     }
    ],
    "views": [
@@ -49443,6 +49473,11 @@
      "text": "Robbie Butler",
      "meaning": "로비 버틀러(북아일랜드 보건장관)",
      "level": 0
+    },
+    {
+     "text": "restoration",
+     "meaning": "(근무 조건의) 복원",
+     "level": 3
     }
    ],
    "views": [
@@ -51116,6 +51151,11 @@
      "text": "appointment",
      "meaning": "임명",
      "level": 2
+    },
+    {
+     "text": "unpublished",
+     "meaning": "공개되지 않은",
+     "level": 3
     }
    ],
    "views": [
@@ -52481,6 +52521,11 @@
     {
      "text": "dark matter halo",
      "meaning": "암흑물질 헤일로",
+     "level": 4
+    },
+    {
+     "text": "microlensing",
+     "meaning": "미세 중력 렌즈 효과",
      "level": 4
     }
    ],
@@ -56505,6 +56550,11 @@
      "text": "proposed",
      "meaning": "제안했다",
      "level": 2
+    },
+    {
+     "text": "unpublished",
+     "meaning": "발표되지 않은",
+     "level": 3
     }
    ],
    "key": "2026-11-30-am-87"
@@ -61409,6 +61459,11 @@
      "text": "vulnerable",
      "meaning": "연약한",
      "level": 3
+    },
+    {
+     "text": "installment",
+     "meaning": "(시리즈의) 편",
+     "level": 3
     }
    ],
    "views": [
@@ -65022,6 +65077,11 @@
     {
      "text": "assurances",
      "meaning": "안심시키는 말",
+     "level": 3
+    },
+    {
+     "text": "restoration",
+     "meaning": "(지원 확대의) 회복",
      "level": 3
     }
    ],
@@ -68647,6 +68707,11 @@
      "text": "exporters",
      "meaning": "수출 기업",
      "level": 2
+    },
+    {
+     "text": "outstrips",
+     "meaning": "웃돌다",
+     "level": 3
     }
    ],
    "views": [
@@ -71829,6 +71894,11 @@
      "text": "ge",
      "meaning": "알푀게(Alpöge)의 끝부분",
      "level": 0
+    },
+    {
+     "text": "manuscript",
+     "meaning": "(논문) 원고",
+     "level": 3
     }
    ],
    "views": [
@@ -73575,6 +73645,11 @@
      "text": "old-age poverty",
      "meaning": "노년 빈곤",
      "level": 2
+    },
+    {
+     "text": "mismatch",
+     "meaning": "불일치",
+     "level": 3
     }
    ],
    "views": [
@@ -75003,6 +75078,11 @@
     {
      "text": "capabilities",
      "meaning": "능력",
+     "level": 2
+    },
+    {
+     "text": "wildly",
+     "meaning": "크게, 극단적으로",
      "level": 2
     }
    ],
@@ -82716,6 +82796,21 @@
      "text": "outdoor",
      "meaning": "야외의",
      "level": 2
+    },
+    {
+     "text": "sensory",
+     "meaning": "감각의",
+     "level": 3
+    },
+    {
+     "text": "velocity",
+     "meaning": "속도",
+     "level": 3
+    },
+    {
+     "text": "vibrations",
+     "meaning": "진동",
+     "level": 3
     }
    ],
    "views": [
@@ -83410,6 +83505,11 @@
     {
      "text": "benchmarking",
      "meaning": "성능 비교 평가",
+     "level": 3
+    },
+    {
+     "text": "workings",
+     "meaning": "내부 작동 방식",
      "level": 3
     }
    ],
@@ -84109,6 +84209,16 @@
      "text": "predict",
      "meaning": "예측하다",
      "level": 2
+    },
+    {
+     "text": "chimney",
+     "meaning": "굴뚝",
+     "level": 2
+    },
+    {
+     "text": "incorrect",
+     "meaning": "잘못된",
+     "level": 2
     }
    ],
    "views": [
@@ -84630,6 +84740,16 @@
      "text": "performance",
      "meaning": "성능(수행 능력)",
      "level": 2
+    },
+    {
+     "text": "workings",
+     "meaning": "작동 방식",
+     "level": 3
+    },
+    {
+     "text": "sensory",
+     "meaning": "감각의",
+     "level": 3
     }
    ],
    "views": [
@@ -86298,6 +86418,11 @@
      "text": "partnerships",
      "meaning": "협력 관계",
      "level": 3
+    },
+    {
+     "text": "preference",
+     "meaning": "선호",
+     "level": 2
     }
    ],
    "views": [
@@ -86830,6 +86955,11 @@
      "text": "summary",
      "meaning": "요약 정리 기사",
      "level": 2
+    },
+    {
+     "text": "vigilance",
+     "meaning": "경계 태세",
+     "level": 3
     }
    ],
    "views": [
@@ -88830,6 +88960,11 @@
      "text": "AI trade",
      "meaning": "AI 관련주 투자",
      "level": 3
+    },
+    {
+     "text": "wildly",
+     "meaning": "크게 요동치며",
+     "level": 2
     }
    ],
    "views": [
@@ -90150,6 +90285,16 @@
     {
      "text": "doses",
      "meaning": "용량",
+     "level": 3
+    },
+    {
+     "text": "editable",
+     "meaning": "편집할 수 있는",
+     "level": 3
+    },
+    {
+     "text": "ambiguous",
+     "meaning": "모호한",
      "level": 3
     }
    ],
@@ -92074,6 +92219,11 @@
      "text": "explicitly",
      "meaning": "분명하게",
      "level": 3
+    },
+    {
+     "text": "node",
+     "meaning": "(신경망의) 노드",
+     "level": 3
     }
    ],
    "views": [
@@ -92722,6 +92872,11 @@
      "text": "higher-performing",
      "meaning": "성능이 더 좋은",
      "level": 1
+    },
+    {
+     "text": "manufacturability",
+     "meaning": "제조 가능성",
+     "level": 4
     }
    ],
    "views": [
@@ -94266,6 +94421,11 @@
      "text": "broader",
      "meaning": "더 넓은",
      "level": 1
+    },
+    {
+     "text": "predictive",
+     "meaning": "예측의",
+     "level": 3
     }
    ],
    "desk": "ai"
@@ -102507,6 +102667,11 @@
      "text": "profitable",
      "meaning": "이익을 내는",
      "level": 2
+    },
+    {
+     "text": "wildly",
+     "meaning": "크게 요동치며",
+     "level": 2
     }
    ],
    "views": [
@@ -104114,6 +104279,11 @@
      "text": "reopens",
      "meaning": "다시 열다",
      "level": 1
+    },
+    {
+     "text": "wildly",
+     "meaning": "크게 요동친",
+     "level": 2
     }
    ],
    "views": [
@@ -104584,6 +104754,11 @@
      "text": "Netherlands",
      "meaning": "네덜란드",
      "level": 0
+    },
+    {
+     "text": "queer",
+     "meaning": "성소수자(퀴어)",
+     "level": 3
     }
    ],
    "views": [
