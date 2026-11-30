@@ -1,0 +1,2563 @@
+{
+ "edition": "2026-11-30-pm",
+ "publishedAt": "2026-11-30T18:22:42+09:00",
+ "issues": [
+  {
+   "key": "2026-11-30-pm-1",
+   "topic": "경제",
+   "title": "Financial Sector Begins Paying 10.76 Trillion Won Into Market Stabilization Fund as KOSPI Surges 6.2%",
+   "titleKo": "금융권, 증안펀드 10.76조원 납입 시작…코스피 6.2% 급등",
+   "summary": "Financial institutions began paying in the 10.76 trillion won they had pledged to the Securities Market Stabilization Fund on Nov. 30, and authorities decided to enlarge the fund as well. The KOSPI jumped 6.21 percent that day to close at 5,221.17.",
+   "why": "Sharp swings in the stock market can affect the assets of college students who invest in shares, so it is worth knowing how policy is moving.",
+   "paragraphs": [
+    {
+     "en": "The Financial Services Commission held an emergency meeting on Nov. 30 to check on market stability in the financial sector. It decided to enlarge the Securities Market Stabilization Fund, commonly called the stabilization fund. On the same day, financial firms began the process of paying in the 10.76 trillion won in capital they had previously pledged.",
+     "ko": "금융위원회가 30일 금융권 시장안정 긴급 점검회의를 열었어요. 증권시장안정펀드, 이른바 증안펀드의 규모를 더 늘리기로 했어요. 같은 날 금융회사들은 기존에 약정한 출자금 10조7600억원을 내는 절차에 들어갔어요.",
+     "sents": [
+      {
+       "en": "The Financial Services Commission held an emergency meeting on Nov. 30 to check on market stability in the financial sector.",
+       "ko": "금융위원회가 30일 금융권 시장안정 긴급 점검회의를 열었어요."
+      },
+      {
+       "en": "It decided to enlarge the Securities Market Stabilization Fund, commonly called the stabilization fund.",
+       "ko": "증권시장안정펀드, 이른바 증안펀드의 규모를 더 늘리기로 했어요."
+      },
+      {
+       "en": "On the same day, financial firms began the process of paying in the 10.76 trillion won in capital they had previously pledged.",
+       "ko": "같은 날 금융회사들은 기존에 약정한 출자금 10조7600억원을 내는 절차에 들어갔어요."
+      }
+     ]
+    },
+    {
+     "en": "The fund was set at a size in the 10-trillion-won range in 2020, when COVID-19 left the market unsettled. If it is actually activated, it would be the first time since the 2008 global financial crisis, 18 years ago, reports say. The size of the increase has not been decided, and a plan to raise the fund to the 20-trillion-won range is under discussion.",
+     "ko": "증안펀드는 2020년 코로나19로 시장이 불안했을 때 정해진 10조원대 규모예요. 실제로 가동되면 2008년 글로벌 금융위기 이후 18년 만이라고 해요. 증액 규모는 아직 확정되지 않았고, 20조원대로 키우는 방안이 거론돼요.",
+     "sents": [
+      {
+       "en": "The fund was set at a size in the 10-trillion-won range in 2020, when COVID-19 left the market unsettled.",
+       "ko": "증안펀드는 2020년 코로나19로 시장이 불안했을 때 정해진 10조원대 규모예요."
+      },
+      {
+       "en": "If it is actually activated, it would be the first time since the 2008 global financial crisis, 18 years ago, reports say.",
+       "ko": "실제로 가동되면 2008년 글로벌 금융위기 이후 18년 만이라고 해요."
+      },
+      {
+       "en": "The size of the increase has not been decided, and a plan to raise the fund to the 20-trillion-won range is under discussion.",
+       "ko": "증액 규모는 아직 확정되지 않았고, 20조원대로 키우는 방안이 거론돼요."
+      }
+     ]
+    },
+    {
+     "en": "The KOSPI rose 305.49 points from the previous trading day to close at 5,221.17, regaining the 5,000 level for the first time in five trading days. A buy-side sidecar was triggered that day, and SK Hynix gained 11.44 percent while Samsung Electronics rose 7.04 percent. Foreign investors made net purchases of 2.8791 trillion won worth of shares on the day.",
+     "ko": "코스피는 전 거래일보다 305.49포인트 올라 5221.17로 마감했고, 5거래일 만에 5000선을 되찾았어요. 이날 매수 사이드카가 발동됐고, SK하이닉스는 11.44%, 삼성전자는 7.04% 올랐어요. 외국인은 2조8791억원어치를 순매수했어요.",
+     "sents": [
+      {
+       "en": "The KOSPI rose 305.49 points from the previous trading day to close at 5,221.17, regaining the 5,000 level for the first time in five trading days.",
+       "ko": "코스피는 전 거래일보다 305.49포인트 올라 5221.17로 마감했고, 5거래일 만에 5000선을 되찾았어요."
+      },
+      {
+       "en": "A buy-side sidecar was triggered that day, and SK Hynix gained 11.44 percent while Samsung Electronics rose 7.04 percent.",
+       "ko": "이날 매수 사이드카가 발동됐고, SK하이닉스는 11.44%, 삼성전자는 7.04% 올랐어요."
+      },
+      {
+       "en": "Foreign investors made net purchases of 2.8791 trillion won worth of shares on the day.",
+       "ko": "외국인은 2조8791억원어치를 순매수했어요."
+      }
+     ]
+    },
+    {
+     "en": "Assessments are mixed, and one brokerage researcher said that once an execution plan becomes concrete, supply-and-demand worries over large semiconductor stocks could ease. Another researcher said that even a 20 trillion won fund would equal only 0.46 percent of total market capitalization. The researcher added that this is not enough to raise the index directly.",
+     "ko": "평가는 엇갈려요. 한 증권사 연구원은 집행 방안이 구체화되면 반도체 대형주의 수급 불안이 줄 수 있다고 봤어요. 다른 연구원은 20조원으로 늘어도 시가총액의 0.46% 수준이라고 말했어요. 그래서 지수를 직접 끌어올릴 힘은 크지 않다고 했어요.",
+     "sents": [
+      {
+       "en": "Assessments are mixed, and one brokerage researcher said that once an execution plan becomes concrete, supply-and-demand worries over large semiconductor stocks could ease.",
+       "ko": "평가는 엇갈려요. 한 증권사 연구원은 집행 방안이 구체화되면 반도체 대형주의 수급 불안이 줄 수 있다고 봤어요."
+      },
+      {
+       "en": "Another researcher said that even a 20 trillion won fund would equal only 0.46 percent of total market capitalization.",
+       "ko": "다른 연구원은 20조원으로 늘어도 시가총액의 0.46% 수준이라고 말했어요."
+      },
+      {
+       "en": "The researcher added that this is not enough to raise the index directly.",
+       "ko": "그래서 지수를 직접 끌어올릴 힘은 크지 않다고 했어요."
+      }
+     ]
+    },
+    {
+     "en": "Paying in the money does not automatically mean the fund will start buying stocks. Whether to buy, and when and how much, will be decided by an investment management committee made up of private-sector experts and others, based on market conditions.",
+     "ko": "납입이 곧 주식 매입은 아니에요. 실제로 사들일지, 언제 얼마나 살지는 민간 전문가 등으로 꾸려진 투자관리위원회가 시장 상황을 보고 정해요.",
+     "sents": [
+      {
+       "en": "Paying in the money does not automatically mean the fund will start buying stocks.",
+       "ko": "납입이 곧 주식 매입은 아니에요."
+      },
+      {
+       "en": "Whether to buy, and when and how much, will be decided by an investment management committee made up of private-sector experts and others, based on market conditions.",
+       "ko": "실제로 사들일지, 언제 얼마나 살지는 민간 전문가 등으로 꾸려진 투자관리위원회가 시장 상황을 보고 정해요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "emergency meeting",
+     "meaning": "긴급 점검회의",
+     "level": 2
+    },
+    {
+     "text": "market stability",
+     "meaning": "시장 안정",
+     "level": 2
+    },
+    {
+     "text": "enlarge",
+     "meaning": "규모를 늘리다",
+     "level": 2
+    },
+    {
+     "text": "pledged",
+     "meaning": "출자하기로 약정한",
+     "level": 3
+    },
+    {
+     "text": "unsettled",
+     "meaning": "불안정한",
+     "level": 3
+    },
+    {
+     "text": "global financial crisis",
+     "meaning": "글로벌 금융위기",
+     "level": 2
+    },
+    {
+     "text": "trading day",
+     "meaning": "거래일",
+     "level": 2
+    },
+    {
+     "text": "sidecar",
+     "meaning": "사이드카(프로그램 매매 일시 정지)",
+     "level": 3
+    },
+    {
+     "text": "net purchases",
+     "meaning": "순매수",
+     "level": 3
+    },
+    {
+     "text": "execution plan",
+     "meaning": "집행 방안",
+     "level": 3
+    },
+    {
+     "text": "supply-and-demand",
+     "meaning": "수급",
+     "level": 3
+    },
+    {
+     "text": "market capitalization",
+     "meaning": "시가총액",
+     "level": 3
+    },
+    {
+     "text": "index",
+     "meaning": "(주가)지수",
+     "level": 2
+    },
+    {
+     "text": "brokerage",
+     "meaning": "증권사",
+     "level": 3
+    },
+    {
+     "text": "investment management committee",
+     "meaning": "투자관리위원회",
+     "level": 3
+    },
+    {
+     "text": "semiconductor",
+     "meaning": "반도체",
+     "level": 2
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Skyline_of_Yeouido%2C_a_prominent_finance_district_in_Seoul.jpg/1280px-Skyline_of_Yeouido%2C_a_prominent_finance_district_in_Seoul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Yeouido,_a_prominent_finance_district_in_Seoul.jpg",
+    "author": "S h y numis",
+    "license": "CC BY 4.0"
+   },
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "증안펀드 확대 시동…증액 규모·공적자금 투입 여부 주목",
+     "url": "https://www.yna.co.kr/view/AKR20261130146200002",
+     "publishedAt": "2026-11-30T17:00:22+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "10조 납입 시작한 증안펀드는 코스피를 구할 수 있을까···SK하이닉스 11% 급등",
+     "url": "https://www.khan.co.kr/article/202611301648001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-11-30T16:48:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "증안펀드 규모 확대…오늘부터 자금 납입",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870371",
+     "publishedAt": "2026-11-30T17:14:00+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "코스피, 6.21% 급등해 5200선 회복…코스닥도 3.89% 상승",
+     "url": "https://www.mk.co.kr/news/stock/12221773",
+     "publishedAt": "2026-12-01T01:02:38+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "증안펀드 규모 확대한다…코스피 6%대 급등에 5천피 회복",
+     "url": "https://www.hankyung.com/article/202611309420i",
+     "publishedAt": "2026-11-30T16:03:04+09:00"
+    },
+    {
+     "name": "조선일보",
+     "title": "코스피 5200선 회복... 삼전 7%·하이닉스 11% 폭등",
+     "url": "https://www.chosun.com/economy/money/2026/11/30/7UJ3GDZUSFGGTELFR6XNUZZYDM/",
+     "publishedAt": "2026-11-30T15:34:31+09:00"
+    },
+    {
+     "name": "한겨레",
+     "title": "코스피 6.2% 급등…‘증안펀드’ 기대감 덕?",
+     "url": "https://www.hani.co.kr/arti/economy/finance/1289782.html"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261130137800008",
+     "publishedAt": "2026-11-30T16:16:37+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-2",
+   "topic": "교육·대학",
+   "title": "Ban on Retaking CSAT After Serious Cheating Would Grow From One Year to 10 as Bill Clears Subcommittee",
+   "titleKo": "수능 부정행위 응시 자격 정지 1년에서 10년으로, 법안 소위 통과",
+   "summary": "A National Assembly Education Committee subcommittee approved a Higher Education Act amendment on Nov. 30, extending the eligibility ban for serious CSAT cheating from one year to 10. Obtaining information with AI is also covered.",
+   "why": "Both students preparing for the CSAT or university-specific exams and incoming freshmen could see exam rules change significantly, so it is good to know the details accurately.",
+   "paragraphs": [
+    {
+     "en": "The Second Bill Review Subcommittee of the National Assembly's Education Committee approved an amendment to the Higher Education Act on Nov. 30. Under the bill, serious cheating on the College Scholastic Ability Test, or CSAT, would void the exam. The offender's eligibility would be suspended for 10 years, starting from the year after the exam was taken. At present, the suspension is one year.",
+     "ko": "국회 교육위원회 제2차 법안심사소위원회가 30일 고등교육법 개정안을 의결했어요. 중대한 수능 부정행위를 하면 시험을 무효로 하는 내용이에요. 시험을 치른 해의 다음 해부터 10년 동안 응시 자격을 정지해요. 지금은 1년이에요.",
+     "sents": [
+      {
+       "en": "The Second Bill Review Subcommittee of the National Assembly's Education Committee approved an amendment to the Higher Education Act on Nov. 30.",
+       "ko": "국회 교육위원회 제2차 법안심사소위원회가 30일 고등교육법 개정안을 의결했어요."
+      },
+      {
+       "en": "Under the bill, serious cheating on the College Scholastic Ability Test, or CSAT, would void the exam.",
+       "ko": "중대한 수능 부정행위를 하면 시험을 무효로 하는 내용이에요."
+      },
+      {
+       "en": "The offender's eligibility would be suspended for 10 years, starting from the year after the exam was taken.",
+       "ko": "시험을 치른 해의 다음 해부터 10년 동안 응시 자격을 정지해요."
+      },
+      {
+       "en": "At present, the suspension is one year.",
+       "ko": "지금은 1년이에요."
+      }
+     ]
+    },
+    {
+     "en": "The 10-year ban would apply to photographing or transmitting questions or answers, or exchanging information, with electronic or communication devices during the exam. It would also cover obtaining answer information through AI, taking the exam for someone else, leaking questions, and using leaked questions. Merely carrying a communication device without using it would bring a voided exam and a one-year suspension. Minor violations, such as not following a proctor's instructions, would void only that exam.",
+     "ko": "10년 제한 대상은 시험 중 전자·통신기기로 문제나 답안을 촬영·전송하거나 정보를 주고받는 행위예요. AI로 답안 정보를 얻는 행위, 대리 시험, 문제 유출과 유출 문제의 이용 등도 해당돼요. 통신기기를 쓰지 않고 갖고만 있었다면 시험 무효와 1년 정지예요. 감독관 지시를 따르지 않는 정도의 경미한 행위는 해당 시험만 무효로 해요.",
+     "sents": [
+      {
+       "en": "The 10-year ban would apply to photographing or transmitting questions or answers, or exchanging information, with electronic or communication devices during the exam.",
+       "ko": "10년 제한 대상은 시험 중 전자·통신기기로 문제나 답안을 촬영·전송하거나 정보를 주고받는 행위예요."
+      },
+      {
+       "en": "It would also cover obtaining answer information through AI, taking the exam for someone else, leaking questions, and using leaked questions.",
+       "ko": "AI로 답안 정보를 얻는 행위, 대리 시험, 문제 유출과 유출 문제의 이용 등도 해당돼요."
+      },
+      {
+       "en": "Merely carrying a communication device without using it would bring a voided exam and a one-year suspension.",
+       "ko": "통신기기를 쓰지 않고 갖고만 있었다면 시험 무효와 1년 정지예요."
+      },
+      {
+       "en": "Minor violations, such as not following a proctor's instructions, would void only that exam.",
+       "ko": "감독관 지시를 따르지 않는 정도의 경미한 행위는 해당 시험만 무효로 해요."
+      }
+     ]
+    },
+    {
+     "en": "The same standard would apply equally to the entrance exams that individual universities administer. The bill also adds a new provision to support proctors with legal counseling and litigation representation if they face complaints, criminal accusations or lawsuits. That support would not apply to proctors who acted intentionally or with gross negligence.",
+     "ko": "이 기준은 대학별 입학전형 시험에도 똑같이 적용돼요. 또 감독관이 민원, 고소·고발, 소송을 당하면 법률 상담과 소송 대리 등을 지원하도록 하는 규정도 새로 들어갔어요. 감독관에게 고의나 중대한 과실이 있으면 제외돼요.",
+     "sents": [
+      {
+       "en": "The same standard would apply equally to the entrance exams that individual universities administer.",
+       "ko": "이 기준은 대학별 입학전형 시험에도 똑같이 적용돼요."
+      },
+      {
+       "en": "The bill also adds a new provision to support proctors with legal counseling and litigation representation if they face complaints, criminal accusations or lawsuits.",
+       "ko": "또 감독관이 민원, 고소·고발, 소송을 당하면 법률 상담과 소송 대리 등을 지원하도록 하는 규정도 새로 들어갔어요."
+      },
+      {
+       "en": "That support would not apply to proctors who acted intentionally or with gross negligence.",
+       "ko": "감독관에게 고의나 중대한 과실이 있으면 제외돼요."
+      }
+     ]
+    },
+    {
+     "en": "The background is growing concern over cheating with AI ahead of this year's CSAT. Several bills to lengthen the eligibility ban have been introduced, and the government said in its additional measures on the 17th that it would push for a 10-year limit.",
+     "ko": "배경에는 올해 수능을 앞두고 AI를 이용한 부정행위 우려가 커진 일이 있어요. 응시 제한을 늘리는 법안이 여러 건 발의됐고, 정부도 지난 17일 추가 대책에서 10년 제한을 추진하겠다고 밝혔어요.",
+     "sents": [
+      {
+       "en": "The background is growing concern over cheating with AI ahead of this year's CSAT.",
+       "ko": "배경에는 올해 수능을 앞두고 AI를 이용한 부정행위 우려가 커진 일이 있어요."
+      },
+      {
+       "en": "Several bills to lengthen the eligibility ban have been introduced, and the government said in its additional measures on the 17th that it would push for a 10-year limit.",
+       "ko": "응시 제한을 늘리는 법안이 여러 건 발의됐고, 정부도 지난 17일 추가 대책에서 10년 제한을 추진하겠다고 밝혔어요."
+      }
+     ]
+    },
+    {
+     "en": "The bill includes partial retroactive application, intended to apply the new rules starting with those caught after the CSAT held on the 19th. However, the Legislation and Judiciary Committee will further examine whether the retroactive part fits the legal system and wording.",
+     "ko": "지난 19일 시행된 수능 이후 적발된 사람부터 새 규정을 적용하자는 취지로, 일부 소급 적용이 담겼어요. 다만 소급 부분은 법 체계와 문구가 맞는지 법제사법위원회가 더 살펴보기로 했어요.",
+     "sents": [
+      {
+       "en": "The bill includes partial retroactive application, intended to apply the new rules starting with those caught after the CSAT held on the 19th.",
+       "ko": "지난 19일 시행된 수능 이후 적발된 사람부터 새 규정을 적용하자는 취지로, 일부 소급 적용이 담겼어요."
+      },
+      {
+       "en": "However, the Legislation and Judiciary Committee will further examine whether the retroactive part fits the legal system and wording.",
+       "ko": "다만 소급 부분은 법 체계와 문구가 맞는지 법제사법위원회가 더 살펴보기로 했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "amendment",
+     "meaning": "개정안",
+     "level": 2
+    },
+    {
+     "text": "void",
+     "meaning": "무효로 하다",
+     "level": 3
+    },
+    {
+     "text": "serious cheating",
+     "meaning": "중대한 부정행위",
+     "level": 2
+    },
+    {
+     "text": "eligibility",
+     "meaning": "응시 자격",
+     "level": 3
+    },
+    {
+     "text": "suspended",
+     "meaning": "정지된",
+     "level": 2
+    },
+    {
+     "text": "leaking",
+     "meaning": "(문제) 유출",
+     "level": 3
+    },
+    {
+     "text": "proctors",
+     "meaning": "감독관",
+     "level": 3
+    },
+    {
+     "text": "legal counseling",
+     "meaning": "법률 상담",
+     "level": 3
+    },
+    {
+     "text": "litigation",
+     "meaning": "소송",
+     "level": 4
+    },
+    {
+     "text": "complaints",
+     "meaning": "민원",
+     "level": 2
+    },
+    {
+     "text": "criminal accusations",
+     "meaning": "고소·고발",
+     "level": 3
+    },
+    {
+     "text": "gross negligence",
+     "meaning": "중대한 과실",
+     "level": 4
+    },
+    {
+     "text": "introduced",
+     "meaning": "(법안이) 발의되다",
+     "level": 3
+    },
+    {
+     "text": "retroactive",
+     "meaning": "소급 적용의",
+     "level": 4
+    },
+    {
+     "text": "entrance exams",
+     "meaning": "입학 시험",
+     "level": 1
+    },
+    {
+     "text": "subcommittee",
+     "meaning": "소위원회",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "수능 부정행위시 응시제한 '1년→10년' 법안…교육위 소위 통과",
+     "url": "https://www.yna.co.kr/view/AKR20261130084900001",
+     "publishedAt": "2026-11-30T16:28:38+09:00"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "[속보] '부정행위자 최대 10년 응시정지 법안', 올 수능에도 소급적용",
+     "url": "https://www.yna.co.kr/view/AKR20261130121500001",
+     "publishedAt": "2026-11-30T16:16:02+09:00"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "[속보] '수능 부정행위시 응시정지 10년' 법안, 교육소위 통과",
+     "url": "https://www.yna.co.kr/view/AKR20261130118400001",
+     "publishedAt": "2026-11-30T16:12:06+09:00"
+    },
+    {
+     "name": "한겨레",
+     "title": "‘올 수능 AI 커닝도 10년 응시 제한’ 법안 첫 관문 넘어",
+     "url": "https://www.hani.co.kr/arti/politics/assembly/1289785.html"
+    },
+    {
+     "name": "조선일보",
+     "title": "‘수능 부정행위시 응시정지 10년’ 법안, 교육위 소위 통과",
+     "url": "https://www.chosun.com/politics/assembly/2026/11/30/A735YHU3KFB3TBUEMIMY2BPCD4/",
+     "publishedAt": "2026-11-30T16:29:41+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "'수능 부정행위 시 응시정지 10년' 법안, 교육소위 통과",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870412",
+     "publishedAt": "2026-11-30T17:15:00+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "[속보] '부정행위자 최대 10년 응시정지 법안', 올 수능에도 소급적용",
+     "url": "https://www.hankyung.com/article/2026113095537",
+     "publishedAt": "2026-11-30T16:16:35+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-3",
+   "topic": "사회",
+   "title": "Calls Grow for Tighter Control of Outsiders at Schools After Weapon Incident at Sejong Middle School",
+   "titleKo": "세종 중학교 흉기 사건 뒤, 학교 외부인 출입 관리 강화 목소리",
+   "summary": "A weapon incident at a middle school in Sejong on Nov. 30 left a school staff member injured. Teachers' groups demanded a full review of school security, and the South Chungcheong Provincial Office of Education moved to tighten control of outside visitors.",
+   "why": "College students stay tied to schools through student teaching, volunteer work and the school lives of younger siblings and juniors, so it is worth knowing how school safety systems change.",
+   "paragraphs": [
+    {
+     "en": "A weapon incident occurred around 10 a.m. on Nov. 30 at a middle school in Sodam-dong, Sejong, and a school staff member was injured. More than 380 students were in class at the time, and they were reportedly locking classroom doors as their teachers directed.",
+     "ko": "30일 오전 10시쯤 세종시 소담동의 한 중학교에서 흉기 사건이 벌어져 교직원이 다쳤어요. 당시 학생 380여 명이 수업을 받고 있었고, 학생들은 교사의 안내에 따라 교실 문을 잠그고 있었다고 해요.",
+     "sents": [
+      {
+       "en": "A weapon incident occurred around 10 a.m. on Nov. 30 at a middle school in Sodam-dong, Sejong, and a school staff member was injured.",
+       "ko": "30일 오전 10시쯤 세종시 소담동의 한 중학교에서 흉기 사건이 벌어져 교직원이 다쳤어요."
+      },
+      {
+       "en": "More than 380 students were in class at the time, and they were reportedly locking classroom doors as their teachers directed.",
+       "ko": "당시 학생 380여 명이 수업을 받고 있었고, 학생들은 교사의 안내에 따라 교실 문을 잠그고 있었다고 해요."
+      }
+     ]
+    },
+    {
+     "en": "The school had kept its gate closed after students arrived and controlled outside visitors with a sign-in log and visitor passes. A school official said it was not clearly confirmed how the person got in, and that the exact course of events was being checked on CCTV.",
+     "ko": "학교는 등교 후 교문을 닫고 출입 대장과 방문증으로 외부인을 관리해 왔어요. 학교 관계자는 어떻게 들어왔는지 정확히 확인되지 않았으며 정확한 경위를 CCTV로 확인 중이라고 했어요.",
+     "sents": [
+      {
+       "en": "The school had kept its gate closed after students arrived and controlled outside visitors with a sign-in log and visitor passes.",
+       "ko": "학교는 등교 후 교문을 닫고 출입 대장과 방문증으로 외부인을 관리해 왔어요."
+      },
+      {
+       "en": "A school official said it was not clearly confirmed how the person got in, and that the exact course of events was being checked on CCTV.",
+       "ko": "학교 관계자는 어떻게 들어왔는지 정확히 확인되지 않았으며 정확한 경위를 CCTV로 확인 중이라고 했어요."
+      }
+     ]
+    },
+    {
+     "en": "The Korean Federation of Teachers' Associations and the Sejong Federation of Teachers' Associations demanded that outside access be restricted in principle during class hours. They also called for an amendment to the Elementary and Secondary Education Act so that belongings can be searched when necessary. The Teachers' Union called for dedicated staff and a secured budget, while the Korean Teachers and Education Workers Union urged full adoption of an advance visit reservation system.",
+     "ko": "한국교총과 세종시교원단체총연합회는 교육활동 시간에 외부인 출입을 원칙적으로 제한하라고 요구했어요. 또 필요하면 소지품 검사가 가능하도록 초·중등교육법을 고치라고 요구했어요. 교사노조는 전담 인력과 예산 확보를, 전교조는 사전방문예약시스템 전면 도입을 각각 촉구했어요.",
+     "sents": [
+      {
+       "en": "The Korean Federation of Teachers' Associations and the Sejong Federation of Teachers' Associations demanded that outside access be restricted in principle during class hours.",
+       "ko": "한국교총과 세종시교원단체총연합회는 교육활동 시간에 외부인 출입을 원칙적으로 제한하라고 요구했어요."
+      },
+      {
+       "en": "They also called for an amendment to the Elementary and Secondary Education Act so that belongings can be searched when necessary.",
+       "ko": "또 필요하면 소지품 검사가 가능하도록 초·중등교육법을 고치라고 요구했어요."
+      },
+      {
+       "en": "The Teachers' Union called for dedicated staff and a secured budget, while the Korean Teachers and Education Workers Union urged full adoption of an advance visit reservation system.",
+       "ko": "교사노조는 전담 인력과 예산 확보를, 전교조는 사전방문예약시스템 전면 도입을 각각 촉구했어요."
+      }
+     ]
+    },
+    {
+     "en": "The South Chungcheong Provincial Office of Education held an emergency response meeting that day. It plans to send an official notice to all schools in the province, telling them to follow entry control procedures. It will also step up use of electronic entry management systems and patrols by school safety guards. On the 1st of next month, it will hold a meeting of the heads of administration at its 14 district education support offices.",
+     "ko": "충남교육청은 이날 긴급대책회의를 열었어요. 도내 모든 학교에 출입 관리 절차를 지키라는 공문을 보내기로 했어요. 전자 출입 관리시스템 활용과 배움터지킴이 순찰도 강화하기로 했어요. 다음 달 1일에는 14개 교육지원청 행정과장 회의를 열어요.",
+     "sents": [
+      {
+       "en": "The South Chungcheong Provincial Office of Education held an emergency response meeting that day.",
+       "ko": "충남교육청은 이날 긴급대책회의를 열었어요."
+      },
+      {
+       "en": "It plans to send an official notice to all schools in the province, telling them to follow entry control procedures.",
+       "ko": "도내 모든 학교에 출입 관리 절차를 지키라는 공문을 보내기로 했어요."
+      },
+      {
+       "en": "It will also step up use of electronic entry management systems and patrols by school safety guards.",
+       "ko": "전자 출입 관리시스템 활용과 배움터지킴이 순찰도 강화하기로 했어요."
+      },
+      {
+       "en": "On the 1st of next month, it will hold a meeting of the heads of administration at its 14 district education support offices.",
+       "ko": "다음 달 1일에는 14개 교육지원청 행정과장 회의를 열어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "sign-in log",
+     "meaning": "출입 대장",
+     "level": 2
+    },
+    {
+     "text": "visitor passes",
+     "meaning": "방문증",
+     "level": 2
+    },
+    {
+     "text": "course of events",
+     "meaning": "(사건의) 경위",
+     "level": 3
+    },
+    {
+     "text": "CCTV",
+     "meaning": "폐쇄회로 카메라",
+     "level": 1
+    },
+    {
+     "text": "restricted",
+     "meaning": "제한되는",
+     "level": 2
+    },
+    {
+     "text": "in principle",
+     "meaning": "원칙적으로",
+     "level": 3
+    },
+    {
+     "text": "amendment",
+     "meaning": "개정",
+     "level": 2
+    },
+    {
+     "text": "belongings",
+     "meaning": "소지품",
+     "level": 2
+    },
+    {
+     "text": "dedicated staff",
+     "meaning": "전담 인력",
+     "level": 3
+    },
+    {
+     "text": "budget",
+     "meaning": "예산",
+     "level": 2
+    },
+    {
+     "text": "urged",
+     "meaning": "촉구했다",
+     "level": 3
+    },
+    {
+     "text": "advance visit reservation system",
+     "meaning": "사전방문예약시스템",
+     "level": 3
+    },
+    {
+     "text": "emergency response meeting",
+     "meaning": "긴급대책회의",
+     "level": 3
+    },
+    {
+     "text": "official notice",
+     "meaning": "공문",
+     "level": 3
+    },
+    {
+     "text": "entry control procedures",
+     "meaning": "출입 관리 절차",
+     "level": 3
+    },
+    {
+     "text": "patrols",
+     "meaning": "순찰",
+     "level": 2
+    },
+    {
+     "text": "school safety guards",
+     "meaning": "배움터지킴이",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "교원단체, 학교 흉기피습에 \"충격과 비통…외부인 출입제한해야\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261130104851530",
+     "publishedAt": "2026-11-30T16:45:15+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "학생들 수업 중인 학교서 흉기 난동···교육계·주민들 충격, “근본대책 마련해야”",
+     "url": "https://www.khan.co.kr/article/202611301639001/",
+     "publishedAt": "2026-11-30T16:39:00+09:00"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "세종 학교 흉기난동 사건에 충남교육청, 외부인 출입 관리 강화",
+     "url": "https://www.yna.co.kr/view/AKR20261130135300063",
+     "publishedAt": "2026-11-30T15:57:41+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-4",
+   "topic": "사회",
+   "title": "Ex-Premier Han Duck-soo Gets Three Years in First Trial Over Failure to Appoint Constitutional Court Justices",
+   "titleKo": "한덕수 전 총리, 헌법재판관 미임명 혐의 1심 징역 3년",
+   "summary": "The Seoul Central District Court on Nov. 30 sentenced former Prime Minister Han Duck-soo to three years in prison on charges including dereliction of duty. Former presidential chief of staff Chung Jin-suk and former senior secretary for civil affairs Kim Ju-hyun each received two years.",
+   "why": "The ruling shows the standard a court applies to how those in power must fulfill their constitutional duty to make appointments, so citizens should know about it.",
+   "paragraphs": [
+    {
+     "en": "Criminal Division 33 of the Seoul Central District Court sentenced former Prime Minister Han Duck-soo to three years in prison on Nov. 30. He was found guilty of charges including dereliction of duty for not appointing the Constitutional Court justice nominees recommended by the National Assembly while he was acting president.",
+     "ko": "서울중앙지법 형사합의33부는 30일 한덕수 전 국무총리에게 징역 3년을 선고했어요. 대통령 권한대행이던 때 국회가 추천한 헌법재판관 후보자를 임명하지 않은 직무유기 혐의 등이 유죄로 인정됐어요.",
+     "sents": [
+      {
+       "en": "Criminal Division 33 of the Seoul Central District Court sentenced former Prime Minister Han Duck-soo to three years in prison on Nov. 30.",
+       "ko": "서울중앙지법 형사합의33부는 30일 한덕수 전 국무총리에게 징역 3년을 선고했어요."
+      },
+      {
+       "en": "He was found guilty of charges including dereliction of duty for not appointing the Constitutional Court justice nominees recommended by the National Assembly while he was acting president.",
+       "ko": "대통령 권한대행이던 때 국회가 추천한 헌법재판관 후보자를 임명하지 않은 직무유기 혐의 등이 유죄로 인정됐어요."
+      }
+     ]
+    },
+    {
+     "en": "Chung Jin-suk, a former presidential chief of staff, and Kim Ju-hyun, a former senior secretary for civil affairs, who were tried together, each received two years in prison. Neither was taken into custody in court. Lee Won-mo, a former secretary for public service discipline, was acquitted.",
+     "ko": "함께 재판받은 정진석 전 대통령비서실장과 김주현 전 민정수석은 각각 징역 2년을 받았어요. 법정구속은 되지 않았어요. 이원모 전 공직기강비서관은 무죄였어요.",
+     "sents": [
+      {
+       "en": "Chung Jin-suk, a former presidential chief of staff, and Kim Ju-hyun, a former senior secretary for civil affairs, who were tried together, each received two years in prison.",
+       "ko": "함께 재판받은 정진석 전 대통령비서실장과 김주현 전 민정수석은 각각 징역 2년을 받았어요."
+      },
+      {
+       "en": "Neither was taken into custody in court.",
+       "ko": "법정구속은 되지 않았어요."
+      },
+      {
+       "en": "Lee Won-mo, a former secretary for public service discipline, was acquitted.",
+       "ko": "이원모 전 공직기강비서관은 무죄였어요."
+      }
+     ]
+    },
+    {
+     "en": "The court found that a meeting of the ruling party, government and presidential office was held after the emergency martial law was lifted in December 2024. At that meeting, it said, ways to keep former President Yoon Suk Yeol from having his term cut short were discussed, and the appointments were delayed for that purpose. The court ruled that neither the Constitution nor any law requires agreement between the ruling and opposition parties before such an appointment can be made.",
+     "ko": "재판부는 2024년 12월 비상계엄 해제 뒤 당·정·대 회동이 열렸다고 봤어요. 그 회동에서 윤석열 전 대통령의 임기 중단을 막는 방안이 논의됐고, 그런 목적으로 임명을 미뤘다고 판단했어요. 여야 합의가 없으면 임명할 수 없다는 요건은 헌법이나 법률에 없다고 판단했어요.",
+     "sents": [
+      {
+       "en": "The court found that a meeting of the ruling party, government and presidential office was held after the emergency martial law was lifted in December 2024.",
+       "ko": "재판부는 2024년 12월 비상계엄 해제 뒤 당·정·대 회동이 열렸다고 봤어요."
+      },
+      {
+       "en": "At that meeting, it said, ways to keep former President Yoon Suk Yeol from having his term cut short were discussed, and the appointments were delayed for that purpose.",
+       "ko": "그 회동에서 윤석열 전 대통령의 임기 중단을 막는 방안이 논의됐고, 그런 목적으로 임명을 미뤘다고 판단했어요."
+      },
+      {
+       "en": "The court ruled that neither the Constitution nor any law requires agreement between the ruling and opposition parties before such an appointment can be made.",
+       "ko": "여야 합의가 없으면 임명할 수 없다는 요건은 헌법이나 법률에 없다고 판단했어요."
+      }
+     ]
+    },
+    {
+     "en": "The defendants argued that they could not appoint the justices without an agreement between the ruling and opposition parties, but the court did not accept that claim. On the other hand, it found that some charges of abuse of authority, involving skipping the background checks of the nominees, were not established.",
+     "ko": "피고인 측은 여야 합의 없이 헌법재판관을 임명할 수 없었다고 주장했는데, 재판부는 받아들이지 않았어요. 반면 후보자들의 인사검증을 생략하도록 한 직권남용 일부 혐의는 성립하지 않는다고 봤어요.",
+     "sents": [
+      {
+       "en": "The defendants argued that they could not appoint the justices without an agreement between the ruling and opposition parties, but the court did not accept that claim.",
+       "ko": "피고인 측은 여야 합의 없이 헌법재판관을 임명할 수 없었다고 주장했는데, 재판부는 받아들이지 않았어요."
+      },
+      {
+       "en": "On the other hand, it found that some charges of abuse of authority, involving skipping the background checks of the nominees, were not established.",
+       "ko": "반면 후보자들의 인사검증을 생략하도록 한 직권남용 일부 혐의는 성립하지 않는다고 봤어요."
+      }
+     ]
+    },
+    {
+     "en": "In a separate case on charges of performing key insurrection duties, the Supreme Court overturned the ruling and sent it back to a lower court. His sentence in that case is therefore not yet final. Next steps in this case, such as an appeal, did not appear in the articles that were checked.",
+     "ko": "내란 중요임무 종사 혐의 사건에서는 대법원이 파기환송했어요. 그래서 그 형이 아직 확정되지 않은 상태예요. 이번 사건의 항소 등 다음 일정은 확인한 기사에 나오지 않았어요.",
+     "sents": [
+      {
+       "en": "In a separate case on charges of performing key insurrection duties, the Supreme Court overturned the ruling and sent it back to a lower court.",
+       "ko": "내란 중요임무 종사 혐의 사건에서는 대법원이 파기환송했어요."
+      },
+      {
+       "en": "His sentence in that case is therefore not yet final.",
+       "ko": "그래서 그 형이 아직 확정되지 않은 상태예요."
+      },
+      {
+       "en": "Next steps in this case, such as an appeal, did not appear in the articles that were checked.",
+       "ko": "이번 사건의 항소 등 다음 일정은 확인한 기사에 나오지 않았어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "sentenced",
+     "meaning": "선고했다",
+     "level": 2
+    },
+    {
+     "text": "dereliction of duty",
+     "meaning": "직무유기",
+     "level": 4
+    },
+    {
+     "text": "found guilty",
+     "meaning": "유죄로 인정된",
+     "level": 3
+    },
+    {
+     "text": "nominees",
+     "meaning": "후보자",
+     "level": 3
+    },
+    {
+     "text": "acting president",
+     "meaning": "대통령 권한대행",
+     "level": 3
+    },
+    {
+     "text": "taken into custody",
+     "meaning": "구속된",
+     "level": 3
+    },
+    {
+     "text": "acquitted",
+     "meaning": "무죄 선고를 받은",
+     "level": 4
+    },
+    {
+     "text": "martial law",
+     "meaning": "계엄령",
+     "level": 3
+    },
+    {
+     "text": "ruling party",
+     "meaning": "여당",
+     "level": 2
+    },
+    {
+     "text": "cut short",
+     "meaning": "중도에 끝나다(임기 중단)",
+     "level": 3
+    },
+    {
+     "text": "defendants",
+     "meaning": "피고인",
+     "level": 3
+    },
+    {
+     "text": "abuse of authority",
+     "meaning": "직권남용",
+     "level": 4
+    },
+    {
+     "text": "background checks",
+     "meaning": "인사검증",
+     "level": 3
+    },
+    {
+     "text": "not established",
+     "meaning": "성립하지 않은",
+     "level": 4
+    },
+    {
+     "text": "insurrection",
+     "meaning": "내란",
+     "level": 3
+    },
+    {
+     "text": "overturned",
+     "meaning": "파기했다",
+     "level": 4
+    },
+    {
+     "text": "appeal",
+     "meaning": "항소",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "'헌법재판관 미임명' 한덕수 1심 징역3년…\"尹탄핵 막으려는 의도\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261130126851004",
+     "publishedAt": "2026-11-30T16:33:29+09:00"
+    },
+    {
+     "name": "한겨레",
+     "title": "한덕수 ‘헌법재판관 미임명’ 1심 징역 3년 선고",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1289764.html"
+    },
+    {
+     "name": "경향신문",
+     "title": "[속보]‘헌법재판관 미임명’ 한덕수, 1심 징역 3년…법원 “윤석열 임기 중단 막으려 의무 불이행”",
+     "url": "https://www.khan.co.kr/article/202611301521011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-11-30T15:21:01+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "'헌법재판관 미임명' 한덕수 1심 징역 3년 선고…\"내란 단죄 늦어져\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870320",
+     "publishedAt": "2026-11-30T17:13:00+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "‘헌법재판관 임명 거부’ 한덕수 1심 징역 3년",
+     "url": "https://www.mk.co.kr/news/society/12221834",
+     "publishedAt": "2026-12-01T01:47:58+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-5",
+   "topic": "IT·과학",
+   "title": "Korea Financial Investment Association Also Hacked After Korea Exchange, With Some Personal Data Leaked",
+   "titleKo": "한국거래소에 이어 금융투자협회도 해킹, 개인정보 일부 유출",
+   "summary": "Malicious code was planted in the Korea Exchange's listing disclosure system, leaking the names and company phone numbers of 138 people. The Korea Financial Investment Association's work management system was also attacked, and the personal information of 16 people leaked out.",
+   "why": "Hacking attacks on the financial sector keep coming, so college students preparing for jobs at securities firms or financial institutions, or those who invest, may want to know how their information is handled.",
+   "paragraphs": [
+    {
+     "en": "The Korea Exchange said in a notice on its website on Nov. 30 that malicious code had been inserted into its listing disclosure system around the 27th. Some personal information was leaked as a result. The number of affected data subjects is 138, and the leaked items are names and company phone numbers.",
+     "ko": "한국거래소는 30일 홈페이지 공지로 상장공시시스템에 지난 27일께 악성코드가 삽입됐다고 밝혔어요. 그 결과 개인정보 일부가 유출됐어요. 피해 정보주체는 138명이고, 유출된 항목은 이름과 회사 전화번호예요.",
+     "sents": [
+      {
+       "en": "The Korea Exchange said in a notice on its website on Nov. 30 that malicious code had been inserted into its listing disclosure system around the 27th.",
+       "ko": "한국거래소는 30일 홈페이지 공지로 상장공시시스템에 지난 27일께 악성코드가 삽입됐다고 밝혔어요."
+      },
+      {
+       "en": "Some personal information was leaked as a result.",
+       "ko": "그 결과 개인정보 일부가 유출됐어요."
+      },
+      {
+       "en": "The number of affected data subjects is 138, and the leaked items are names and company phone numbers.",
+       "ko": "피해 정보주체는 138명이고, 유출된 항목은 이름과 회사 전화번호예요."
+      }
+     ]
+    },
+    {
+     "en": "The exchange blocked the access route in question immediately after noticing the abnormality and is now checking the system for vulnerabilities. Victims are being notified individually by email and other means.",
+     "ko": "거래소는 이상을 알아챈 직후 해당 접근 경로를 차단했고, 시스템 취약점을 점검하는 중이에요. 피해자에게는 이메일 등으로 개별 안내를 하고 있어요.",
+     "sents": [
+      {
+       "en": "The exchange blocked the access route in question immediately after noticing the abnormality and is now checking the system for vulnerabilities.",
+       "ko": "거래소는 이상을 알아챈 직후 해당 접근 경로를 차단했고, 시스템 취약점을 점검하는 중이에요."
+      },
+      {
+       "en": "Victims are being notified individually by email and other means.",
+       "ko": "피해자에게는 이메일 등으로 개별 안내를 하고 있어요."
+      }
+     ]
+    },
+    {
+     "en": "The Korea Financial Investment Association also confirmed an outside hacking attempt that took place from the 27th through the weekend. It reported the attempt to the Financial Supervisory Service on Nov. 30. In the work management system that member firms use to submit statistics and other data, the names, mobile numbers, email addresses and company phone numbers of 16 people leaked out.",
+     "ko": "금융투자협회도 지난 27일부터 주말 사이 외부에서 해킹 시도가 있었던 것을 확인했어요. 이날 금융감독원에 보고했어요. 회원사가 통계자료 등을 낼 때 쓰는 업무관리시스템에서 16명의 이름, 휴대전화 번호, 이메일 주소, 회사 전화번호가 유출됐어요.",
+     "sents": [
+      {
+       "en": "The Korea Financial Investment Association also confirmed an outside hacking attempt that took place from the 27th through the weekend.",
+       "ko": "금융투자협회도 지난 27일부터 주말 사이 외부에서 해킹 시도가 있었던 것을 확인했어요."
+      },
+      {
+       "en": "It reported the attempt to the Financial Supervisory Service on Nov. 30.",
+       "ko": "이날 금융감독원에 보고했어요."
+      },
+      {
+       "en": "In the work management system that member firms use to submit statistics and other data, the names, mobile numbers, email addresses and company phone numbers of 16 people leaked out.",
+       "ko": "회원사가 통계자료 등을 낼 때 쓰는 업무관리시스템에서 16명의 이름, 휴대전화 번호, 이메일 주소, 회사 전화번호가 유출됐어요."
+      }
+     ]
+    },
+    {
+     "en": "The association said it blocked the attack within 10 minutes after the Financial Security Institute notified it of signs of abnormal activity. Resident registration numbers and passwords were reportedly not included, and security measures are being taken to prevent further damage. Several securities firms and asset managers were also reported to have been hit by hacking attacks recently.",
+     "ko": "금투협은 금융보안원에게서 이상 징후를 통보받고 10분 안에 공격을 막았다고 해요. 주민등록번호와 비밀번호는 포함되지 않은 것으로 전해졌고, 추가 피해를 막기 위한 보안 조치를 하고 있어요. 최근에는 여러 증권사와 자산운용사도 해킹 공격을 받았다고 보도됐어요.",
+     "sents": [
+      {
+       "en": "The association said it blocked the attack within 10 minutes after the Financial Security Institute notified it of signs of abnormal activity.",
+       "ko": "금투협은 금융보안원에게서 이상 징후를 통보받고 10분 안에 공격을 막았다고 해요."
+      },
+      {
+       "en": "Resident registration numbers and passwords were reportedly not included, and security measures are being taken to prevent further damage.",
+       "ko": "주민등록번호와 비밀번호는 포함되지 않은 것으로 전해졌고, 추가 피해를 막기 위한 보안 조치를 하고 있어요."
+      },
+      {
+       "en": "Several securities firms and asset managers were also reported to have been hit by hacking attacks recently.",
+       "ko": "최근에는 여러 증권사와 자산운용사도 해킹 공격을 받았다고 보도됐어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "malicious code",
+     "meaning": "악성코드",
+     "level": 3
+    },
+    {
+     "text": "inserted",
+     "meaning": "삽입된",
+     "level": 2
+    },
+    {
+     "text": "listing disclosure system",
+     "meaning": "상장공시시스템",
+     "level": 3
+    },
+    {
+     "text": "data subjects",
+     "meaning": "(개인정보) 정보주체",
+     "level": 4
+    },
+    {
+     "text": "access route",
+     "meaning": "접근 경로",
+     "level": 3
+    },
+    {
+     "text": "vulnerabilities",
+     "meaning": "취약점",
+     "level": 3
+    },
+    {
+     "text": "hacking attempt",
+     "meaning": "해킹 시도",
+     "level": 2
+    },
+    {
+     "text": "member firms",
+     "meaning": "회원사",
+     "level": 3
+    },
+    {
+     "text": "work management system",
+     "meaning": "업무관리시스템",
+     "level": 2
+    },
+    {
+     "text": "abnormal activity",
+     "meaning": "이상 징후",
+     "level": 3
+    },
+    {
+     "text": "resident registration numbers",
+     "meaning": "주민등록번호",
+     "level": 2
+    },
+    {
+     "text": "securities firms",
+     "meaning": "증권사",
+     "level": 2
+    },
+    {
+     "text": "asset managers",
+     "meaning": "자산운용사",
+     "level": 3
+    },
+    {
+     "text": "blocked",
+     "meaning": "차단했다",
+     "level": 2
+    },
+    {
+     "text": "personal information",
+     "meaning": "개인정보",
+     "level": 2
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Yeouido%2C_Seoul_-_Yeouido2435.jpg/1280px-Yeouido%2C_Seoul_-_Yeouido2435.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yeouido,_Seoul_-_Yeouido2435.jpg",
+    "author": "lumoplank",
+    "license": "CC0"
+   },
+   "sources": [
+    {
+     "name": "전자신문",
+     "title": "거래소에 이어 금투협도 해킹…16명 개인정보 유출 확인",
+     "url": "https://www.etnews.com/20261130000429",
+     "publishedAt": "2026-11-30T15:55:15+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "거래소 상장공시시스템에 악성코드…138명 개인정보 유출",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869441",
+     "publishedAt": "2026-11-30T10:02:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-6",
+   "topic": "일자리",
+   "title": "Eight in 10 Young Adults Classified as “Resting” Have Worked Before, Fueling Debate Over Job Policy",
+   "titleKo": "‘쉬었음’ 청년 10명 중 8명은 일해 본 경험자, 취업대책 방향 논란",
+   "summary": "Last year, 599,000 people aged 19 to 34 were classified as “resting,” and 80.3 percent of them had worked before, according to the Korea Employment Information Service. The government plans to expand support for first-time job seekers, but some argue that demand for young workers itself needs to grow.",
+   "why": "Statistics show youth employment shrinking while the government has a new support program, so students preparing for jobs may want to look at the programs available to them.",
+   "paragraphs": [
+    {
+     "en": "The number of “resting” young people aged 19 to 34 rose from 345,000 in 2016 to 599,000 last year, according to Korea Employment Information Service data on Nov. 30. Of the total, 80.3 percent had work experience, and 73.3 percent of those who left a job in the past year had worked at firms with fewer than 30 employees.",
+     "ko": "30일 한국고용정보원 자료에 따르면 19~34세 ‘쉬었음’ 청년은 2016년 34만5000명에서 지난해 59만9000명으로 늘었어요. 이 가운데 80.3%는 이미 취업한 경험이 있었고, 최근 1년 안에 퇴직한 청년의 73.3%는 30인 미만 사업체에서 일했어요.",
+     "sents": [
+      {
+       "en": "The number of “resting” young people aged 19 to 34 rose from 345,000 in 2016 to 599,000 last year, according to Korea Employment Information Service data on Nov. 30.",
+       "ko": "30일 한국고용정보원 자료에 따르면 19~34세 ‘쉬었음’ 청년은 2016년 34만5000명에서 지난해 59만9000명으로 늘었어요."
+      },
+      {
+       "en": "Of the total, 80.3 percent had work experience, and 73.3 percent of those who left a job in the past year had worked at firms with fewer than 30 employees.",
+       "ko": "이 가운데 80.3%는 이미 취업한 경험이 있었고, 최근 1년 안에 퇴직한 청년의 73.3%는 30인 미만 사업체에서 일했어요."
+      }
+     ]
+    },
+    {
+     "en": "Personal or family circumstances were the most common reason for leaving a job, at 36.1 percent. Dissatisfaction with conditions such as working hours and pay accounted for 30.6 percent, and the end of temporary or seasonal work for 19.4 percent. After one year out of the job hunt, 32.6 percent found work the next year, but that fell to 25.0 percent after two years and 22.4 percent after three or more. The number of people aged 29 or under enrolled in employment insurance also fell for a 50th straight month in October, to more than 2.203 million.",
+     "ko": "퇴직 사유는 개인·가족 사정이 36.1%로 가장 많았고, 근로시간·보수 등 여건 불만이 30.6%, 임시·계절 일자리 종료가 19.4%였어요. 구직을 쉰 기간이 1년이면 32.6%가 이듬해 일자리를 얻었지만, 2년이면 25.0%, 3년 이상이면 22.4%로 낮아졌어요. 29세 이하 고용보험 가입자도 10월 기준 220만3000여 명으로 50개월 연속 줄었어요.",
+     "sents": [
+      {
+       "en": "Personal or family circumstances were the most common reason for leaving a job, at 36.1 percent.",
+       "ko": "퇴직 사유는 개인·가족 사정이 36.1%로 가장 많았어요."
+      },
+      {
+       "en": "Dissatisfaction with conditions such as working hours and pay accounted for 30.6 percent, and the end of temporary or seasonal work for 19.4 percent.",
+       "ko": "근로시간·보수 등 여건 불만이 30.6%, 임시·계절 일자리 종료가 19.4%였어요."
+      },
+      {
+       "en": "After one year out of the job hunt, 32.6 percent found work the next year, but that fell to 25.0 percent after two years and 22.4 percent after three or more.",
+       "ko": "구직을 쉰 기간이 1년이면 32.6%가 이듬해 일자리를 얻었지만, 2년이면 25.0%, 3년 이상이면 22.4%로 낮아졌어요."
+      },
+      {
+       "en": "The number of people aged 29 or under enrolled in employment insurance also fell for a 50th straight month in October, to more than 2.203 million.",
+       "ko": "29세 이하 고용보험 가입자도 10월 기준 220만3000여 명으로 50개월 연속 줄었어요."
+      }
+     ]
+    },
+    {
+     "en": "The government plans to announce the “National Jobs Project” in the near future. It will expand the “K-New Deal Academy,” a vocational training program run with companies, from 10,000 people this year to 50,000 next year. Starting next year, it will also launch a “youth first job support program” for people aged 15 to 35 with no work experience.",
+     "ko": "정부는 조만간 ‘국민 일자리 프로젝트’를 발표할 계획이에요. 기업과 함께 직업훈련을 하는 ‘K-뉴딜 아카데미’는 올해 1만 명에서 내년 5만 명으로 늘리고, 내년부터 취업 경험이 없는 15~35세를 위한 ‘청년 첫 취업지원제도’도 시작해요.",
+     "sents": [
+      {
+       "en": "The government plans to announce the “National Jobs Project” in the near future.",
+       "ko": "정부는 조만간 ‘국민 일자리 프로젝트’를 발표할 계획이에요."
+      },
+      {
+       "en": "It will expand the “K-New Deal Academy,” a vocational training program run with companies, from 10,000 people this year to 50,000 next year.",
+       "ko": "기업과 함께 직업훈련을 하는 ‘K-뉴딜 아카데미’는 올해 1만 명에서 내년 5만 명으로 늘릴 거예요."
+      },
+      {
+       "en": "Starting next year, it will also launch a “youth first job support program” for people aged 15 to 35 with no work experience.",
+       "ko": "내년부터 취업 경험이 없는 15~35세를 위한 ‘청년 첫 취업지원제도’도 시작해요."
+      }
+     ]
+    },
+    {
+     "en": "However, Lee Seung-ho, a research fellow at the Korea Labor Institute, pointed out that only a few jobs are ones young people want. He said measures are needed to increase demand for young workers themselves.",
+     "ko": "다만 한국노동연구원의 이승호 연구위원은 청년들이 원하는 일자리는 소수라는 점을 들며, 청년 노동 수요 자체를 늘리는 방안이 필요하다고 말했어요.",
+     "sents": [
+      {
+       "en": "However, Lee Seung-ho, a research fellow at the Korea Labor Institute, pointed out that only a few jobs are ones young people want.",
+       "ko": "다만 한국노동연구원의 이승호 연구위원은 청년들이 원하는 일자리는 소수라는 점을 들었어요."
+      },
+      {
+       "en": "He said measures are needed to increase demand for young workers themselves.",
+       "ko": "청년 노동 수요 자체를 늘리는 방안이 필요하다고 말했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "work experience",
+     "meaning": "경력, 취업 경험",
+     "level": 1
+    },
+    {
+     "text": "employment insurance",
+     "meaning": "고용보험",
+     "level": 2
+    },
+    {
+     "text": "vocational training",
+     "meaning": "직업훈련",
+     "level": 2
+    },
+    {
+     "text": "temporary",
+     "meaning": "임시의",
+     "level": 2
+    },
+    {
+     "text": "seasonal",
+     "meaning": "계절적인",
+     "level": 2
+    },
+    {
+     "text": "dissatisfaction",
+     "meaning": "불만",
+     "level": 3
+    },
+    {
+     "text": "circumstances",
+     "meaning": "사정, 형편",
+     "level": 3
+    },
+    {
+     "text": "enrolled",
+     "meaning": "가입한, 등록한",
+     "level": 3
+    },
+    {
+     "text": "demand",
+     "meaning": "수요",
+     "level": 2
+    },
+    {
+     "text": "research fellow",
+     "meaning": "연구위원",
+     "level": 3
+    },
+    {
+     "text": "expand",
+     "meaning": "늘리다, 확대하다",
+     "level": 2
+    },
+    {
+     "text": "job hunt",
+     "meaning": "구직",
+     "level": 2
+    },
+    {
+     "text": "pointed out",
+     "meaning": "지적했다",
+     "level": 2
+    },
+    {
+     "text": "announce",
+     "meaning": "발표하다",
+     "level": 1
+    }
+   ],
+   "sources": [
+    {
+     "name": "매일경제",
+     "title": "‘쉬었음’ 청년 10명 중 8명은 경력있는데...거꾸로 가는 취업대책",
+     "url": "https://www.mk.co.kr/news/economy/12221740",
+     "publishedAt": "2026-11-30T15:43:45+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-7",
+   "topic": "국제",
+   "title": "Right-Wing Bloc Wins Spain's General Election, Paving Way for Change of Government After Eight Years",
+   "titleKo": "스페인 총선서 우파 승리, 8년 만에 정권 교체 눈앞",
+   "summary": "Prime Minister Pedro Sánchez is expected to leave office after eight years as the People's Party and far-right Vox won a lower house majority in Spain's Nov. 29 election. But the two parties must still reach an actual agreement to form a coalition government.",
+   "why": "Analysts say the housing crisis and immigration decided the vote, which connects to the concerns of people our age who struggle with monthly rent.",
+   "paragraphs": [
+    {
+     "en": "Spain held its general election on Nov. 29 local time, and preliminary counts showed the right-wing bloc passing 176 seats, a majority of the 350-seat lower house. With 99.5 percent of ballots counted, the People's Party won 132 seats, the Socialist Workers' Party 116 and the far-right Vox 52. Combined, the People's Party and Vox have 184 seats.",
+     "ko": "현지 시간 29일 스페인 총선이 치러졌고, 잠정 집계에서 우파 진영이 하원 350석 중 과반인 176석을 넘겼어요. 99.5% 개표 기준으로 국민당이 132석, 사회노동당이 116석, 극우 복스가 52석을 얻었어요. 국민당과 복스를 합치면 184석이에요.",
+     "sents": [
+      {
+       "en": "Spain held its general election on Nov. 29 local time, and preliminary counts showed the right-wing bloc passing 176 seats, a majority of the 350-seat lower house.",
+       "ko": "현지 시간 29일 스페인 총선이 치러졌고, 잠정 집계에서 우파 진영이 하원 350석 중 과반인 176석을 넘겼어요."
+      },
+      {
+       "en": "With 99.5 percent of ballots counted, the People's Party won 132 seats, the Socialist Workers' Party 116 and the far-right Vox 52.",
+       "ko": "99.5% 개표 기준으로 국민당이 132석, 사회노동당이 116석, 극우 복스가 52석을 얻었어요."
+      },
+      {
+       "en": "Combined, the People's Party and Vox have 184 seats.",
+       "ko": "국민당과 복스를 합치면 184석이에요."
+      }
+     ]
+    },
+    {
+     "en": "Turnout was 79.5 percent, up 9.1 percentage points from 2023 and the highest in more than 40 years. Prime Minister Pedro Sánchez, in office since 2018, appears set to leave after eight years, and People's Party leader Alberto Núñez Feijóo is projected to become the new prime minister.",
+     "ko": "투표율은 79.5%로 2023년보다 9.1%포인트 올라 40여 년 만에 가장 높았어요. 페드로 산체스 총리는 2018년 취임 이후 8년 만에 물러날 것으로 보이고, 알베르토 누녜스 페이호 국민당 대표가 새 총리가 될 것으로 전망돼요.",
+     "sents": [
+      {
+       "en": "Turnout was 79.5 percent, up 9.1 percentage points from 2023 and the highest in more than 40 years.",
+       "ko": "투표율은 79.5%로 2023년보다 9.1%포인트 올라 40여 년 만에 가장 높았어요."
+      },
+      {
+       "en": "Prime Minister Pedro Sánchez, in office since 2018, appears set to leave after eight years, and People's Party leader Alberto Núñez Feijóo is projected to become the new prime minister.",
+       "ko": "페드로 산체스 총리는 2018년 취임 이후 8년 만에 물러날 것으로 보이고, 알베르토 누녜스 페이호 국민당 대표가 새 총리가 될 것으로 전망돼요."
+      }
+     ]
+    },
+    {
+     "en": "The biggest issues were the housing crisis and immigration. The People's Party promised to build 1 million homes over four years and tighter border control, while Vox pushed hard-line measures such as deporting illegal immigrants. Sánchez's government had economic growth twice the eurozone average, but it drew criticism over a corruption scandal involving his aides and the housing crisis, among other things.",
+     "ko": "가장 큰 쟁점은 주거난과 이민이었어요. 국민당은 4년간 주택 100만 채 건설과 더 엄격한 국경 통제를 약속했고, 복스는 불법 이주민 추방 같은 강경책을 내세웠어요. 산체스 정부는 경제성장률이 유로존 평균의 두 배였지만, 측근 부패 스캔들과 주거난 등으로 비판받았어요.",
+     "sents": [
+      {
+       "en": "The biggest issues were the housing crisis and immigration.",
+       "ko": "가장 큰 쟁점은 주거난과 이민이었어요."
+      },
+      {
+       "en": "The People's Party promised to build 1 million homes over four years and tighter border control, while Vox pushed hard-line measures such as deporting illegal immigrants.",
+       "ko": "국민당은 4년간 주택 100만 채 건설과 더 엄격한 국경 통제를 약속했고, 복스는 불법 이주민 추방 같은 강경책을 내세웠어요."
+      },
+      {
+       "en": "Sánchez's government had economic growth twice the eurozone average, but it drew criticism over a corruption scandal involving his aides and the housing crisis, among other things.",
+       "ko": "산체스 정부는 경제성장률이 유로존 평균의 두 배였지만, 측근 부패 스캔들과 주거난 등으로 비판받았어요."
+      }
+     ]
+    },
+    {
+     "en": "Sánchez conceded defeat and phoned Feijóo to congratulate him. Feijóo did not promise miracles, saying he would work, show respect and manage. Coalition talks have no set deadline, but if no government forms within two months of the first prime ministerial vote, Spain holds another general election. Abroad, U.S. President Trump called it “great news,” and French President Macron said he was ready to cooperate.",
+     "ko": "산체스 총리는 패배를 인정하고 페이호 대표에게 축하 전화를 했어요. 페이호 대표는 기적을 약속하지 않고 일하고 존중하고 관리하겠다고 말했어요. 연정 협상에 정해진 기한은 없지만, 첫 총리 선출 투표 후 두 달 안에 정부를 못 꾸리면 총선을 다시 치러요. 해외에서는 트럼프 미국 대통령이 훌륭한 뉴스라고 했고, 마크롱 프랑스 대통령은 협력할 준비가 됐다고 밝혔어요.",
+     "sents": [
+      {
+       "en": "Sánchez conceded defeat and phoned Feijóo to congratulate him.",
+       "ko": "산체스 총리는 패배를 인정하고 페이호 대표에게 축하 전화를 했어요."
+      },
+      {
+       "en": "Feijóo did not promise miracles, saying he would work, show respect and manage.",
+       "ko": "페이호 대표는 기적을 약속하지 않고 일하고 존중하고 관리하겠다고 말했어요."
+      },
+      {
+       "en": "Coalition talks have no set deadline, but if no government forms within two months of the first prime ministerial vote, Spain holds another general election.",
+       "ko": "연정 협상에 정해진 기한은 없지만, 첫 총리 선출 투표 후 두 달 안에 정부를 못 꾸리면 총선을 다시 치러요."
+      },
+      {
+       "en": "Abroad, U.S. President Trump called it “great news,” and French President Macron said he was ready to cooperate.",
+       "ko": "해외에서는 트럼프 미국 대통령이 훌륭한 뉴스라고 했고, 마크롱 프랑스 대통령은 협력할 준비가 됐다고 밝혔어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "preliminary",
+     "meaning": "잠정적인",
+     "level": 3
+    },
+    {
+     "text": "majority",
+     "meaning": "과반",
+     "level": 2
+    },
+    {
+     "text": "bloc",
+     "meaning": "진영, 블록",
+     "level": 3
+    },
+    {
+     "text": "far-right",
+     "meaning": "극우",
+     "level": 2
+    },
+    {
+     "text": "turnout",
+     "meaning": "투표율",
+     "level": 2
+    },
+    {
+     "text": "percentage points",
+     "meaning": "퍼센트포인트",
+     "level": 3
+    },
+    {
+     "text": "in office",
+     "meaning": "재임 중인",
+     "level": 2
+    },
+    {
+     "text": "housing crisis",
+     "meaning": "주거난",
+     "level": 2
+    },
+    {
+     "text": "border control",
+     "meaning": "국경 통제",
+     "level": 2
+    },
+    {
+     "text": "hard-line",
+     "meaning": "강경한",
+     "level": 3
+    },
+    {
+     "text": "deporting",
+     "meaning": "추방하는",
+     "level": 3
+    },
+    {
+     "text": "eurozone",
+     "meaning": "유로존",
+     "level": 3
+    },
+    {
+     "text": "corruption scandal",
+     "meaning": "부패 스캔들",
+     "level": 3
+    },
+    {
+     "text": "conceded defeat",
+     "meaning": "패배를 인정했다",
+     "level": 3
+    },
+    {
+     "text": "coalition",
+     "meaning": "연립, 연정",
+     "level": 3
+    },
+    {
+     "text": "deadline",
+     "meaning": "기한",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "SBS",
+     "title": "주거난·이민 문제에…8년 만에 스페인 정권 교체 확실시",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869321",
+     "publishedAt": "2026-11-30T09:20:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "'스페인 총선' 보수·극우 185석 확보…8년 만에 정권 교체 전망",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869143",
+     "publishedAt": "2026-11-30T07:41:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "스페인 우파 승리에 트럼프 \"훌륭한 뉴스\"…르펜 \"애국주의 물결\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870348",
+     "publishedAt": "2026-11-30T15:56:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-8",
+   "topic": "교육·대학",
+   "title": "Incheon Teachers' Union Says Exam Cheating Prevention Guidelines Are Unworkable, Urges Suspension",
+   "titleKo": "인천교사노조, 내신 부정행위 예방 지침이 실행 불가능하다며 시행 중단 촉구",
+   "summary": "On Nov. 30, the Incheon Teachers' Union urged the Incheon Metropolitan Office of Education to suspend its anti-cheating guidelines for school exams, saying they ignore conditions at schools. The guidelines include placing at least two proctors in each room and checking students with metal detectors.",
+   "why": "If the way grade exams are run changes, the procedures students go through before and after tests will change too, and it ties into debates over fairness in education.",
+   "paragraphs": [
+    {
+     "en": "In a statement on Nov. 30, the Incheon Teachers' Union argued that the Incheon Metropolitan Office of Education's anti-cheating exam guidelines are unworkable because they ignore conditions at schools. It demanded that the office stop applying the new guidelines to all schools at once for this round of final exams.",
+     "ko": "인천교사노조는 30일 성명을 내고 인천시교육청의 내신시험 부정행위 예방 지침이 현장 여건을 고려하지 않은 실행 불가능한 지침이라고 주장했어요. 이번 기말고사에 새 지침을 일괄 적용하는 방침을 멈추라고 요구했어요.",
+     "sents": [
+      {
+       "en": "In a statement on Nov. 30, the Incheon Teachers' Union argued that the Incheon Metropolitan Office of Education's anti-cheating exam guidelines are unworkable because they ignore conditions at schools.",
+       "ko": "인천교사노조는 30일 성명을 내고 인천시교육청의 내신시험 부정행위 예방 지침이 현장 여건을 고려하지 않은 실행 불가능한 지침이라고 주장했어요."
+      },
+      {
+       "en": "It demanded that the office stop applying the new guidelines to all schools at once for this round of final exams.",
+       "ko": "이번 기말고사에 새 지침을 일괄 적용하는 방침을 멈추라고 요구했어요."
+      }
+     ]
+    },
+    {
+     "en": "Following Ministry of Education policy, the city office sent schools tougher guidelines calling for at least two proctors, student pledges and metal detector checks. The guidelines also include checking glasses, clothing and writing instruments every period. Because metal detectors are in short supply, the office set a policy of sharing them across regions.",
+     "ko": "시교육청은 교육부 방침에 따라 감독관 2인 이상 배치, 학생 서약서 작성, 금속탐지기 검사, 매 교시 안경·복장·필기구 확인 등을 담은 강화된 지침을 학교에 배포했어요. 금속탐지기가 부족해 시교육청은 권역별 공동 활용 방침을 세웠어요.",
+     "sents": [
+      {
+       "en": "Following Ministry of Education policy, the city office sent schools tougher guidelines calling for at least two proctors, student pledges and metal detector checks.",
+       "ko": "시교육청은 교육부 방침에 따라 감독관 2인 이상 배치, 학생 서약서 작성, 금속탐지기 검사 등을 담은 강화된 지침을 학교에 배포했어요."
+      },
+      {
+       "en": "The guidelines also include checking glasses, clothing and writing instruments every period.",
+       "ko": "매 교시 안경·복장·필기구 확인도 담겼어요."
+      },
+      {
+       "en": "Because metal detectors are in short supply, the office set a policy of sharing them across regions.",
+       "ko": "금속탐지기가 부족해 시교육청은 권역별 공동 활용 방침을 세웠어요."
+      }
+     ]
+    },
+    {
+     "en": "The union said schools do not have enough teachers to staff two-proctor rooms and hallway supervision. It added that handing out and collecting items every period greatly increases the workload of the exam headquarters. It also called collecting pledges and consent forms for electronic device checks inappropriate, and said another problem is that there is no standard for handling students who do not submit them.",
+     "ko": "노조는 1실 2인 감독과 복도 감독을 맡을 교원이 없고, 매 교시 물품 배부와 수거로 시험 본부의 업무가 크게 늘어난다고 밝혔어요. 서약서와 전자기기 검사 동의서를 받는 것도 부적절하며, 이를 내지 않는 학생을 처리할 기준이 없는 점도 문제라고 했어요.",
+     "sents": [
+      {
+       "en": "The union said schools do not have enough teachers to staff two-proctor rooms and hallway supervision.",
+       "ko": "노조는 1실 2인 감독과 복도 감독을 맡을 교원이 없다고 밝혔어요."
+      },
+      {
+       "en": "It added that handing out and collecting items every period greatly increases the workload of the exam headquarters.",
+       "ko": "매 교시 물품 배부와 수거로 시험 본부의 업무가 크게 늘어난다고도 했어요."
+      },
+      {
+       "en": "It also called collecting pledges and consent forms for electronic device checks inappropriate, and said another problem is that there is no standard for handling students who do not submit them.",
+       "ko": "서약서와 전자기기 검사 동의서를 받는 것도 부적절하며, 이를 내지 않는 학생을 처리할 기준이 없는 점도 문제라고 했어요."
+      }
+     ]
+    },
+    {
+     "en": "The union urged the office to take responsibility for the staff, equipment and budget needed to run exams and to stop demanding unnecessary consent forms. The union's position is that clear common standards on cheating must be put in place. The office's official position was not confirmed in this report.",
+     "ko": "노조는 시험 운영에 필요한 인력과 장비, 예산을 시교육청이 책임지고 불필요한 동의서 요구를 중단하라고 촉구했어요. 부정행위에 대한 명확한 공통 기준을 마련해야 한다는 입장이에요. 이번 보도에서 시교육청의 공식 입장은 확인되지 않았어요.",
+     "sents": [
+      {
+       "en": "The union urged the office to take responsibility for the staff, equipment and budget needed to run exams and to stop demanding unnecessary consent forms.",
+       "ko": "노조는 시험 운영에 필요한 인력과 장비, 예산을 시교육청이 책임지고 불필요한 동의서 요구를 중단하라고 촉구했어요."
+      },
+      {
+       "en": "The union's position is that clear common standards on cheating must be put in place.",
+       "ko": "부정행위에 대한 명확한 공통 기준을 마련해야 한다는 입장이에요."
+      },
+      {
+       "en": "The office's official position was not confirmed in this report.",
+       "ko": "이번 보도에서 시교육청의 공식 입장은 확인되지 않았어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "statement",
+     "meaning": "성명",
+     "level": 2
+    },
+    {
+     "text": "unworkable",
+     "meaning": "실행 불가능한",
+     "level": 3
+    },
+    {
+     "text": "demanded",
+     "meaning": "요구했다",
+     "level": 3
+    },
+    {
+     "text": "final exams",
+     "meaning": "기말고사",
+     "level": 1
+    },
+    {
+     "text": "guidelines",
+     "meaning": "지침",
+     "level": 2
+    },
+    {
+     "text": "tougher",
+     "meaning": "더 강화된",
+     "level": 2
+    },
+    {
+     "text": "proctors",
+     "meaning": "시험 감독관",
+     "level": 3
+    },
+    {
+     "text": "pledges",
+     "meaning": "서약서",
+     "level": 3
+    },
+    {
+     "text": "metal detector",
+     "meaning": "금속탐지기",
+     "level": 2
+    },
+    {
+     "text": "in short supply",
+     "meaning": "부족한",
+     "level": 3
+    },
+    {
+     "text": "workload",
+     "meaning": "업무량",
+     "level": 2
+    },
+    {
+     "text": "consent forms",
+     "meaning": "동의서",
+     "level": 3
+    },
+    {
+     "text": "inappropriate",
+     "meaning": "부적절한",
+     "level": 3
+    },
+    {
+     "text": "take responsibility",
+     "meaning": "책임지다",
+     "level": 3
+    },
+    {
+     "text": "urged",
+     "meaning": "촉구했다",
+     "level": 3
+    },
+    {
+     "text": "standards",
+     "meaning": "기준",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "인천교육청 부정행위 예방 지침에 교사들 \"실행 불가능\"",
+     "url": "https://www.yna.co.kr/view/AKR20261130135500065",
+     "publishedAt": "2026-11-30T15:57:01+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "인천교육청 부정행위 예방 지침에 교사들 \"실행 불가능\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870500",
+     "publishedAt": "2026-11-30T17:00:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-9",
+   "topic": "생활",
+   "title": "Flu Hospital Admissions Climb to 970, 37 Percent Above Last Season's Peak",
+   "titleKo": "독감 입원환자 970명, 지난 절기 최고치보다 37% 많아",
+   "summary": "According to the Korea Disease Control and Prevention Agency, flu hospitalizations rose to 970 in week 47, 37.0 percent more than last season's peak. The outbreak continues to be driven mainly by children and adolescents.",
+   "why": "With the outbreak continuing, it is time to keep up basic prevention such as hand washing and vaccination, and to check on older relatives' shots too.",
+   "paragraphs": [
+    {
+     "en": "According to the Korea Disease Control and Prevention Agency, hospital-level inpatients numbered 970 in week 47 (Nov. 15 to 21), rising for a fourth straight week. That is 37.0 percent more than the 708 recorded in week 48 of 2025, the peak of the last season. Inpatients at tertiary general hospitals also rose to 135, an increase for a sixth straight week.",
+     "ko": "질병관리청에 따르면 47주차(11월 15~21일) 병원급 입원환자는 970명으로 4주 연속 늘었어요. 지난 절기 정점인 2025년 48주의 708명보다 37.0% 많아요. 상급종합병원급 입원환자도 135명으로 6주 연속 증가했어요.",
+     "sents": [
+      {
+       "en": "According to the Korea Disease Control and Prevention Agency, hospital-level inpatients numbered 970 in week 47 (Nov. 15 to 21), rising for a fourth straight week.",
+       "ko": "질병관리청에 따르면 47주차(11월 15~21일) 병원급 입원환자는 970명으로 4주 연속 늘었어요."
+      },
+      {
+       "en": "That is 37.0 percent more than the 708 recorded in week 48 of 2025, the peak of the last season.",
+       "ko": "지난 절기 정점인 2025년 48주의 708명보다 37.0% 많아요."
+      },
+      {
+       "en": "Inpatients at tertiary general hospitals also rose to 135, an increase for a sixth straight week.",
+       "ko": "상급종합병원급 입원환자도 135명으로 6주 연속 증가했어요."
+      }
+     ]
+    },
+    {
+     "en": "There were 41.1 suspected flu cases per 1,000 outpatients, 3.2 times the 12.9 that marks an epidemic this season. That is lower than the 70.9 in the same period a year earlier, and the epidemic level is moderate, stage 2 of 4. By age, the rate was 100.5 for ages 7 to 12, 70.2 for ages 13 to 18 and 56.1 for ages 1 to 6.",
+     "ko": "외래환자 1천 명당 독감 의심환자는 41.1명으로, 이번 절기 유행 기준인 12.9명의 3.2배예요. 전년 같은 기간 70.9명보다는 낮고, 유행 단계는 4단계 중 2단계인 보통이에요. 연령별로는 7~12세가 100.5명, 13~18세가 70.2명, 1~6세가 56.1명이에요.",
+     "sents": [
+      {
+       "en": "There were 41.1 suspected flu cases per 1,000 outpatients, 3.2 times the 12.9 that marks an epidemic this season.",
+       "ko": "외래환자 1천 명당 독감 의심환자는 41.1명으로, 이번 절기 유행 기준인 12.9명의 3.2배예요."
+      },
+      {
+       "en": "That is lower than the 70.9 in the same period a year earlier, and the epidemic level is moderate, stage 2 of 4.",
+       "ko": "전년 같은 기간 70.9명보다는 낮고, 유행 단계는 4단계 중 2단계인 보통이에요."
+      },
+      {
+       "en": "By age, the rate was 100.5 for ages 7 to 12, 70.2 for ages 13 to 18 and 56.1 for ages 1 to 6.",
+       "ko": "연령별로는 7~12세가 100.5명, 13~18세가 70.2명, 1~6세가 56.1명이에요."
+      }
+     ]
+    },
+    {
+     "en": "The influenza detection rate in samples from suspected respiratory infection patients was 37.7 percent, up from 33.1 percent the previous week. In week 47, 43 deaths were reported among people who tested positive for influenza. Vaccination rates are 75.2 percent for those 65 and older and 60.4 percent for those aged 6 months to 14 years. Among people 65 and older, the rate for those under 70 is 66 percent, lower than the average.",
+     "ko": "호흡기 감염 의심환자 검체의 인플루엔자 검출률은 37.7%로 전주 33.1%보다 올랐고, 47주차에 인플루엔자 양성으로 신고된 사망자는 43명이에요. 예방접종률은 65세 이상 75.2%, 6개월~14세 60.4%예요. 65세 이상 중 70세 미만은 66%로 평균보다 낮아요.",
+     "sents": [
+      {
+       "en": "The influenza detection rate in samples from suspected respiratory infection patients was 37.7 percent, up from 33.1 percent the previous week.",
+       "ko": "호흡기 감염 의심환자 검체의 인플루엔자 검출률은 37.7%로 전주 33.1%보다 올랐어요."
+      },
+      {
+       "en": "In week 47, 43 deaths were reported among people who tested positive for influenza.",
+       "ko": "47주차에 인플루엔자 양성으로 신고된 사망자는 43명이에요."
+      },
+      {
+       "en": "Vaccination rates are 75.2 percent for those 65 and older and 60.4 percent for those aged 6 months to 14 years.",
+       "ko": "예방접종률은 65세 이상 75.2%, 6개월~14세 60.4%예요."
+      },
+      {
+       "en": "Among people 65 and older, the rate for those under 70 is 66 percent, lower than the average.",
+       "ko": "65세 이상 중 70세 미만은 66%로 평균보다 낮아요."
+      }
+     ]
+    },
+    {
+     "en": "The agency said people 65 and older have higher rates of hospitalization and death, and urged them to take part in the free vaccination program even now.",
+     "ko": "질병관리청은 65세 이상은 입원과 사망 비율이 더 높다며 지금이라도 무료 접종에 참여해 달라고 당부했어요.",
+     "sents": [
+      {
+       "en": "The agency said people 65 and older have higher rates of hospitalization and death, and urged them to take part in the free vaccination program even now.",
+       "ko": "질병관리청은 65세 이상은 입원과 사망 비율이 더 높다며 지금이라도 무료 접종에 참여해 달라고 당부했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "inpatients",
+     "meaning": "입원환자",
+     "level": 2
+    },
+    {
+     "text": "tertiary general hospitals",
+     "meaning": "상급종합병원",
+     "level": 3
+    },
+    {
+     "text": "outpatients",
+     "meaning": "외래환자",
+     "level": 2
+    },
+    {
+     "text": "suspected",
+     "meaning": "의심되는",
+     "level": 2
+    },
+    {
+     "text": "epidemic",
+     "meaning": "유행, 전염병",
+     "level": 3
+    },
+    {
+     "text": "moderate",
+     "meaning": "보통의",
+     "level": 2
+    },
+    {
+     "text": "detection rate",
+     "meaning": "검출률",
+     "level": 3
+    },
+    {
+     "text": "respiratory",
+     "meaning": "호흡기의",
+     "level": 3
+    },
+    {
+     "text": "tested positive",
+     "meaning": "양성 판정을 받았다",
+     "level": 2
+    },
+    {
+     "text": "vaccination",
+     "meaning": "예방접종",
+     "level": 2
+    },
+    {
+     "text": "influenza",
+     "meaning": "독감",
+     "level": 2
+    },
+    {
+     "text": "hospitalization",
+     "meaning": "입원",
+     "level": 2
+    },
+    {
+     "text": "urged",
+     "meaning": "당부했다",
+     "level": 3
+    },
+    {
+     "text": "peak",
+     "meaning": "정점",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "SBS",
+     "title": "독감 입원환자 970명…지난 절기 최고치보다 37% 많아",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869991",
+     "publishedAt": "2026-11-30T13:26:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-10",
+   "topic": "사회",
+   "title": "National Council of Judges Approves Opinion on Judicial Independence Tied to Chief Justice Impeachment",
+   "titleKo": "전국법관대표회의, 대법원장 탄핵 관련 사법부 독립 의견 표명 가결",
+   "summary": "At its second-half regular meeting on Nov. 30, the National Council of Judges backed a proposal to express its opinion on judicial independence, with 94 of 109 members present in favor. The council will then refine the wording of the agenda item and hold a final vote.",
+   "why": "Looking at the process courts use to gather opinions helps show how judicial independence connects to the fairness of trials in our daily lives.",
+   "paragraphs": [
+    {
+     "en": "The National Council of Judges held its regular second-half meeting for this year at the Judicial Research and Training Institute in Goyang, Gyeonggi Province, on Nov. 30. Two items, one on the push to impeach Chief Justice Cho Hee-dae and one on judicial independence, were formally placed on the agenda.",
+     "ko": "전국법관대표회의가 30일 경기 고양시 사법연수원에서 올해 하반기 정기회의를 열었어요. 이 자리에서 조희대 대법원장 탄핵 추진과 사법부 독립에 관한 안건 2건이 정식 안건으로 올라왔어요.",
+     "sents": [
+      {
+       "en": "The National Council of Judges held its regular second-half meeting for this year at the Judicial Research and Training Institute in Goyang, Gyeonggi Province, on Nov. 30.",
+       "ko": "전국법관대표회의가 30일 경기 고양시 사법연수원에서 올해 하반기 정기회의를 열었어요."
+      },
+      {
+       "en": "Two items, one on the push to impeach Chief Justice Cho Hee-dae and one on judicial independence, were formally placed on the agenda.",
+       "ko": "이 자리에서 조희대 대법원장 탄핵 추진과 사법부 독립에 관한 안건 2건이 정식 안건으로 올라왔어요."
+      }
+     ]
+    },
+    {
+     "en": "A total of three items were proposed on the spot. Two items, submitted by Presiding Judge Ryu Bong-geun of the Daejeon District Court's Cheonan Branch and Judge Kim Jin-won of the Incheon District Court, won the support of nine or more members. An item related to the re-recommendation of Supreme Court justices, submitted by Presiding Judge Song Seung-yong of the Seoul Central District Court, did not meet the endorsement requirement.",
+     "ko": "현장에서 발의된 안건은 모두 3건이었어요. 이 가운데 대전지법 천안지원 류봉근 부장판사와 인천지법 김진원 판사가 낸 2건이 법관대표 9명 이상의 동의를 얻었고, 서울중앙지법 송승용 부장판사가 낸 대법관 재제청 관련 안건은 동의 요건을 채우지 못했어요.",
+     "sents": [
+      {
+       "en": "A total of three items were proposed on the spot.",
+       "ko": "현장에서 발의된 안건은 모두 3건이었어요."
+      },
+      {
+       "en": "Two items, submitted by Presiding Judge Ryu Bong-geun of the Daejeon District Court's Cheonan Branch and Judge Kim Jin-won of the Incheon District Court, won the support of nine or more members.",
+       "ko": "이 가운데 대전지법 천안지원 류봉근 부장판사와 인천지법 김진원 판사가 낸 2건이 법관대표 9명 이상의 동의를 얻었어요."
+      },
+      {
+       "en": "An item related to the re-recommendation of Supreme Court justices, submitted by Presiding Judge Song Seung-yong of the Seoul Central District Court, did not meet the endorsement requirement.",
+       "ko": "서울중앙지법 송승용 부장판사가 낸 대법관 재제청 관련 안건은 동의 요건을 채우지 못했어요."
+      }
+     ]
+    },
+    {
+     "en": "Voting proceeds in stages. First, members were asked whether to express an opinion on judicial independence in the council's name, and 94 of the 109 members present voted in favor. If yes votes outnumber no votes, the two items are debated and the council chooses which one to use as the basis.",
+     "ko": "표결은 단계별로 진행돼요. 먼저 법관대표회의 이름으로 사법부 독립에 관한 의견을 표명할지를 물었고, 재석 109명 중 94명이 찬성했어요. 찬성이 더 많으면 두 안건을 토론한 뒤 어느 쪽을 바탕으로 할지 골라요.",
+     "sents": [
+      {
+       "en": "Voting proceeds in stages.",
+       "ko": "표결은 단계별로 진행돼요."
+      },
+      {
+       "en": "First, members were asked whether to express an opinion on judicial independence in the council's name, and 94 of the 109 members present voted in favor.",
+       "ko": "먼저 법관대표회의 이름으로 사법부 독립에 관한 의견을 표명할지를 물었고, 재석 109명 중 94명이 찬성했어요."
+      },
+      {
+       "en": "If yes votes outnumber no votes, the two items are debated and the council chooses which one to use as the basis.",
+       "ko": "찬성이 더 많으면 두 안건을 토론한 뒤 어느 쪽을 바탕으로 할지 골라요."
+      }
+     ]
+    },
+    {
+     "en": "The adopted item is scheduled to go to a final vote after its wording is revised and its content supplemented. The timing of the final vote and the official positions of the political camps did not appear in the articles reviewed.",
+     "ko": "채택된 안건은 문구 수정과 내용 보완을 거쳐 최종 표결에 부쳐질 예정이에요. 최종 표결 시점과 정치권 각 쪽의 공식 입장은 확인한 기사에 나오지 않았어요.",
+     "sents": [
+      {
+       "en": "The adopted item is scheduled to go to a final vote after its wording is revised and its content supplemented.",
+       "ko": "채택된 안건은 문구 수정과 내용 보완을 거쳐 최종 표결에 부쳐질 예정이에요."
+      },
+      {
+       "en": "The timing of the final vote and the official positions of the political camps did not appear in the articles reviewed.",
+       "ko": "최종 표결 시점과 정치권 각 쪽의 공식 입장은 확인한 기사에 나오지 않았어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "impeach",
+     "meaning": "탄핵하다",
+     "level": 3
+    },
+    {
+     "text": "judicial independence",
+     "meaning": "사법부 독립",
+     "level": 3
+    },
+    {
+     "text": "agenda",
+     "meaning": "안건, 의제",
+     "level": 2
+    },
+    {
+     "text": "formally",
+     "meaning": "정식으로",
+     "level": 2
+    },
+    {
+     "text": "proposed",
+     "meaning": "발의했다",
+     "level": 2
+    },
+    {
+     "text": "presiding judge",
+     "meaning": "부장판사",
+     "level": 3
+    },
+    {
+     "text": "District Court",
+     "meaning": "지방법원",
+     "level": 2
+    },
+    {
+     "text": "endorsement requirement",
+     "meaning": "동의 요건",
+     "level": 3
+    },
+    {
+     "text": "in stages",
+     "meaning": "단계별로",
+     "level": 2
+    },
+    {
+     "text": "in favor",
+     "meaning": "찬성하는",
+     "level": 2
+    },
+    {
+     "text": "outnumber",
+     "meaning": "수가 더 많다",
+     "level": 3
+    },
+    {
+     "text": "debated",
+     "meaning": "토론했다",
+     "level": 2
+    },
+    {
+     "text": "basis",
+     "meaning": "바탕, 근거",
+     "level": 2
+    },
+    {
+     "text": "supplemented",
+     "meaning": "보완했다",
+     "level": 3
+    },
+    {
+     "text": "scheduled",
+     "meaning": "예정된",
+     "level": 2
+    },
+    {
+     "text": "positions",
+     "meaning": "입장",
+     "level": 2
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg",
+    "author": "Seoul Institute",
+    "license": "CC BY 4.0"
+   },
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "법관대표회의서 '대법원장 탄핵' 관련 안건 상정…표결 예정(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261130144951004",
+     "publishedAt": "2026-11-30T17:03:25+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "[속보]법관대표회의, ‘대법원장 탄핵 관련 사법 독립’ 안건 2건 상정",
+     "url": "https://www.khan.co.kr/article/202611301642011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-11-30T16:42:01+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "[속보] 법관대표회의 '탄핵 의견표명' 재석 109명 중 94명 찬성",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870528",
+     "publishedAt": "2026-11-30T17:13:00+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "[속보] 전국법관대표회의, ‘대법원장 탄핵’ 관련 의견 표명키로",
+     "url": "https://www.mk.co.kr/news/society/12221855",
+     "publishedAt": "2026-12-01T02:11:24+09:00"
+    },
+    {
+     "name": "조선일보",
+     "title": "[속보] 법관대표회의, 사법권 독립 관련 안건 상정…논의 시작",
+     "url": "https://www.chosun.com/national/court_law/2026/11/30/243XL4OOCZBOHB54727VOLYWXE/",
+     "publishedAt": "2026-11-30T16:32:03+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "[속보] 전국법관대표회의 '사법부 독립' 안건 상정",
+     "url": "https://www.hankyung.com/article/2026113095847",
+     "publishedAt": "2026-11-30T16:26:21+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-11",
+   "topic": "IT·과학",
+   "title": "ChatGPT Marks Fourth Anniversary as Korean Users Climb Over 40% and AI Agent Use Ranks Third Globally",
+   "titleKo": "챗GPT 4주년, 한국 이용자 40% 넘게 늘고 AI 에이전트 이용은 세계 3위",
+   "summary": "OpenAI's “ChatGPT 2026 Review,” released on Nov. 30, shows that weekly active users in South Korea rose by more than 40% in a single year. Korea also ranks third in the world for weekly users of Dots, the company's personal AI agent.",
+   "why": "More people are using AI for study and job preparation, such as translation, file analysis and speaking practice, so this is a good moment for college students to reflect on how they use it.",
+   "paragraphs": [
+    {
+     "en": "To mark the fourth anniversary of ChatGPT's launch, OpenAI released its “ChatGPT 2026 Review” on Nov. 30. Weekly active ChatGPT users in South Korea grew by more than 40% over the past year, and the country ranks among the top five worldwide in subscribers to the paid Pro plan.",
+     "ko": "오픈AI는 챗GPT 공개 4주년을 맞아 30일 '챗GPT 2026 리뷰'를 내놓았어요. 한국의 챗GPT 주간 활성 이용자 수는 1년 사이 40% 이상 늘었고, 유료 요금제 프로의 구독자 수는 세계 5위권이에요.",
+     "sents": [
+      {
+       "en": "To mark the fourth anniversary of ChatGPT's launch, OpenAI released its “ChatGPT 2026 Review” on Nov. 30.",
+       "ko": "오픈AI는 챗GPT 공개 4주년을 맞아 30일 '챗GPT 2026 리뷰'를 내놓았어요."
+      },
+      {
+       "en": "Weekly active ChatGPT users in South Korea grew by more than 40% over the past year, and the country ranks among the top five worldwide in subscribers to the paid Pro plan.",
+       "ko": "한국의 챗GPT 주간 활성 이용자 수는 1년 사이 40% 이상 늘었고, 유료 요금제 프로의 구독자 수는 세계 5위권이에요."
+      }
+     ]
+    },
+    {
+     "en": "Dots is a personal AI agent from OpenAI that keeps working on assigned tasks even after a conversation has ended. Using material from apps the user has approved, it can compare accommodations that fit a travel schedule or draft a project plan from scattered documents. Users set which apps the agent can access and what range of tasks it can handle.",
+     "ko": "닷츠는 오픈AI가 내놓은 개인 AI 에이전트로, 대화가 끝난 뒤에도 맡긴 일을 이어서 처리해요. 이용자가 허용한 앱의 자료로 여행 일정에 맞는 숙소를 비교하거나 흩어진 문서로 기획 초안을 쓸 수 있어요. 접근할 앱과 작업 범위는 이용자가 정해요.",
+     "sents": [
+      {
+       "en": "Dots is a personal AI agent from OpenAI that keeps working on assigned tasks even after a conversation has ended.",
+       "ko": "닷츠는 오픈AI가 내놓은 개인 AI 에이전트로, 대화가 끝난 뒤에도 맡긴 일을 이어서 처리해요."
+      },
+      {
+       "en": "Using material from apps the user has approved, it can compare accommodations that fit a travel schedule or draft a project plan from scattered documents.",
+       "ko": "이용자가 허용한 앱의 자료로 여행 일정에 맞는 숙소를 비교하거나 흩어진 문서로 기획 초안을 쓸 수 있어요."
+      },
+      {
+       "en": "Users set which apps the agent can access and what range of tasks it can handle.",
+       "ko": "접근할 앱과 작업 범위는 이용자가 정해요."
+      }
+     ]
+    },
+    {
+     "en": "An analysis of usage in Korea found that about three in 10 users asked ChatGPT to analyze files or find information inside them. About a third received help with translation or language, and translation between Korean and English was the most common.",
+     "ko": "국내 이용 현황 분석에서는 이용자 10명 중 약 3명이 파일 분석이나 파일 속 정보 찾기를 요청했어요. 약 3분의 1은 번역이나 언어 도움을 받았고, 한국어와 영어 간 번역이 가장 많았어요.",
+     "sents": [
+      {
+       "en": "An analysis of usage in Korea found that about three in 10 users asked ChatGPT to analyze files or find information inside them.",
+       "ko": "국내 이용 현황 분석에서는 이용자 10명 중 약 3명이 파일 분석이나 파일 속 정보 찾기를 요청했어요."
+      },
+      {
+       "en": "About a third received help with translation or language, and translation between Korean and English was the most common.",
+       "ko": "약 3분의 1은 번역이나 언어 도움을 받았고, 한국어와 영어 간 번역이 가장 많았어요."
+      }
+     ]
+    },
+    {
+     "en": "Total time spent in voice conversations more than doubled from the previous year, and about 85% of voice conversations for education and learning involved preparation and practice. OpenAI said that through Dots it is expanding from answering questions to carrying out tasks that users hand over.",
+     "ko": "음성 대화 총시간은 전년의 두 배 이상으로 늘었고, 교육·학습 목적 음성 대화의 약 85%는 준비와 연습에 관한 내용이었어요. 오픈AI는 닷츠를 통해 질문에 답하는 데서 맡긴 일을 수행하는 단계로 넓혀 가고 있다고 밝혔어요.",
+     "sents": [
+      {
+       "en": "Total time spent in voice conversations more than doubled from the previous year, and about 85% of voice conversations for education and learning involved preparation and practice.",
+       "ko": "음성 대화 총시간은 전년의 두 배 이상으로 늘었고, 교육·학습 목적 음성 대화의 약 85%는 준비와 연습에 관한 내용이었어요."
+      },
+      {
+       "en": "OpenAI said that through Dots it is expanding from answering questions to carrying out tasks that users hand over.",
+       "ko": "오픈AI는 닷츠를 통해 질문에 답하는 데서 맡긴 일을 수행하는 단계로 넓혀 가고 있다고 밝혔어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "fourth anniversary",
+     "meaning": "4주년",
+     "level": 1
+    },
+    {
+     "text": "weekly active",
+     "meaning": "주간 활성(주 1회 이상 이용한)",
+     "level": 2
+    },
+    {
+     "text": "subscribers",
+     "meaning": "구독자",
+     "level": 2
+    },
+    {
+     "text": "paid Pro plan",
+     "meaning": "유료 요금제 프로",
+     "level": 2
+    },
+    {
+     "text": "personal AI agent",
+     "meaning": "개인 AI 에이전트",
+     "level": 2
+    },
+    {
+     "text": "assigned tasks",
+     "meaning": "맡긴 일",
+     "level": 2
+    },
+    {
+     "text": "accommodations",
+     "meaning": "숙소",
+     "level": 2
+    },
+    {
+     "text": "scattered documents",
+     "meaning": "흩어져 있는 문서",
+     "level": 3
+    },
+    {
+     "text": "draft",
+     "meaning": "초안을 쓰다",
+     "level": 2
+    },
+    {
+     "text": "analyze files",
+     "meaning": "파일을 분석하다",
+     "level": 2
+    },
+    {
+     "text": "more than doubled",
+     "meaning": "두 배 넘게 늘었다",
+     "level": 3
+    },
+    {
+     "text": "voice conversations",
+     "meaning": "음성 대화",
+     "level": 2
+    },
+    {
+     "text": "preparation and practice",
+     "meaning": "준비와 연습",
+     "level": 2
+    },
+    {
+     "text": "carrying out",
+     "meaning": "수행하다",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "국내 챗GPT 주간이용자 수 40%↑…'닷츠' 이용자는 세계 3위",
+     "url": "https://www.yna.co.kr/view/AKR20261130144400017",
+     "publishedAt": "2026-11-30T16:48:52+09:00"
+    },
+    {
+     "name": "지디넷코리아",
+     "title": "챗GPT 4년, 달라진 한국인 AI 활용법…문서 분석하고 업무 맡긴다",
+     "url": "https://zdnet.co.kr/view/?no=20261130155006",
+     "publishedAt": "2026-11-30T15:52:45+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-12",
+   "topic": "일자리",
+   "title": "Bank of Korea Says Chip Boom Is Concentrated in a Few Firms, Leaving Job Growth Behind",
+   "titleKo": "한국은행, 반도체 호황이 일부 기업에 쏠려 일자리는 덜 늘었다고 분석",
+   "summary": "In a report released on Nov. 30, the Bank of Korea said this year's AI-related exports have grown more than fourfold from 2023, yet the number of jobs they support rose only about 20%. It described the boom as a concentrated one, centered on a few companies, items and a particular country.",
+   "why": "The analysis says the semiconductor boom is not spreading widely to suppliers and jobs, which helps college students preparing for the job market understand how industry is structured.",
+   "paragraphs": [
+    {
+     "en": "In its report “AI Diffusion and Changes in Global Real Supply Chains,” released on Nov. 30, the Bank of Korea said the chip-led AI export boom has not fed enough into employment. This year's AI-related exports are more than four times their 2023 level in dollar terms. By contrast, the number of jobs induced by AI-related exports rose about 20%, from 745,000 to 896,000.",
+     "ko": "한국은행은 30일 발표한 보고서 'AI 확산과 글로벌 실물 공급망 변화'에서 반도체 중심의 AI 수출 호황이 고용으로 충분히 이어지지 않았다고 진단했어요. 올해 AI 관련 수출액은 달러 기준으로 2023년의 4배 이상이에요. 반면 AI 관련 취업 유발 인원은 74만 5000명에서 89만 6000명으로 약 20% 늘었어요.",
+     "sents": [
+      {
+       "en": "In its report “AI Diffusion and Changes in Global Real Supply Chains,” released on Nov. 30, the Bank of Korea said the chip-led AI export boom has not fed enough into employment.",
+       "ko": "한국은행은 30일 발표한 보고서 'AI 확산과 글로벌 실물 공급망 변화'에서 반도체 중심의 AI 수출 호황이 고용으로 충분히 이어지지 않았다고 진단했어요."
+      },
+      {
+       "en": "This year's AI-related exports are more than four times their 2023 level in dollar terms.",
+       "ko": "올해 AI 관련 수출액은 달러 기준으로 2023년의 4배 이상이에요."
+      },
+      {
+       "en": "By contrast, the number of jobs induced by AI-related exports rose about 20%, from 745,000 to 896,000.",
+       "ko": "반면 AI 관련 취업 유발 인원은 74만 5000명에서 89만 6000명으로 약 20% 늘었어요."
+      }
+     ]
+    },
+    {
+     "en": "The bank cited weaker spillover effects on suppliers. The share of domestically made intermediate goods used in chip production fell from 54.5% in 2020 to 40.8% in 2024. Indirect value added generated per 100 won of AI-related exports stood at 18.2 won, about half the 34-won average of the five major export industries.",
+     "ko": "한은은 협력업체로 퍼지는 효과가 약해진 점을 이유로 들었어요. 반도체 생산에 쓰이는 국산 중간재 비중은 2020년 54.5%에서 2024년 40.8%로 낮아졌어요. AI 관련 수출 100원당 간접 부가가치 유발액은 18.2원으로, 5대 주요 수출산업 평균인 34원의 절반 수준이에요.",
+     "sents": [
+      {
+       "en": "The bank cited weaker spillover effects on suppliers.",
+       "ko": "한은은 협력업체로 퍼지는 효과가 약해진 점을 이유로 들었어요."
+      },
+      {
+       "en": "The share of domestically made intermediate goods used in chip production fell from 54.5% in 2020 to 40.8% in 2024.",
+       "ko": "반도체 생산에 쓰이는 국산 중간재 비중은 2020년 54.5%에서 2024년 40.8%로 낮아졌어요."
+      },
+      {
+       "en": "Indirect value added generated per 100 won of AI-related exports stood at 18.2 won, about half the 34-won average of the five major export industries.",
+       "ko": "AI 관련 수출 100원당 간접 부가가치 유발액은 18.2원으로, 5대 주요 수출산업 평균인 34원의 절반 수준이에요."
+      }
+     ]
+    },
+    {
+     "en": "Indirect jobs created through suppliers per 1 billion won of exports came to 1.5, below the five-industry average of 3.2. About 81% of the increase in operating profit at listed companies in the first three quarters of this year came from Samsung Electronics and SK hynix. In addition, 76.8% of the computing capacity of large AI clusters is concentrated in the United States.",
+     "ko": "수출 10억 원당 협력업체를 통한 간접 취업 유발 인원도 1.5명으로 5대 산업 평균 3.2명에 못 미쳤어요. 올해 1~3분기 상장기업 영업이익 증가분의 약 81%는 삼성전자와 SK하이닉스에서 나왔어요. 또 대형 AI 클러스터 연산능력의 76.8%가 미국에 몰려 있어요.",
+     "sents": [
+      {
+       "en": "Indirect jobs created through suppliers per 1 billion won of exports came to 1.5, below the five-industry average of 3.2.",
+       "ko": "수출 10억 원당 협력업체를 통한 간접 취업 유발 인원도 1.5명으로 5대 산업 평균 3.2명에 못 미쳤어요."
+      },
+      {
+       "en": "About 81% of the increase in operating profit at listed companies in the first three quarters of this year came from Samsung Electronics and SK hynix.",
+       "ko": "올해 1~3분기 상장기업 영업이익 증가분의 약 81%는 삼성전자와 SK하이닉스에서 나왔어요."
+      },
+      {
+       "en": "In addition, 76.8% of the computing capacity of large AI clusters is concentrated in the United States.",
+       "ko": "또 대형 AI 클러스터 연산능력의 76.8%가 미국에 몰려 있어요."
+      }
+     ]
+    },
+    {
+     "en": "The Bank of Korea warned that if external demand or memory prices adjust, the shock could be passed on quickly and sharply through a small number of items and companies. It said policy focus should shift from the size of exports to spreading the gains widely and durably across the economy. It also proposed broadening the participation of domestic materials, parts and equipment companies in supply chains.",
+     "ko": "한은은 대외 수요나 메모리 가격이 조정되면 충격이 소수 품목과 기업을 통해 빠르고 크게 전달될 수 있다고 우려했어요. 정책 초점을 수출 규모에서 성과를 경제 전반에 넓고 오래 퍼뜨리는 쪽으로 옮겨야 한다고 밝혔어요. 국내 소재·부품·장비 기업의 공급망 참여를 넓히자는 제언도 내놨어요.",
+     "sents": [
+      {
+       "en": "The Bank of Korea warned that if external demand or memory prices adjust, the shock could be passed on quickly and sharply through a small number of items and companies.",
+       "ko": "한은은 대외 수요나 메모리 가격이 조정되면 충격이 소수 품목과 기업을 통해 빠르고 크게 전달될 수 있다고 우려했어요."
+      },
+      {
+       "en": "It said policy focus should shift from the size of exports to spreading the gains widely and durably across the economy.",
+       "ko": "정책 초점을 수출 규모에서 성과를 경제 전반에 넓고 오래 퍼뜨리는 쪽으로 옮겨야 한다고 밝혔어요."
+      },
+      {
+       "en": "It also proposed broadening the participation of domestic materials, parts and equipment companies in supply chains.",
+       "ko": "국내 소재·부품·장비 기업의 공급망 참여를 넓히자는 제언도 내놨어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "chip-led",
+     "meaning": "반도체가 이끄는",
+     "level": 2
+    },
+    {
+     "text": "employment",
+     "meaning": "고용",
+     "level": 2
+    },
+    {
+     "text": "induced",
+     "meaning": "유발된",
+     "level": 3
+    },
+    {
+     "text": "spillover effects",
+     "meaning": "파급 효과",
+     "level": 3
+    },
+    {
+     "text": "suppliers",
+     "meaning": "협력업체",
+     "level": 2
+    },
+    {
+     "text": "intermediate goods",
+     "meaning": "중간재",
+     "level": 3
+    },
+    {
+     "text": "indirect value added",
+     "meaning": "간접 부가가치",
+     "level": 4
+    },
+    {
+     "text": "operating profit",
+     "meaning": "영업이익",
+     "level": 3
+    },
+    {
+     "text": "listed companies",
+     "meaning": "상장기업",
+     "level": 3
+    },
+    {
+     "text": "computing capacity",
+     "meaning": "연산능력",
+     "level": 3
+    },
+    {
+     "text": "external demand",
+     "meaning": "대외 수요",
+     "level": 3
+    },
+    {
+     "text": "memory prices",
+     "meaning": "메모리 가격",
+     "level": 2
+    },
+    {
+     "text": "supply chains",
+     "meaning": "공급망",
+     "level": 3
+    },
+    {
+     "text": "by contrast",
+     "meaning": "반면에",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "경향신문",
+     "title": "‘반도체 집중형 호황’에 경고음 울린 한은···“메모리 가격 조정 땐 경제 충격 클 수도”",
+     "url": "https://www.khan.co.kr/article/202611301657001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-11-30T16:57:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-13",
+   "topic": "경제",
+   "title": "Won Strengthens to 1,324.8 Per Dollar on Stock Rally as Won-Yen Rate Hits 19-Year Low",
+   "titleKo": "증시 강세에 환율 1,324.8원으로 하락, 원/엔은 19년 만에 최저",
+   "summary": "On Nov. 30, the won closed at 1,324.8 per dollar, down 13.1 won from the previous trading day and the lowest level in a month. The won-yen cross rate fell to 829.56 won per 100 yen, the lowest since December 2007.",
+   "why": "Exchange rates affect the cost of overseas travel, study abroad and imported goods, so they hit close to home for college students' spending.",
+   "paragraphs": [
+    {
+     "en": "On the Seoul foreign exchange market on Nov. 30, the won-dollar rate stood at 1,324.8 won as of 3:30 p.m., down 13.1 won from the previous trading day. It opened at 1,335.0 won and briefly climbed to 1,344.3 won in the morning before reversing course. The rate returned to the 1,320s for the first time in seven trading days, since the 19th, and hit its lowest level in a month, since Oct. 27.",
+     "ko": "30일 서울 외환시장에서 원/달러 환율은 오후 3시 30분 기준 1,324.8원으로 전 거래일보다 13.1원 내렸어요. 1,335.0원에 거래를 시작해 오전 한때 1,344.3원까지 올랐다가 방향을 틀었어요. 1,320원대는 지난 19일 이후 7거래일 만이고, 10월 27일 이후 한 달 만의 최저 수준이에요.",
+     "sents": [
+      {
+       "en": "On the Seoul foreign exchange market on Nov. 30, the won-dollar rate stood at 1,324.8 won as of 3:30 p.m., down 13.1 won from the previous trading day.",
+       "ko": "30일 서울 외환시장에서 원/달러 환율은 오후 3시 30분 기준 1,324.8원으로 전 거래일보다 13.1원 내렸어요."
+      },
+      {
+       "en": "It opened at 1,335.0 won and briefly climbed to 1,344.3 won in the morning before reversing course.",
+       "ko": "1,335.0원에 거래를 시작해 오전 한때 1,344.3원까지 올랐다가 방향을 틀었어요."
+      },
+      {
+       "en": "The rate returned to the 1,320s for the first time in seven trading days, since the 19th, and hit its lowest level in a month, since Oct. 27.",
+       "ko": "1,320원대는 지난 19일 이후 7거래일 만이고, 10월 27일 이후 한 달 만의 최저 수준이에요."
+      }
+     ]
+    },
+    {
+     "en": "Yonhap News Agency reported that hopes for deployment of the Securities Market Stabilization Fund lifted the KOSPI and that heavy buying by foreign investors pushed the exchange rate down. Dollar sales by exporters at the end of the month also played a part. The KOSPI closed up 305.49 points, or 6.21%, at 5,221.17, and foreign investors were net buyers of 2.8857 trillion won on the main market.",
+     "ko": "연합뉴스는 증권시장안정펀드, 즉 증안펀드 투입 기대감에 코스피가 오르고 외국인이 대규모로 주식을 산 점이 환율 하락을 이끌었다고 전했어요. 월말을 맞아 수출업체의 달러 매도 물량이 나온 점도 영향을 줬어요. 이날 코스피는 305.49포인트(6.21%) 오른 5,221.17에 마쳤고, 외국인은 유가증권시장에서 2조8천857억원을 순매수했어요.",
+     "sents": [
+      {
+       "en": "Yonhap News Agency reported that hopes for deployment of the Securities Market Stabilization Fund lifted the KOSPI and that heavy buying by foreign investors pushed the exchange rate down.",
+       "ko": "연합뉴스는 증권시장안정펀드, 즉 증안펀드 투입 기대감에 코스피가 오르고 외국인이 대규모로 주식을 산 점이 환율 하락을 이끌었다고 전했어요."
+      },
+      {
+       "en": "Dollar sales by exporters at the end of the month also played a part.",
+       "ko": "월말을 맞아 수출업체의 달러 매도 물량이 나온 점도 영향을 줬어요."
+      },
+      {
+       "en": "The KOSPI closed up 305.49 points, or 6.21%, at 5,221.17, and foreign investors were net buyers of 2.8857 trillion won on the main market.",
+       "ko": "이날 코스피는 305.49포인트(6.21%) 오른 5,221.17에 마쳤고, 외국인은 유가증권시장에서 2조8천857억원을 순매수했어요."
+      }
+     ]
+    },
+    {
+     "en": "A stronger won and a weaker yen combined to push the won-yen cross rate down 10.14 won from the previous day to 829.56 won per 100 yen. It slid as low as 829.19 won during the session. That is the lowest level in about 19 years, since the rate stood at 829.17 won in December 2007.",
+     "ko": "원화 강세와 엔화 약세가 겹치면서 원/엔 재정환율은 100엔당 829.56원으로 전날보다 10.14원 내렸어요. 장중에는 829.19원까지 떨어졌어요. 2007년 12월의 829.17원 이후 약 19년 만에 가장 낮은 수준이에요.",
+     "sents": [
+      {
+       "en": "A stronger won and a weaker yen combined to push the won-yen cross rate down 10.14 won from the previous day to 829.56 won per 100 yen.",
+       "ko": "원화 강세와 엔화 약세가 겹치면서 원/엔 재정환율은 100엔당 829.56원으로 전날보다 10.14원 내렸어요."
+      },
+      {
+       "en": "It slid as low as 829.19 won during the session.",
+       "ko": "장중에는 829.19원까지 떨어졌어요."
+      },
+      {
+       "en": "That is the lowest level in about 19 years, since the rate stood at 829.17 won in December 2007.",
+       "ko": "2007년 12월의 829.17원 이후 약 19년 만에 가장 낮은 수준이에요."
+      }
+     ]
+    },
+    {
+     "en": "On the same day, the financial sector decided to expand the Securities Market Stabilization Fund, now in the 10 trillion won range, in response to recent stock market volatility. It also decided to begin paying in capital contributions on the existing commitments of 10.76 trillion won.",
+     "ko": "이날 금융권은 최근 증시 변동성에 대응해 현재 10조원대인 증안펀드 규모를 확대하기로 했어요. 기존 약정액 10조7천600억원에 대한 출자금 납입도 시작하기로 했어요.",
+     "sents": [
+      {
+       "en": "On the same day, the financial sector decided to expand the Securities Market Stabilization Fund, now in the 10 trillion won range, in response to recent stock market volatility.",
+       "ko": "이날 금융권은 최근 증시 변동성에 대응해 현재 10조원대인 증안펀드 규모를 확대하기로 했어요."
+      },
+      {
+       "en": "It also decided to begin paying in capital contributions on the existing commitments of 10.76 trillion won.",
+       "ko": "기존 약정액 10조7천600억원에 대한 출자금 납입도 시작하기로 했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "foreign exchange market",
+     "meaning": "외환시장",
+     "level": 3
+    },
+    {
+     "text": "trading day",
+     "meaning": "거래일",
+     "level": 2
+    },
+    {
+     "text": "reversing course",
+     "meaning": "방향을 바꿈",
+     "level": 3
+    },
+    {
+     "text": "heavy buying",
+     "meaning": "대규모 매수",
+     "level": 2
+    },
+    {
+     "text": "foreign investors",
+     "meaning": "외국인 투자자",
+     "level": 2
+    },
+    {
+     "text": "exporters",
+     "meaning": "수출업체",
+     "level": 2
+    },
+    {
+     "text": "net buyers",
+     "meaning": "순매수자",
+     "level": 4
+    },
+    {
+     "text": "cross rate",
+     "meaning": "재정환율",
+     "level": 4
+    },
+    {
+     "text": "stronger won",
+     "meaning": "원화 강세",
+     "level": 3
+    },
+    {
+     "text": "weaker yen",
+     "meaning": "엔화 약세",
+     "level": 3
+    },
+    {
+     "text": "slid",
+     "meaning": "미끄러지듯 떨어졌다",
+     "level": 3
+    },
+    {
+     "text": "volatility",
+     "meaning": "변동성",
+     "level": 3
+    },
+    {
+     "text": "capital contributions",
+     "meaning": "출자금",
+     "level": 4
+    },
+    {
+     "text": "commitments",
+     "meaning": "약정액",
+     "level": 4
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "증시 강세에 환율 1,320원대 하락…원/엔 19년만 최저 경신",
+     "url": "https://www.yna.co.kr/view/AKR20261130136900002",
+     "publishedAt": "2026-11-30T16:06:27+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "증시 강세에 환율 1,320원대 하락…원·엔 19년만 최저 경신",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870436",
+     "publishedAt": "2026-11-30T16:26:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-11-30-pm-14",
+   "topic": "IT·과학",
+   "title": "Platforms Block AI Agents That Shop and Book Tickets on Users' Behalf Amid Fairness Concerns",
+   "titleKo": "쇼핑·예매를 대신하는 AI 에이전트, 플랫폼들이 접속 막는다",
+   "summary": "As AI agents take over everything from search to booking and payment, Coupang, Korail and Musinsa are restricting their access. Fairness over limited opportunities and control of the platform are cited as the reasons.",
+   "why": "Whether AI is used for ticketing or product-review campaigns that college students often rely on bears directly on the fairness of opportunities.",
+   "paragraphs": [
+    {
+     "en": "Coupang will change its usage policy on the 4th of next month, requiring prior approval or a permitted method for access by automated means such as AI agents. Korail has blocked AI agents from its KTX booking system, and repeated blocks can lead to permanent suspension of a membership account. Musinsa has made applications for its product-review campaigns available only on its mobile app and added a step to detect bots.",
+     "ko": "쿠팡은 다음 달 4일부터 AI 에이전트 등 자동화 수단으로 접속하려면 사전 승인을 받거나 허용된 방식을 쓰도록 이용정책을 바꿔요. 코레일은 AI 에이전트의 KTX 예매 시스템 접근을 막았고, 차단이 쌓이면 멤버십 계정이 영구 정지될 수 있어요. 무신사는 체험단 신청을 모바일 앱 전용으로 바꾸고 봇 판별 절차를 더했어요.",
+     "sents": [
+      {
+       "en": "Coupang will change its usage policy on the 4th of next month, requiring prior approval or a permitted method for access by automated means such as AI agents.",
+       "ko": "쿠팡은 다음 달 4일부터 AI 에이전트 등 자동화 수단으로 접속하려면 사전 승인을 받거나 허용된 방식을 쓰도록 이용정책을 바꿔요."
+      },
+      {
+       "en": "Korail has blocked AI agents from its KTX booking system, and repeated blocks can lead to permanent suspension of a membership account.",
+       "ko": "코레일은 AI 에이전트의 KTX 예매 시스템 접근을 막았고, 차단이 쌓이면 멤버십 계정이 영구 정지될 수 있어요."
+      },
+      {
+       "en": "Musinsa has made applications for its product-review campaigns available only on its mobile app and added a step to detect bots.",
+       "ko": "무신사는 체험단 신청을 모바일 앱 전용으로 바꾸고 봇 판별 절차를 더했어요."
+      }
+     ]
+    },
+    {
+     "en": "One factor is that an AI placing orders and payments through a customer's account would need access to personal and payment information. There is also concern that if AI picks products first, platforms will lose chances to show search ads and recommendations. Naver restricts outside AI's access to its shopping data, while Gmarket plans to expand its use of AI actively.",
+     "ko": "배경에는 AI가 고객 계정으로 주문·결제까지 하려면 개인정보와 결제 정보에 접근해야 한다는 점이 있어요. AI가 상품을 먼저 고르면 플랫폼의 검색 광고와 추천 노출 기회도 줄어든다는 우려도 있어요. 네이버는 외부 AI의 쇼핑 데이터 접근을 제한하고, G마켓은 AI 활용을 적극 넓히겠다는 방침이에요.",
+     "sents": [
+      {
+       "en": "One factor is that an AI placing orders and payments through a customer's account would need access to personal and payment information.",
+       "ko": "배경에는 AI가 고객 계정으로 주문·결제까지 하려면 개인정보와 결제 정보에 접근해야 한다는 점이 있어요."
+      },
+      {
+       "en": "There is also concern that if AI picks products first, platforms will lose chances to show search ads and recommendations.",
+       "ko": "AI가 상품을 먼저 고르면 플랫폼의 검색 광고와 추천 노출 기회도 줄어든다는 우려도 있어요."
+      },
+      {
+       "en": "Naver restricts outside AI's access to its shopping data, while Gmarket plans to expand its use of AI actively.",
+       "ko": "네이버는 외부 AI의 쇼핑 데이터 접근을 제한하고, G마켓은 AI 활용을 적극 넓히겠다는 방침이에요."
+      }
+     ]
+    },
+    {
+     "en": "Consumers' reactions differ. In an August survey of 1,000 adults by Embrain Trend Monitor, 54.2% had used an AI shopping agent and 78.4% said they were willing to use one. And 74.0% answered that a person should make the final payment.",
+     "ko": "소비자 반응은 달라요. 엠브레인 트렌드모니터가 8월 성인 1천 명에게 물은 결과 AI 쇼핑 에이전트 이용 경험은 54.2%, 이용 의향은 78.4%였어요. 최종 결제는 사람이 해야 한다는 응답도 74.0%였어요.",
+     "sents": [
+      {
+       "en": "Consumers' reactions differ.",
+       "ko": "소비자 반응은 달라요."
+      },
+      {
+       "en": "In an August survey of 1,000 adults by Embrain Trend Monitor, 54.2% had used an AI shopping agent and 78.4% said they were willing to use one.",
+       "ko": "엠브레인 트렌드모니터가 8월 성인 1천 명에게 물은 결과 AI 쇼핑 에이전트 이용 경험은 54.2%, 이용 의향은 78.4%였어요."
+      },
+      {
+       "en": "And 74.0% answered that a person should make the final payment.",
+       "ko": "최종 결제는 사람이 해야 한다는 응답도 74.0%였어요."
+      }
+     ]
+    },
+    {
+     "en": "Overseas, Amazon is pursuing a lawsuit to block Perplexity's AI browser from accessing its site. On the 25th, the Ministry of Science and ICT said it would review a legal definition of AI agents and ways to regulate them under the AI Basic Act framework. A professor said the scope of use and whether to block access should be reviewed so that no user loses an opportunity because of whether they use AI.",
+     "ko": "해외에서는 아마존이 퍼플렉시티의 AI 브라우저 접근을 막으려 소송을 진행 중이에요. 과학기술정보통신부는 25일 AI 에이전트의 법적 정의와 규율 방안을 AI 기본법 체계에서 검토하겠다고 밝혔어요. 한 교수는 AI 이용 여부로 기회를 잃는 이용자가 없도록 이용 범위와 차단 여부를 검토해야 한다고 말했어요.",
+     "sents": [
+      {
+       "en": "Overseas, Amazon is pursuing a lawsuit to block Perplexity's AI browser from accessing its site.",
+       "ko": "해외에서는 아마존이 퍼플렉시티의 AI 브라우저 접근을 막으려 소송을 진행 중이에요."
+      },
+      {
+       "en": "On the 25th, the Ministry of Science and ICT said it would review a legal definition of AI agents and ways to regulate them under the AI Basic Act framework.",
+       "ko": "과학기술정보통신부는 25일 AI 에이전트의 법적 정의와 규율 방안을 AI 기본법 체계에서 검토하겠다고 밝혔어요."
+      },
+      {
+       "en": "A professor said the scope of use and whether to block access should be reviewed so that no user loses an opportunity because of whether they use AI.",
+       "ko": "한 교수는 AI 이용 여부로 기회를 잃는 이용자가 없도록 이용 범위와 차단 여부를 검토해야 한다고 말했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "usage policy",
+     "meaning": "이용정책",
+     "level": 2
+    },
+    {
+     "text": "prior approval",
+     "meaning": "사전 승인",
+     "level": 3
+    },
+    {
+     "text": "automated means",
+     "meaning": "자동화 수단",
+     "level": 3
+    },
+    {
+     "text": "permanent suspension",
+     "meaning": "영구 정지",
+     "level": 3
+    },
+    {
+     "text": "bots",
+     "meaning": "봇(자동 프로그램)",
+     "level": 2
+    },
+    {
+     "text": "product-review campaigns",
+     "meaning": "체험단(제품 후기 활동)",
+     "level": 2
+    },
+    {
+     "text": "payment information",
+     "meaning": "결제 정보",
+     "level": 2
+    },
+    {
+     "text": "search ads",
+     "meaning": "검색 광고",
+     "level": 2
+    },
+    {
+     "text": "recommendations",
+     "meaning": "추천 노출",
+     "level": 2
+    },
+    {
+     "text": "willing",
+     "meaning": "의향이 있는",
+     "level": 2
+    },
+    {
+     "text": "final payment",
+     "meaning": "최종 결제",
+     "level": 2
+    },
+    {
+     "text": "lawsuit",
+     "meaning": "소송",
+     "level": 3
+    },
+    {
+     "text": "legal definition",
+     "meaning": "법적 정의",
+     "level": 4
+    },
+    {
+     "text": "scope of use",
+     "meaning": "이용 범위",
+     "level": 3
+    },
+    {
+     "text": "opportunity",
+     "meaning": "기회",
+     "level": 1
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "\"쇼핑 주도권 뺏길라\"…유통가, 외부 'AI 쇼핑 비서'에 빗장",
+     "url": "https://www.yna.co.kr/view/AKR20261130127000030",
+     "publishedAt": "2026-11-30T15:56:08+09:00"
+    },
+    {
+     "name": "전자신문",
+     "title": "AI 에이전트로 티켓·체험단 선점?…형평성 논란에 플랫폼 '빗장'",
+     "url": "https://www.etnews.com/20261130000307",
+     "publishedAt": "2026-11-30T15:39:00+09:00"
+    }
+   ]
+  }
+ ]
+}
