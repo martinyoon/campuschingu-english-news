@@ -64203,5 +64203,970 @@
     "meaning": "ASOS(영국 온라인 패션 쇼핑몰)",
     "level": 3,
     "added": "2026-11-30-pm"
+  },
+  "iav": {
+    "meaning": "IAV(폭스바겐 계열 독일 엔지니어링 회사)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "bulgarian": {
+    "meaning": "불가리아의, 불가리아 사람",
+    "level": 1,
+    "added": "2026-12-01-am"
+  },
+  "lgbtq": {
+    "meaning": "성소수자(LGBTQ)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "alx": {
+    "meaning": "ALX(아프리카 인재 교육 기업)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "dmn": {
+    "meaning": "디폴트 모드 네트워크(DMN, 뇌의 휴지기 활동망)",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "marseille": {
+    "meaning": "마르세유(프랑스 항구 도시)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "protector": {
+    "meaning": "보호 필름, 보호하는 것",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "herlens": {
+    "meaning": "허렌즈(HerLENS, 여자 축구 대회 이름)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "rubin": {
+    "meaning": "루빈(엔비디아 AI 칩 이름)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "gosling": {
+    "meaning": "라이언 고슬링(미국 배우)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "gowers": {
+    "meaning": "티머시 가워스(영국 수학자)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "shebelieves": {
+    "meaning": "쉬빌리브스(SheBelieves, 미국 여자 축구 초청 대회)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "starfighter": {
+    "meaning": "스타파이터(영화 '스타워즈: 스타파이터')",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "chidi": {
+    "meaning": "치디(ALX의 AI 학습 도우미)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "competency": {
+    "meaning": "역량, 능력",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "durability": {
+    "meaning": "내구성",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "lucasfilm": {
+    "meaning": "루카스필름(스타워즈 제작사)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "nationalism": {
+    "meaning": "민족주의, 국가주의",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "rupiah": {
+    "meaning": "루피아(인도네시아 화폐)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "sofia": {
+    "meaning": "소피아(불가리아 수도)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "aipd": {
+    "meaning": "AIPD(AI 특허 데이터셋 이름)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "beethoven": {
+    "meaning": "베토벤(독일 작곡가)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "chopin": {
+    "meaning": "쇼팽(폴란드 작곡가)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "coreline": {
+    "meaning": "코어라인(한국 의료 AI 회사 코어라인소프트)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "dmn-related": {
+    "meaning": "DMN과 관련된",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "drug-development": {
+    "meaning": "신약 개발",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "fourteen": {
+    "meaning": "열넷, 14",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "highrise": {
+    "meaning": "하이라이즈 AI(AI 인프라 회사)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "korea-origin": {
+    "meaning": "한국산",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "kroger": {
+    "meaning": "크로거(미국 슈퍼마켓 체인)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "levski": {
+    "meaning": "레프스키(불가리아 축구팀 레프스키 소피아)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "liszt": {
+    "meaning": "리스트(헝가리 작곡가)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "logiq": {
+    "meaning": "LOGIQ(GE헬스케어 초음파 장비)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "lunit": {
+    "meaning": "루닛(한국 의료 AI 회사)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "mojave": {
+    "meaning": "모하비(미국 캘리포니아 사막)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "nano": {
+    "meaning": "나노(여기서는 은행 이름의 일부), 아주 작은 단위",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "photon-counting": {
+    "meaning": "광자 계수 방식의",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "positive-unlabeled": {
+    "meaning": "양성-미표지(일부만 정답 표시된 학습 방식)",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "schwarzman": {
+    "meaning": "슈워츠먼(MIT 컴퓨팅 대학 이름)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "tql": {
+    "meaning": "TQL(미국 신시내티 야구장 이름)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "under-trust": {
+    "meaning": "충분히 믿지 않음, 신뢰 부족",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "agent-first": {
+    "meaning": "에이전트 우선의",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "ai-development": {
+    "meaning": "AI 개발",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "aipat": {
+    "meaning": "AIPat(AI 특허 데이터셋 이름)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "alphazero": {
+    "meaning": "알파제로(딥마인드의 바둑 AI)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "amazon-owned": {
+    "meaning": "아마존이 소유한",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "anti-technology": {
+    "meaning": "기술에 반대하는",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "aortic": {
+    "meaning": "대동맥의",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "applecare": {
+    "meaning": "애플케어(애플의 유료 보증 서비스)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "autonomous-driving": {
+    "meaning": "자율주행",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "aview": {
+    "meaning": "AVIEW(코어라인소프트의 폐 분석 소프트웨어)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "back-door": {
+    "meaning": "뒷문의, 우회적인",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "bancorp": {
+    "meaning": "은행 지주회사",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "bancshares": {
+    "meaning": "은행 지주회사",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "battery-electric": {
+    "meaning": "순수 전기(배터리만 쓰는)의",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "bautista": {
+    "meaning": "데이브 바티스타(미국 배우)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "bert": {
+    "meaning": "버트(구글의 언어 모델 BERT)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "best-of": {
+    "meaning": "~전 중 최고(예: 14판 승부)",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "best-performing": {
+    "meaning": "가장 성능이 좋은",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "beware": {
+    "meaning": "조심하다, 주의하다",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "bloke": {
+    "meaning": "(영국 속어) 사내, 녀석",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "blueseal": {
+    "meaning": "블루실(필립스의 헬륨 없는 MRI 이름)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "bolted-on": {
+    "meaning": "덧붙인, 나중에 끼워 넣은",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "bonn": {
+    "meaning": "본(독일 도시)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "borg": {
+    "meaning": "보그(스타트렉 속 사이보그 종족)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "brain-imaging": {
+    "meaning": "뇌 영상 촬영의",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "bta": {
+    "meaning": "BTA(불가리아 통신사)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "bulgarians": {
+    "meaning": "불가리아 사람들",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "busan-based": {
+    "meaning": "부산에 본사를 둔",
+    "level": 1,
+    "added": "2026-12-01-am"
+  },
+  "canon": {
+    "meaning": "캐논(일본 카메라·의료기기 회사)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "carbon-emission": {
+    "meaning": "탄소 배출(의)",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "cbp": {
+    "meaning": "미국 세관국경보호국(CBP)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "celta": {
+    "meaning": "셀타 비고(스페인 축구팀)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "century-old": {
+    "meaning": "100년 된",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "co-conspirators": {
+    "meaning": "공모자들, 공범들",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "co-defendants": {
+    "meaning": "공동 피고인들",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "college-level": {
+    "meaning": "대학 수준의",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "copy-paste": {
+    "meaning": "복사해 붙인 듯한",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "coppola": {
+    "meaning": "코폴라(미국 영화감독 가문)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "countervailing": {
+    "meaning": "상계(相計)하는, 상쇄하는",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "country-of-origin": {
+    "meaning": "원산지의",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "course-transformation": {
+    "meaning": "수업 개편, 수업 혁신",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "critique": {
+    "meaning": "비평하다, 비평",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "cut-throat": {
+    "meaning": "목을 긋는, 무자비한",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "cybernetic": {
+    "meaning": "사이버네틱스의, 기계 신체의",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "darkest": {
+    "meaning": "가장 어두운",
+    "level": 1,
+    "added": "2026-12-01-am"
+  },
+  "deadpool": {
+    "meaning": "데드풀(마블 영화 캐릭터)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "decision-maker": {
+    "meaning": "의사결정자",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "defiantly": {
+    "meaning": "반항적으로, 당당히 맞서",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "degree-pathway": {
+    "meaning": "학위 이수 경로",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "dehumanization": {
+    "meaning": "비인간화",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "delicately": {
+    "meaning": "섬세하게, 조심스럽게",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "disenchanted": {
+    "meaning": "환멸을 느낀, 실망한",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "disgraceful": {
+    "meaning": "수치스러운, 불명예스러운",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "disregarded": {
+    "meaning": "무시했다, 소홀히 했다",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "double-count": {
+    "meaning": "이중으로 세다",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "doubleheader": {
+    "meaning": "하루 두 경기 연속 개최",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "doubleheaders": {
+    "meaning": "하루 두 경기 연속 개최들",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "downbeat": {
+    "meaning": "강박(마디의 첫 박)",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "drumbeat": {
+    "meaning": "꾸준히 이어지는 흐름, 북소리",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "easiest": {
+    "meaning": "가장 쉬운",
+    "level": 1,
+    "added": "2026-12-01-am"
+  },
+  "electric-vehicle": {
+    "meaning": "전기차의",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "emea": {
+    "meaning": "유럽·중동·아프리카 지역(EMEA)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "emphysema": {
+    "meaning": "폐기종(폐 질환)",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "employee-like": {
+    "meaning": "직원과 같은",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "energy-intensive": {
+    "meaning": "에너지 소모가 큰",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "ethernet": {
+    "meaning": "이더넷(유선 네트워크 방식)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "evidence-based": {
+    "meaning": "근거에 기반한",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "exclusionary": {
+    "meaning": "배타적인",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "extrajudicial": {
+    "meaning": "재판 절차 밖의",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "fast-tracked": {
+    "meaning": "신속 심사된",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "fda-cleared": {
+    "meaning": "미국 FDA 승인을 받은",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "fiduciary": {
+    "meaning": "신탁의, 수탁자의",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "fixated": {
+    "meaning": "집착한, 사로잡힌",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "fondation": {
+    "meaning": "재단(프랑스어)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "four-minute": {
+    "meaning": "4분짜리",
+    "level": 1,
+    "added": "2026-12-01-am"
+  },
+  "fsc": {
+    "meaning": "금융위원회(한국 금융 당국)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "gadhafi": {
+    "meaning": "카다피(리비아 전 지도자)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "game-playing": {
+    "meaning": "게임을 하는",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "go-between": {
+    "meaning": "중개자",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "government-owned": {
+    "meaning": "정부 소유의",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "government-to-government": {
+    "meaning": "정부 간의",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "gray-market": {
+    "meaning": "회색 시장의(공식 경로 밖의)",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "greenville": {
+    "meaning": "그린빌(미국 사우스캐롤라이나 도시)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "grid-connected": {
+    "meaning": "전력망에 연결된",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "grogu": {
+    "meaning": "그로구(스타워즈 캐릭터)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "group-stage-style": {
+    "meaning": "조별리그 방식의",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "guelph": {
+    "meaning": "궬프(캐나다 온타리오 도시)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "guseokguseok": {
+    "meaning": "구석구석(서울시 라이브 공연 프로그램)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "gwanghwamun": {
+    "meaning": "광화문(서울 명소)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "half-bad": {
+    "meaning": "나쁘지 않은",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "handcrafted": {
+    "meaning": "수제의",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "hatred": {
+    "meaning": "증오",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "haydn": {
+    "meaning": "하이든(오스트리아 작곡가)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "hearst": {
+    "meaning": "허스트(미국 미디어 기업)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "helium-free": {
+    "meaning": "헬륨을 쓰지 않는",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "hitmen": {
+    "meaning": "청부 살인업자들",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "holiday-shortened": {
+    "meaning": "휴일로 짧아진",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "homeschooled": {
+    "meaning": "홈스쿨링으로 교육받은",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "honolulu": {
+    "meaning": "호놀룰루(미국 하와이의 도시)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "hostility": {
+    "meaning": "적대감, 적의",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "infiniband": {
+    "meaning": "인피니밴드(고속 데이터 네트워크 규격)",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "intelligence-related": {
+    "meaning": "지능과 관련된",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "interestingly": {
+    "meaning": "흥미롭게도",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "invalidating": {
+    "meaning": "무효로 하는",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "invitational": {
+    "meaning": "초청 대회",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "ipados": {
+    "meaning": "아이패드OS(애플 태블릿 운영체제)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "irvine": {
+    "meaning": "어바인(미국 캘리포니아의 도시)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "jerusalem": {
+    "meaning": "예루살렘",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "juilliard": {
+    "meaning": "줄리아드(미국 음악 · 예술 학교)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "kcci": {
+    "meaning": "대한상공회의소(KCCI)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "kg-class": {
+    "meaning": "~킬로그램급",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "kintex": {
+    "meaning": "킨텍스(경기 고양의 전시장)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "label-noise": {
+    "meaning": "라벨 잡음(데이터 라벨의 오류)",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "lafayette": {
+    "meaning": "라파예트(미국 인디애나의 도시)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "lawai": {
+    "meaning": "로AI(LawAI, AI 법 연구 단체)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "legalistic": {
+    "meaning": "법률 용어투의, 딱딱한",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "lenexa": {
+    "meaning": "레넥사(미국 캔자스의 도시)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "liaison": {
+    "meaning": "연락, 연락 담당",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "literally": {
+    "meaning": "문자 그대로",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "logline": {
+    "meaning": "로그라인(영화의 한 줄 줄거리)",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "loss-of-control": {
+    "meaning": "통제 상실",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "low-power": {
+    "meaning": "저전력의",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "low-priced": {
+    "meaning": "값이 싼",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "lowest-grossing": {
+    "meaning": "흥행 수입이 가장 낮은",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "lung-function": {
+    "meaning": "폐 기능",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "magazin": {
+    "meaning": "잡지(독일어)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "mail-in": {
+    "meaning": "우편으로 보내는",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "mammography": {
+    "meaning": "유방 촬영술",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "mandalorian": {
+    "meaning": "만달로리안(스타워즈 드라마)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "market-like": {
+    "meaning": "시장 같은",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "markings": {
+    "meaning": "악보의 표기, 표시",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "match-owned": {
+    "meaning": "매치 그룹이 소유한",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "maximised": {
+    "meaning": "극대화한",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "medical-ai": {
+    "meaning": "의료 AI",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "microcameras": {
+    "meaning": "초소형 카메라",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "mid-january": {
+    "meaning": "1월 중순",
+    "level": 1,
+    "added": "2026-12-01-am"
+  },
+  "middlegame": {
+    "meaning": "중반전(체스)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "misappropriation": {
+    "meaning": "횡령, 유용",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "misrule": {
+    "meaning": "실정, 악정",
+    "level": 4,
+    "added": "2026-12-01-am"
+  },
+  "mississauga": {
+    "meaning": "미시소거(캐나다 온타리오의 도시)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "misunderstanding": {
+    "meaning": "오해",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "moderator": {
+    "meaning": "사회자, 진행자",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "mom": {
+    "meaning": "엄마",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "monde": {
+    "meaning": "르몽드(프랑스 일간지)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "month-end": {
+    "meaning": "월말의",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "mozart": {
+    "meaning": "모차르트(오스트리아 작곡가)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "mozarteum": {
+    "meaning": "모차르테움(잘츠부르크 음악대학)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "multiple-choice": {
+    "meaning": "객관식의",
+    "level": 2,
+    "added": "2026-12-01-am"
+  },
+  "nanjing": {
+    "meaning": "난징(중국의 도시)",
+    "level": 0,
+    "added": "2026-12-01-am"
+  },
+  "narcotics": {
+    "meaning": "마약",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "navarra": {
+    "meaning": "나바라(스페인 북부 지방)",
+    "level": 3,
+    "added": "2026-12-01-am"
+  },
+  "netherlands-registered": {
+    "meaning": "네덜란드에 등록된",
+    "level": 3,
+    "added": "2026-12-01-am"
   }
 }
