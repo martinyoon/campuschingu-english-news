@@ -63328,5 +63328,880 @@
     "meaning": "AI라고 표시된",
     "level": 2,
     "added": "2026-11-30-am"
+  },
+  "riverlane": {
+    "meaning": "리버레인(영국 양자컴퓨터 기업)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "lenacapavir": {
+    "meaning": "레나카파비르(HIV 예방·치료제)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "suzy": {
+    "meaning": "수지(한국 배우·가수)",
+    "level": 0,
+    "added": "2026-11-30-pm"
+  },
+  "capsid": {
+    "meaning": "캡시드(바이러스 유전물질을 감싼 단백질 껍질)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "thames": {
+    "meaning": "템스(영국의 강)",
+    "level": 0,
+    "added": "2026-11-30-pm"
+  },
+  "ueda": {
+    "meaning": "우에다(일본은행 총재)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "graviton": {
+    "meaning": "그래비톤(아마존의 자체 설계 서버 칩)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "maxell": {
+    "meaning": "맥셀(일본 전자 기업)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "celtic": {
+    "meaning": "셀틱(스코틀랜드 축구단), 켈트족의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "delimitation": {
+    "meaning": "경계 획정, 선거구 조정",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "doc": {
+    "meaning": "문서(docs), 의사",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "estrogen": {
+    "meaning": "에스트로겐(여성호르몬)",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "davao": {
+    "meaning": "다바오(필리핀 도시)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "gunsan": {
+    "meaning": "군산(전북 도시)",
+    "level": 0,
+    "added": "2026-11-30-pm"
+  },
+  "gyokeres": {
+    "meaning": "요케레스(스웨덴 축구 선수)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "mandalay": {
+    "meaning": "만달레이(미얀마 도시)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "mobed": {
+    "meaning": "모베드(현대차그룹 이동형 로봇 플랫폼)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "moniepoint": {
+    "meaning": "모니포인트(나이지리아 핀테크 기업)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "taeyeon": {
+    "meaning": "태연(한국 가수)",
+    "level": 0,
+    "added": "2026-11-30-pm"
+  },
+  "yeomyung": {
+    "meaning": "여명(탈북 청소년 대안학교 이름)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "zoopla": {
+    "meaning": "주플라(영국 부동산 정보 사이트)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "dupont": {
+    "meaning": "뒤퐁(프랑스 럭비 선수)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "four-star": {
+    "meaning": "별 넷의, 4성급의",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "hivemind": {
+    "meaning": "하이브마인드(드론 AI 소프트웨어), 집단 지성",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "luminate": {
+    "meaning": "루미네이트(음악 데이터 회사), 비추다",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "nankai": {
+    "meaning": "난카이(일본 남쪽 해저 지형 이름)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "nigerian": {
+    "meaning": "나이지리아의, 나이지리아 사람",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "nucleus": {
+    "meaning": "세포핵, 핵심",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "teardown": {
+    "meaning": "분해 분석, 해체",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "tiangong": {
+    "meaning": "톈궁(중국 우주정거장)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "tokenized": {
+    "meaning": "토큰화된",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "xinhua": {
+    "meaning": "신화통신(중국 국영 통신사)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "aleutian": {
+    "meaning": "알류샨 열도의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "apra": {
+    "meaning": "APRA(호주 금융 건전성 감독청)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "asic": {
+    "meaning": "ASIC(호주 증권투자위원회), 주문형 반도체",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "attu": {
+    "meaning": "아투(알래스카 알류샨 열도 최서단 섬)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "black-box": {
+    "meaning": "블랙박스(가장 강한 약품 경고), 작동 원리를 알 수 없는",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "breakup": {
+    "meaning": "이별, 결별",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "camera-equipped": {
+    "meaning": "카메라가 달린",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "crewmember": {
+    "meaning": "승무원",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "css": {
+    "meaning": "CSS 프로필(미국 대학 재정지원 신청 서류)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "error-correction": {
+    "meaning": "오류 정정",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "five-sided": {
+    "meaning": "오각형의",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "foreign-invested": {
+    "meaning": "외국인 투자의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "geoglyph": {
+    "meaning": "지상화(땅에 새긴 거대 그림)",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "htwo": {
+    "meaning": "HTWO(현대차그룹 수소 사업 브랜드)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "kiro": {
+    "meaning": "키로(AWS의 AI 코딩 도구)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "lockup": {
+    "meaning": "보호예수(주식 매각 제한), 유치장",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "north-west": {
+    "meaning": "북서쪽(의)",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "on-demand": {
+    "meaning": "주문형의",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "on-field": {
+    "meaning": "경기장 안의",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "premiership": {
+    "meaning": "프리미어십(스코틀랜드 1부 리그), 리그 우승",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "readily": {
+    "meaning": "쉽게, 기꺼이",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "redraw": {
+    "meaning": "다시 그리다, 경계를 재조정하다",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "shenzhou": {
+    "meaning": "선저우(중국 유인 우주선)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "six-sided": {
+    "meaning": "육각형의",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "torah": {
+    "meaning": "토라(유대교 율법서)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "ultra-orthodox": {
+    "meaning": "초정통파의, 극단적 정통파 신자",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "antwerp": {
+    "meaning": "앤트워프(벨기에 도시)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "apk": {
+    "meaning": "APK(안드로이드 앱 설치 파일)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "archaeological": {
+    "meaning": "고고학의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "aspirational": {
+    "meaning": "열망하는, 상승 욕구의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "axion": {
+    "meaning": "액시온(구글의 Arm 기반 서버 칩), 가설 입자",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "best-and-final": {
+    "meaning": "최종 제안의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "blanchett": {
+    "meaning": "블란쳇(호주 배우 케이트 블란쳇)",
+    "level": 0,
+    "added": "2026-11-30-pm"
+  },
+  "body-composition": {
+    "meaning": "체성분",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "boj": {
+    "meaning": "일본은행(BOJ)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "bricklaying": {
+    "meaning": "벽돌 쌓기",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "brokenhearted": {
+    "meaning": "상심한, 비탄에 잠긴",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "calcification": {
+    "meaning": "석회화",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "caledonia": {
+    "meaning": "칼레도니아(뉴칼레도니아, 스코틀랜드 옛 이름)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "capitaland": {
+    "meaning": "캐피탈랜드(싱가포르 부동산 투자회사)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "chalmers": {
+    "meaning": "차머스(호주 재무장관 짐 차머스)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "charge-down": {
+    "meaning": "(럭비) 상대 킥 막기",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "chopper": {
+    "meaning": "헬리콥터, 다지는 도구",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "covertly": {
+    "meaning": "몰래, 은밀히",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "ctdna": {
+    "meaning": "ctDNA(혈중 순환 종양 DNA)",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "developed-market": {
+    "meaning": "선진 시장",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "disease-management": {
+    "meaning": "질병 관리",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "eccentric": {
+    "meaning": "괴짜의, 별난",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "exoplanet": {
+    "meaning": "외계행성",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "fdic": {
+    "meaning": "미국 연방예금보험공사(FDIC)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "felipe": {
+    "meaning": "펠리페(스페인 국왕 펠리페 6세)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "foreign-owned": {
+    "meaning": "외국인 소유의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "full-back": {
+    "meaning": "풀백(축구·럭비 수비수)",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "geometric": {
+    "meaning": "기하학적인",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "gilead": {
+    "meaning": "길리어드(미국 제약회사)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "gmo": {
+    "meaning": "GMO(미국 투자운용사), 유전자변형 생물",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "gotcha": {
+    "meaning": "딱 걸렸네, 함정 질문",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "gq": {
+    "meaning": "GQ(남성 패션 잡지)",
+    "level": 0,
+    "added": "2026-11-30-pm"
+  },
+  "grim": {
+    "meaning": "암울한, 냉혹한",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "handmade": {
+    "meaning": "수제의",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "infringement": {
+    "meaning": "침해, 위반",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "inkigayo": {
+    "meaning": "인기가요(SBS 음악 방송)",
+    "level": 0,
+    "added": "2026-11-30-pm"
+  },
+  "johansson": {
+    "meaning": "요한슨(미국 배우 스칼렛 요한슨)",
+    "level": 0,
+    "added": "2026-11-30-pm"
+  },
+  "jta": {
+    "meaning": "JTA(유대인 통신사)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "judaism": {
+    "meaning": "유대교",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "kidderminster": {
+    "meaning": "키더민스터(영국 잉글랜드 도시)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "kidney": {
+    "meaning": "신장, 콩팥",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "mannerism": {
+    "meaning": "독특한 버릇, 말투",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "market-value": {
+    "meaning": "시장 가치, 시가",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "mckellen": {
+    "meaning": "맥켈런(영국 배우 이언 맥켈런)",
+    "level": 0,
+    "added": "2026-11-30-pm"
+  },
+  "membrane": {
+    "meaning": "막, 얇은 막",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "mesh": {
+    "meaning": "그물망, 메시(3D 모델 망)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "minisode": {
+    "meaning": "미니소드(미니 앨범 시리즈 이름)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "mug": {
+    "meaning": "머그잔, 얼굴",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "multi-artist": {
+    "meaning": "여러 가수의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "non-capital": {
+    "meaning": "비수도권의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "north-western": {
+    "meaning": "북서쪽의",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "oracy": {
+    "meaning": "말하기 능력",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "over-the-top": {
+    "meaning": "지나친, OTT(인터넷 방송 서비스)의",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "patently": {
+    "meaning": "명백히",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "penny": {
+    "meaning": "페니(영국 동전 단위), 푼돈",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "piura": {
+    "meaning": "피우라(페루 북부 지역)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "post-traumatic": {
+    "meaning": "외상 후의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "pre-trial": {
+    "meaning": "재판 전의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "pro-independence": {
+    "meaning": "독립 지지의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "problematic": {
+    "meaning": "문제가 있는",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "rebalance": {
+    "meaning": "재조정하다, 균형을 다시 맞추다",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "red-and-gold": {
+    "meaning": "빨강과 금색의",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "resistant": {
+    "meaning": "저항하는, 내성이 있는",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "rigetti": {
+    "meaning": "리게티(미국 양자컴퓨터 기업)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "rystad": {
+    "meaning": "라이스타드(노르웨이 에너지 조사 업체)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "sanctuary": {
+    "meaning": "보호구역, 성역",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "savills": {
+    "meaning": "새빌스(영국 부동산 서비스 회사)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "second-largest": {
+    "meaning": "두 번째로 큰",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "seti": {
+    "meaning": "세티(외계 지적생명체 탐사)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "shape-only": {
+    "meaning": "형태만 반영한",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "sharif": {
+    "meaning": "샤리프(파키스탄 총리)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "six-year": {
+    "meaning": "6년의",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "specialize": {
+    "meaning": "전문으로 하다, 전공하다",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "stigma": {
+    "meaning": "낙인, 오명",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "subcutaneous": {
+    "meaning": "피하의",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "subjective": {
+    "meaning": "주관적인",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "sumar": {
+    "meaning": "수마르(스페인 좌파 정당)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "supporter": {
+    "meaning": "지지자, 서포터",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "tee": {
+    "meaning": "TEE(신뢰 실행 환경), 티(골프 공받침)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "thigh": {
+    "meaning": "허벅지",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "thought": {
+    "meaning": "생각했다(think의 과거형), 생각",
+    "level": 0,
+    "added": "2026-11-30-pm"
+  },
+  "transdermal": {
+    "meaning": "피부를 통한, 경피의",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "tsa": {
+    "meaning": "미국 교통안전청(TSA)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "tugboat": {
+    "meaning": "예인선",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "tumbes": {
+    "meaning": "툼베스(페루 북서부 지역)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "uh": {
+    "meaning": "어, 음(머뭇거리는 소리)",
+    "level": 1,
+    "added": "2026-11-30-pm"
+  },
+  "unfit": {
+    "meaning": "부적합한, 건강하지 않은",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "unwritten": {
+    "meaning": "명문화되지 않은, 불문의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "vinnytsia": {
+    "meaning": "빈니치아(우크라이나 도시)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "virustotal": {
+    "meaning": "바이러스토탈(악성코드 검사 서비스)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "weariness": {
+    "meaning": "피로, 싫증",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "academic-only": {
+    "meaning": "학업 중심의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "accommodative": {
+    "meaning": "완화적인, 수용적인",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "acquiescent": {
+    "meaning": "순순히 따르는, 묵인하는",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "admiral": {
+    "meaning": "어드미럴(영국 보험사), 제독",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "aero": {
+    "meaning": "항공의, 에어로(항공 관련)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "affectionately": {
+    "meaning": "애정을 담아",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "agatston": {
+    "meaning": "아거스턴 점수(관상동맥 석회화 지표)",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "age-dependent": {
+    "meaning": "나이에 따라 달라지는",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "aggrieved": {
+    "meaning": "억울한, 분개한",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "agoura": {
+    "meaning": "아구라(미국 캘리포니아 도시)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "ai-research": {
+    "meaning": "AI 연구의",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "album-sales": {
+    "meaning": "앨범 판매량",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "all-around": {
+    "meaning": "다재다능한, 만능의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "all-weather": {
+    "meaning": "전천후의, 변함없는",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "ambient": {
+    "meaning": "주변의, 은은한",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "ankara": {
+    "meaning": "앙카라(튀르키예 수도)",
+    "level": 0,
+    "added": "2026-11-30-pm"
+  },
+  "answer-related": {
+    "meaning": "답안 관련의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "antichrist": {
+    "meaning": "적그리스도",
+    "level": 4,
+    "added": "2026-11-30-pm"
+  },
+  "apra-regulated": {
+    "meaning": "APRA의 규제를 받는",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "aqa": {
+    "meaning": "AQA(영국 시험 위원회)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "arab-led": {
+    "meaning": "아랍권이 주도하는",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "argos": {
+    "meaning": "아르고스(영국 소매점)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "arm-based": {
+    "meaning": "Arm 기반의",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "artery": {
+    "meaning": "동맥, 간선 도로",
+    "level": 2,
+    "added": "2026-11-30-pm"
+  },
+  "ascott": {
+    "meaning": "어스콧(싱가포르 서비스 레지던스 브랜드)",
+    "level": 3,
+    "added": "2026-11-30-pm"
+  },
+  "asos": {
+    "meaning": "ASOS(영국 온라인 패션 쇼핑몰)",
+    "level": 3,
+    "added": "2026-11-30-pm"
   }
 }

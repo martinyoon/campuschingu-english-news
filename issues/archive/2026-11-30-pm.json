@@ -3863,6 +3863,31 @@
      "text": "deterrence",
      "meaning": "억지력",
      "level": 3
+    },
+    {
+     "text": "Heiran-Nia",
+     "meaning": "헤이란니아(이란 분석가)",
+     "level": 3
+    },
+    {
+     "text": "involved",
+     "meaning": "가담한, 참여한",
+     "level": 1
+    },
+    {
+     "text": "Tughral Yamin",
+     "meaning": "투그랄 야민(파키스탄 전 준장·분석가)",
+     "level": 3
+    },
+    {
+     "text": "Javad Heiran-Nia",
+     "meaning": "자바드 헤이란니아(이란 분석가)",
+     "level": 3
+    },
+    {
+     "text": "official",
+     "meaning": "당국자",
+     "level": 1
     }
    ],
    "views": [
@@ -5588,6 +5613,11 @@
      "text": "testimony",
      "meaning": "증언",
      "level": 3
+    },
+    {
+     "text": "investment",
+     "meaning": "투자",
+     "level": 1
     }
    ],
    "views": [
@@ -6522,6 +6552,16 @@
      "text": "development",
      "meaning": "개발",
      "level": 1
+    },
+    {
+     "text": "CEO-level",
+     "meaning": "최고경영자급",
+     "level": 1
+    },
+    {
+     "text": "Koo Dong-han",
+     "meaning": "구동한(피지컬 AI 연구소 연구원)",
+     "level": 3
     }
    ],
    "views": [
@@ -10499,6 +10539,11 @@
      "text": "outlet",
      "meaning": "매체",
      "level": 2
+    },
+    {
+     "text": "Shin Seung-kyu",
+     "meaning": "신승규(현대차 부사장)",
+     "level": 3
     }
    ],
    "views": [
@@ -11168,6 +11213,11 @@
      "text": "depends",
      "meaning": "달려 있다",
      "level": 1
+    },
+    {
+     "text": "Stillness",
+     "meaning": "정적·고요",
+     "level": 2
     }
    ],
    "views": [
@@ -16603,6 +16653,16 @@
      "text": "fairly",
      "meaning": "꽤",
      "level": 2
+    },
+    {
+     "text": "Hanroro's",
+     "meaning": "한로로의(가수)",
+     "level": 3
+    },
+    {
+     "text": "Woodz's",
+     "meaning": "우즈(가수)의",
+     "level": 3
     }
    ],
    "views": [
@@ -17442,6 +17502,11 @@
      "text": "increasingly",
      "meaning": "점점 더",
      "level": 2
+    },
+    {
+     "text": "Queensland's",
+     "meaning": "퀸즐랜드 주의",
+     "level": 3
     }
    ],
    "views": [
@@ -18890,6 +18955,11 @@
      "text": "hardware",
      "meaning": "하드웨어",
      "level": 1
+    },
+    {
+     "text": "Graviton",
+     "meaning": "그래비톤(아마존 자체 서버 칩)",
+     "level": 3
     }
    ]
   },
@@ -20643,6 +20713,11 @@
      "text": "bid",
      "meaning": "시도",
      "level": 2
+    },
+    {
+     "text": "Kim Sung-wan",
+     "meaning": "김성완(대통령 대변인)",
+     "level": 3
     }
    ],
    "views": [
@@ -24321,6 +24396,11 @@
      "text": "depends",
      "meaning": "달려 있다",
      "level": 1
+    },
+    {
+     "text": "St. Louis Cardinals",
+     "meaning": "세인트루이스 카디널스(미국 프로야구팀)",
+     "level": 3
     }
    ],
    "views": [
@@ -34428,6 +34508,21 @@
      "text": "hardware",
      "meaning": "하드웨어",
      "level": 1
+    },
+    {
+     "text": "deputy",
+     "meaning": "부(副)~",
+     "level": 1
+    },
+    {
+     "text": "ease",
+     "meaning": "덜어 줄 수 있다",
+     "level": 1
+    },
+    {
+     "text": "Zhou Bin",
+     "meaning": "저우빈(베이징현대 부총경리)",
+     "level": 3
     }
    ],
    "views": [
@@ -39075,6 +39170,11 @@
      "text": "two-match",
      "meaning": "2경기 연속",
      "level": 1
+    },
+    {
+     "text": "62nd",
+     "meaning": "62번째",
+     "level": 0
     }
    ],
    "views": [
@@ -39364,6 +39464,11 @@
      "text": "continents",
      "meaning": "대륙",
      "level": 1
+    },
+    {
+     "text": "Moon Jin-ho",
+     "meaning": "문진호(태권도 선수)",
+     "level": 3
     }
    ],
    "views": [
@@ -40225,6 +40330,11 @@
      "text": "encourages",
      "meaning": "북돋운다",
      "level": 2
+    },
+    {
+     "text": "Soompi",
+     "meaning": "숨피(K팝 전문 매체)",
+     "level": 3
     }
    ],
    "views": [
@@ -40778,6 +40888,11 @@
      "text": "upward",
      "meaning": "위쪽으로",
      "level": 1
+    },
+    {
+     "text": "Yoon Min-ho",
+     "meaning": "윤민호(국방부 대변인)",
+     "level": 3
     }
    ],
    "views": [
@@ -48114,6 +48229,11 @@
      "text": "Nairametrics",
      "meaning": "네이라메트릭스(나이지리아 경제 매체)",
      "level": 3
+    },
+    {
+     "text": "United States",
+     "meaning": "미국",
+     "level": 0
     }
    ],
    "views": [
@@ -48998,6 +49118,11 @@
     {
      "text": "commitments",
      "meaning": "약정",
+     "level": 2
+    },
+    {
+     "text": "nanometer",
+     "meaning": "나노미터(10억분의 1m)",
      "level": 2
     }
    ],
@@ -53999,6 +54124,21 @@
      "text": "collaborate",
      "meaning": "협력하다",
      "level": 2
+    },
+    {
+     "text": "Duminil-Copin",
+     "meaning": "위고 뒤미닐코팽(프랑스 수학자)",
+     "level": 3
+    },
+    {
+     "text": "Geordie Williamson",
+     "meaning": "조디 윌리엄슨(시드니대 수학자)",
+     "level": 3
+    },
+    {
+     "text": "Bryna Kra",
+     "meaning": "브라이나 크라(노스웨스턴대 수학자)",
+     "level": 3
     }
    ]
   },
@@ -54566,6 +54706,11 @@
      "text": "cautious",
      "meaning": "신중한",
      "level": 2
+    },
+    {
+     "text": "Marcus du Sautoy",
+     "meaning": "마커스 뒤 소토이(영국 수학자)",
+     "level": 3
     }
    ],
    "views": [
@@ -56077,6 +56222,11 @@
      "text": "unlikely",
      "meaning": "가능성이 낮다",
      "level": 1
+    },
+    {
+     "text": "Wired's",
+     "meaning": "와이어드(미국 IT 잡지)의",
+     "level": 3
     }
    ],
    "views": [
@@ -59554,6 +59704,11 @@
      "text": "conferences",
      "meaning": "회의",
      "level": 1
+    },
+    {
+     "text": "Naetive",
+     "meaning": "네이티브(맞춤 도자기 업체)",
+     "level": 3
     }
    ],
    "views": [
@@ -60108,6 +60263,11 @@
      "text": "privately",
      "meaning": "비공개로",
      "level": 1
+    },
+    {
+     "text": "Satvir Kaur",
+     "meaning": "사트비르 카우르(영국 평등부 장관)",
+     "level": 3
     }
    ],
    "views": [
@@ -61386,6 +61546,11 @@
      "text": "broader",
      "meaning": "더 넓은",
      "level": 1
+    },
+    {
+     "text": "Feil",
+     "meaning": "페일(뉴욕 부동산 회사)",
+     "level": 3
     }
    ],
    "views": [
@@ -64699,6 +64864,11 @@
      "text": "Mahmoud Abbas",
      "meaning": "마무드 아바스(팔레스타인 자치정부 수반)",
      "level": 3
+    },
+    {
+     "text": "Yousef Jabareen",
+     "meaning": "유세프 자바린(합동명단 대표)",
+     "level": 3
     }
    ],
    "views": [
@@ -66242,6 +66412,21 @@
      "text": "successive",
      "meaning": "연속의",
      "level": 2
+    },
+    {
+     "text": "Ramos",
+     "meaning": "라모스(프랑스 럭비 선수)",
+     "level": 3
+    },
+    {
+     "text": "Eben Etzebeth",
+     "meaning": "에벤 에첼베스(남아공 럭비 선수)",
+     "level": 3
+    },
+    {
+     "text": "Maxime Lucu",
+     "meaning": "막심 뤼퀴(프랑스 선수)",
+     "level": 3
     }
    ],
    "views": [
@@ -67784,6 +67969,21 @@
      "text": "gunfire",
      "meaning": "총격",
      "level": 2
+    },
+    {
+     "text": "Guardian",
+     "meaning": "가디언(영국 신문)",
+     "level": 0
+    },
+    {
+     "text": "Nicolas Guillou",
+     "meaning": "니콜라 기유(국제형사재판소 판사)",
+     "level": 3
+    },
+    {
+     "text": "Raul Pangalangan",
+     "meaning": "라울 판갈랑안(필리핀 진실위원장)",
+     "level": 3
     }
    ],
    "views": [
@@ -69517,6 +69717,11 @@
      "text": "consultations",
      "meaning": "협의",
      "level": 2
+    },
+    {
+     "text": "Analyst",
+     "meaning": "분석가",
+     "level": 1
     }
    ],
    "views": [
@@ -70785,6 +70990,11 @@
      "text": "underlying",
      "meaning": "근본적인",
      "level": 3
+    },
+    {
+     "text": "Gyokeres",
+     "meaning": "요케레스(아스널 공격수)",
+     "level": 1
     }
    ],
    "views": [
@@ -75539,6 +75749,11 @@
      "text": "allies",
      "meaning": "동맹국",
      "level": 2
+    },
+    {
+     "text": "Vladislav Shapsha",
+     "meaning": "블라디슬라프 샵샤(칼루가 주지사)",
+     "level": 3
     }
    ],
    "views": [
@@ -76768,6 +76983,11 @@
      "text": "policymakers",
      "meaning": "정책 결정자들",
      "level": 2
+    },
+    {
+     "text": "Marianne Binder",
+     "meaning": "마리안네 비더(스위스 중도당 인사)",
+     "level": 3
     }
    ],
    "views": [
@@ -77311,6 +77531,11 @@
      "text": "experimental",
      "meaning": "실험적인",
      "level": 2
+    },
+    {
+     "text": "Andrew Beggs",
+     "meaning": "앤드루 베그스(버밍엄대 교수)",
+     "level": 3
     }
    ],
    "views": [
@@ -78886,6 +79111,11 @@
      "text": "briefly",
      "meaning": "잠시",
      "level": 2
+    },
+    {
+     "text": "United Airlines",
+     "meaning": "유나이티드항공",
+     "level": 0
     }
    ],
    "views": [
@@ -79711,6 +79941,11 @@
      "text": "cargo",
      "meaning": "화물",
      "level": 2
+    },
+    {
+     "text": "Marko Mihkelson",
+     "meaning": "마르코 미흐켈손(에스토니아 의원)",
+     "level": 3
     }
    ],
    "views": [
@@ -80773,6 +81008,11 @@
      "text": "recovering",
      "meaning": "회복 중인",
      "level": 1
+    },
+    {
+     "text": "Gaynor",
+     "meaning": "게이너(가수)",
+     "level": 3
     }
    ],
    "views": [
@@ -81834,6 +82074,11 @@
      "text": "steady",
      "meaning": "꾸준한",
      "level": 1
+    },
+    {
+     "text": "Zoopla's",
+     "meaning": "주플라(영국 부동산 사이트)의",
+     "level": 3
     }
    ],
    "views": [
@@ -82317,6 +82562,21 @@
      "text": "ensure",
      "meaning": "보장하다",
      "level": 1
+    },
+    {
+     "text": "insurance",
+     "meaning": "보험",
+     "level": 1
+    },
+    {
+     "text": "United Fidelity",
+     "meaning": "유나이티드 피델리티(미국 보험사)",
+     "level": 3
+    },
+    {
+     "text": "United Fidelity's",
+     "meaning": "유나이티드 피델리티 은행의",
+     "level": 3
     }
    ]
   },
@@ -83752,6 +84012,11 @@
      "text": "diplomacy",
      "meaning": "외교",
      "level": 1
+    },
+    {
+     "text": "Gedion Timothewos",
+     "meaning": "게디온 티모테오스(에티오피아 외무장관)",
+     "level": 3
     }
    ],
    "views": [
@@ -85096,6 +85361,11 @@
      "text": "disrupting",
      "meaning": "방해하는",
      "level": 2
+    },
+    {
+     "text": "Arjun Ram Meghwal",
+     "meaning": "아르준 람 메그왈(인도 법무장관)",
+     "level": 3
     }
    ],
    "views": [
@@ -89021,6 +89291,16 @@
      "text": "performance",
      "meaning": "성능",
      "level": 1
+    },
+    {
+     "text": "Riverlane's",
+     "meaning": "리버레인(양자 기술 기업)의",
+     "level": 3
+    },
+    {
+     "text": "Steve Brierley",
+     "meaning": "스티브 브리얼리(양자컴퓨팅 기업 대표)",
+     "level": 3
     }
    ],
    "views": [
@@ -95861,6 +96141,11 @@
      "text": "accountability",
      "meaning": "책임성",
      "level": 3
+    },
+    {
+     "text": "Thames",
+     "meaning": "템스 워터(영국 수도 회사)",
+     "level": 3
     }
    ],
    "views": [
@@ -97219,6 +97504,11 @@
     {
      "text": "Pauline Hanson-led",
      "meaning": "폴린 핸슨이 이끄는",
+     "level": 3
+    },
+    {
+     "text": "Chalmers",
+     "meaning": "차머스(호주 재무장관)",
      "level": 3
     }
    ],
