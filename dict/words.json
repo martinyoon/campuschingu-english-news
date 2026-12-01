@@ -66453,5 +66453,1080 @@
     "meaning": "버스덕트(전력 배선 장치)",
     "level": 3,
     "added": "2026-12-01-pm"
+  },
+  "ergo": {
+    "meaning": "에르고(아마존의 AI 모델 이름)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "baxdrostat": {
+    "meaning": "박스드로스타트(고혈압 신약 후보)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "toyota": {
+    "meaning": "도요타(일본 자동차 회사)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "fallon": {
+    "meaning": "지미 팰런(미국 방송인)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "nuvacore": {
+    "meaning": "누바코어(CPU 스타트업)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "osteoarthritis": {
+    "meaning": "골관절염",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "shp": {
+    "meaning": "SHP(단백질 이름, NR0B2)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "yap": {
+    "meaning": "YAP(조직 재생 단백질, YAP1)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "deep-sea": {
+    "meaning": "심해의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "khosla": {
+    "meaning": "코슬라(벤처캐피털 회사)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "semes": {
+    "meaning": "세메스(삼성 반도체 장비 회사)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "bnabs": {
+    "meaning": "광범위 중화항체(bnAb)들",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "kyber": {
+    "meaning": "카이버(엔비디아 우주 서버 구상 이름)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "paclitaxel": {
+    "meaning": "파클리탁셀(항암제)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "requesters": {
+    "meaning": "요청자들",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "unchild": {
+    "meaning": "언차일드(K팝 그룹)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "ceramides": {
+    "meaning": "세라마이드들(지방질)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "condemnation": {
+    "meaning": "비난, 규탄",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "gel": {
+    "meaning": "젤",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "hoshi": {
+    "meaning": "호시(세븐틴 멤버)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "huckabee": {
+    "meaning": "허커비(주이스라엘 미국 대사)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "stayc": {
+    "meaning": "스테이씨(K팝 그룹)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "taybeh": {
+    "meaning": "타이베(서안지구 기독교 마을)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "wef": {
+    "meaning": "세계경제포럼(WEF)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "aldosterone": {
+    "meaning": "알도스테론(혈압 조절 호르몬)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "astrophoria": {
+    "meaning": "아스트로포리아(옥스퍼드 대학 예비과정)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "bargny": {
+    "meaning": "바르그니(세네갈 어촌 도시)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "cirg": {
+    "meaning": "암호사고검토그룹(CIRG)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "davos": {
+    "meaning": "다보스(스위스 도시, 세계경제포럼 개최지)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "gapjil": {
+    "meaning": "갑질",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "hugely": {
+    "meaning": "엄청나게, 매우",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "imesi": {
+    "meaning": "이메시(우루과이 자동차 세금)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "immunogen": {
+    "meaning": "면역원(면역반응 유도 물질)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "maynard": {
+    "meaning": "메이너드(존 메이너드 스미스, 진화생물학자)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "meomuru": {
+    "meaning": "머무르(AI 프로젝트 가수)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "oup": {
+    "meaning": "옥스퍼드대학출판부(OUP)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "persecution": {
+    "meaning": "박해",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "progression": {
+    "meaning": "진행, 발전",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "regenerative": {
+    "meaning": "재생의",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "scorsese": {
+    "meaning": "스콜세지(미국 영화감독)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "scripps": {
+    "meaning": "스크립스(미국 연구소)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "ute": {
+    "meaning": "UTE(우루과이 국영 전력회사)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "value-added": {
+    "meaning": "부가가치가 높은",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "aboud": {
+    "meaning": "아부드(서안지구 마을)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "aisi": {
+    "meaning": "영국 AI안전연구소(AISI)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "albumin": {
+    "meaning": "알부민(단백질, 소변 검사 지표)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "alfie": {
+    "meaning": "알피(마이클 케인 출연 영화)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "aqap": {
+    "meaning": "AQAP(나토 품질보증 규격)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "asir": {
+    "meaning": "아시르(사우디 남서부 지역)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "bafta": {
+    "meaning": "바프타(영국 영화·TV 시상식)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "baird": {
+    "meaning": "베어드(미국 투자은행)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "battery-ev": {
+    "meaning": "배터리 전기차",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "biosynthetic": {
+    "meaning": "생합성의",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "bogart": {
+    "meaning": "보가트(험프리 보가트, 미국 배우)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "catalytic": {
+    "meaning": "촉매의",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "cellular": {
+    "meaning": "세포의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "chip-equipment": {
+    "meaning": "반도체 장비",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "civicplus": {
+    "meaning": "시빅플러스(미국 공공 소프트웨어 회사)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "co-authors": {
+    "meaning": "공동 저자들",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "co-representative": {
+    "meaning": "공동 대표",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "concordia": {
+    "meaning": "콩코디아(미국 대학)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "defense-related": {
+    "meaning": "국방 관련의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "degs": {
+    "meaning": "DEGS(세라마이드 생성 효소)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "depopulating": {
+    "meaning": "인구가 줄어드는",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "depopulation": {
+    "meaning": "인구 감소",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "dmk": {
+    "meaning": "DMK(인도 타밀나두 정당)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "drug-related": {
+    "meaning": "마약 관련의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "dtaq": {
+    "meaning": "국방기술품질원(DTaQ)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "energy-efficiency": {
+    "meaning": "에너지 효율",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "female-concentrated": {
+    "meaning": "여성 비중이 높은",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "fiu": {
+    "meaning": "플로리다국제대(FIU)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "five-year-old": {
+    "meaning": "5년 된, 다섯 살의",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "flank": {
+    "meaning": "측면, 진영의 한쪽",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "general-level": {
+    "meaning": "장성급의",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "gerrymandering": {
+    "meaning": "게리맨더링(선거구 자의적 조정)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "imagination": {
+    "meaning": "상상(력)",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "indiscriminate": {
+    "meaning": "무차별적인",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "isu": {
+    "meaning": "국제빙상경기연맹(ISU)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "koch": {
+    "meaning": "코크(MIT 코크 암연구소)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "korean-brand": {
+    "meaning": "한국 브랜드의",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "lanternfish": {
+    "meaning": "등불고기(심해어)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "letterman": {
+    "meaning": "레터맨(미국 방송인)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "male-dominated": {
+    "meaning": "남성이 많은",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "mauritania": {
+    "meaning": "모리타니(아프리카 서북부 나라)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "maze": {
+    "meaning": "미로",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "melkite": {
+    "meaning": "멜키트(동방 가톨릭 교파)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "mmp": {
+    "meaning": "MMP(연골 분해 효소)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "monastery": {
+    "meaning": "수도원",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "morissette": {
+    "meaning": "모리세트(캐나다 가수)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "nativity": {
+    "meaning": "예수 탄생 장면",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "ncsc": {
+    "meaning": "영국 국가사이버보안센터(NCSC)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "ndtv": {
+    "meaning": "NDTV(인도 방송사)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "neutralize": {
+    "meaning": "무력화하다, 제거하다",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "nist": {
+    "meaning": "미국 국립표준기술연구소(NIST)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "oht": {
+    "meaning": "OHT(천장 이송 반도체 장비)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "olivier": {
+    "meaning": "올리비에(로런스 올리비에, 영국 배우)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "olympian": {
+    "meaning": "올림픽 선수",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "out-of-state": {
+    "meaning": "다른 주의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "passersby": {
+    "meaning": "행인들",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "post-election": {
+    "meaning": "선거 이후의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "rado": {
+    "meaning": "라도(K팝 프로듀서)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "renaissance": {
+    "meaning": "르네상스",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "repaid": {
+    "meaning": "갚았다, 상환됐다",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "rexton": {
+    "meaning": "렉스턴(KG모빌리티 SUV)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "rotherhithe": {
+    "meaning": "로더하이드(런던 지역)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "schrader": {
+    "meaning": "슈레이더(미국 영화감독)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "selective": {
+    "meaning": "선별적인, 까다로운",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "sentience": {
+    "meaning": "지각 능력, 감각",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "shaires": {
+    "meaning": "셰어스(투자회사 Shaires Holdings)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "ship-to-air": {
+    "meaning": "함대공(함정에서 공중 목표 공격)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "shrimp": {
+    "meaning": "새우",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "smartprocure": {
+    "meaning": "스마트프로큐어(미국 공공조달 데이터 회사)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "soderbergh": {
+    "meaning": "소더버그(미국 영화감독)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "stamos": {
+    "meaning": "스타모스(존 스타모스, 미국 배우)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "starbridge": {
+    "meaning": "스타브리지(미국 스타트업)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "systolic": {
+    "meaning": "수축기의(혈압)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "testament": {
+    "meaning": "증거, 증명",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "th-ranked": {
+    "meaning": "순위의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "three-tier": {
+    "meaning": "3단계의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "totalenergies": {
+    "meaning": "토탈에너지스(프랑스 에너지 기업)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "trader": {
+    "meaning": "거래인, 트레이더",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "uncool": {
+    "meaning": "멋지지 않은",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "vice-chancellor": {
+    "meaning": "(영국 대학의) 총장",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "virologist": {
+    "meaning": "바이러스학자",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "wctc": {
+    "meaning": "WCTC(미국 위스콘신 기술대학)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "wig": {
+    "meaning": "가발",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "wigs": {
+    "meaning": "가발들",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "wto": {
+    "meaning": "세계무역기구(WTO)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "zulu": {
+    "meaning": "줄루(영화 제목, 아프리카 민족)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "able-bodied": {
+    "meaning": "건강한, 신체 건강한",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "above-the-title": {
+    "meaning": "(영화 포스터 제목 위에 이름이 오르는) 주연급의",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "accademia": {
+    "meaning": "아카데미아(피렌체 미술관)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "adjournments": {
+    "meaning": "휴회들",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "adrenal": {
+    "meaning": "부신의",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "advent": {
+    "meaning": "강림절, 도래",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "affleck": {
+    "meaning": "애플렉(미국 배우)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "after-sales": {
+    "meaning": "판매 후 (서비스)의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "al-mandab": {
+    "meaning": "밥엘만데브(홍해 해협)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "al-thuwaylah": {
+    "meaning": "알투와일라(사우디 국경 마을)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "alipay": {
+    "meaning": "알리페이(중국 결제 앱)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "almasirah": {
+    "meaning": "알마시라(후티 방송)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "american-led": {
+    "meaning": "미국 주도의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "american-raised": {
+    "meaning": "미국에서 자란",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "amino-acid": {
+    "meaning": "아미노산",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "angiotensin": {
+    "meaning": "안지오텐신(혈압 관련 물질)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "annoyance": {
+    "meaning": "짜증, 골칫거리",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "anti-israel": {
+    "meaning": "반이스라엘의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "anti-jewish": {
+    "meaning": "반유대의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "anti-ship": {
+    "meaning": "대함(함정 공격용)의",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "apartheid-like": {
+    "meaning": "인종차별 정책 같은",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "argentinian": {
+    "meaning": "아르헨티나의",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "astroscale": {
+    "meaning": "아스트로스케일(우주 쓰레기 청소 회사)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "at-risk": {
+    "meaning": "위험에 처한",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "attissogbe": {
+    "meaning": "아티소그베(프랑스 럭비 선수)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "australasia": {
+    "meaning": "오스트랄라시아(호주·뉴질랜드 일대)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "babel": {
+    "meaning": "바벨(소설 속 도서관 이야기, 바벨의 탑)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "bdnews": {
+    "meaning": "비디뉴스(방글라데시 매체)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "beautifully": {
+    "meaning": "아름답게, 훌륭하게",
+    "level": 1,
+    "added": "2026-12-02-am"
+  },
+  "below-market": {
+    "meaning": "시장 가격보다 낮은",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "ben'imana": {
+    "meaning": "벤이마나(르완다 영화)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "benthamiana": {
+    "meaning": "벤타미아나(담배속 식물 종)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "bermondsey": {
+    "meaning": "버몬지(런던 지역)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "best-ranked": {
+    "meaning": "최고 순위의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "bethlehem": {
+    "meaning": "베들레헴(예수 탄생지)",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "bharatiya": {
+    "meaning": "바라티야(인도 집권당 이름 일부)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "bier": {
+    "meaning": "상여, 관 받침대",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "big-name": {
+    "meaning": "유명한",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "biotechnologically": {
+    "meaning": "생명공학적으로",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "blackburn": {
+    "meaning": "블랙번(잉글랜드 축구팀)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "bloody": {
+    "meaning": "빌어먹을, 피투성이의",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "bnab": {
+    "meaning": "광범위 중화항체(bnAb)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "bodmer": {
+    "meaning": "보드머(스위스 재단)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "bougainvillean": {
+    "meaning": "부건빌의",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "bougainvilleans": {
+    "meaning": "부건빌 사람들",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "breather": {
+    "meaning": "잠깐의 휴식",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "broken-down": {
+    "meaning": "고장 난",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "buffs": {
+    "meaning": "애호가들",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "caan": {
+    "meaning": "칸(스콧 칸, 미국 배우)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "cable-free": {
+    "meaning": "케이블이 없는",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "callamard": {
+    "meaning": "칼라마르(국제앰네스티 사무총장)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "capri": {
+    "meaning": "카프리(포드 승용차)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "caravans": {
+    "meaning": "이동식 주택들",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "carmaking": {
+    "meaning": "자동차 제조",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "catalyze": {
+    "meaning": "촉진하다, 촉매 역할을 하다",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "cbe": {
+    "meaning": "대영제국 지휘관 훈장(CBE)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "cboe": {
+    "meaning": "시카고옵션거래소(Cboe)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "centuries-old": {
+    "meaning": "수백 년 된",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "ceramide": {
+    "meaning": "세라마이드(지방질)",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "ceramide-producing": {
+    "meaning": "세라마이드를 만드는",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "characterizing": {
+    "meaning": "특징을 규명하는",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "chautauqua": {
+    "meaning": "쇼토쿼(미국 뉴욕주 카운티)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "checkboxes": {
+    "meaning": "체크 상자들",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "chemotherapeutic": {
+    "meaning": "화학요법의",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "cheonggyecheon": {
+    "meaning": "청계천",
+    "level": 0,
+    "added": "2026-12-02-am"
+  },
+  "cherkasy": {
+    "meaning": "체르카시(우크라이나 지역)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "chickenshit": {
+    "meaning": "겁쟁이(비속어)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "chip-cleaning": {
+    "meaning": "반도체 세정",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "chip-export": {
+    "meaning": "반도체 수출",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "chip-focused": {
+    "meaning": "반도체에 집중하는",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "chungha": {
+    "meaning": "청하(가수)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "churchyard": {
+    "meaning": "교회 경내",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "cibc": {
+    "meaning": "CIBC(캐나다 은행)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "clearspace": {
+    "meaning": "클리어스페이스(우주 쓰레기 청소 회사)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "clutch": {
+    "meaning": "한 무리, 움켜쥠",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "co-production": {
+    "meaning": "공동 제작",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "co-productions": {
+    "meaning": "공동 제작물들",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "cockney": {
+    "meaning": "런던 토박이(코크니)",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "combinatorial": {
+    "meaning": "조합의",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "commander-in-chief": {
+    "meaning": "총사령관",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "commentating": {
+    "meaning": "해설하는",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "compartmentalized": {
+    "meaning": "구획화된",
+    "level": 4,
+    "added": "2026-12-02-am"
+  },
+  "complementary": {
+    "meaning": "상호 보완적인",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "computer-generated": {
+    "meaning": "컴퓨터가 만든",
+    "level": 2,
+    "added": "2026-12-02-am"
+  },
+  "concreters": {
+    "meaning": "콘크리트 작업자들",
+    "level": 3,
+    "added": "2026-12-02-am"
+  },
+  "condemnations": {
+    "meaning": "비난들",
+    "level": 2,
+    "added": "2026-12-02-am"
   }
 }
