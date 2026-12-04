@@ -1646,6 +1646,11 @@
      "text": "blankets",
      "meaning": "담요",
      "level": 1
+    },
+    {
+     "text": "Isir",
+     "meaning": "조니 이시르(인도네시아 경찰 대변인)",
+     "level": 3
     }
    ],
    "views": [
@@ -2525,6 +2530,11 @@
      "text": "involved",
      "meaning": "관여하는",
      "level": 2
+    },
+    {
+     "text": "Beatty",
+     "meaning": "비티(미국 민주당 하원의원 조이스 비티)",
+     "level": 3
     }
    ],
    "views": [
@@ -3504,6 +3514,11 @@
      "text": "denied",
      "meaning": "부인했다",
      "level": 1
+    },
+    {
+     "text": "Chuang",
+     "meaning": "시어도어 추앙(미국 연방판사)",
+     "level": 3
     }
    ],
    "views": [
@@ -4520,6 +4535,11 @@
      "text": "counterpart",
      "meaning": "(미국의) 대응 기관",
      "level": 3
+    },
+    {
+     "text": "Yuganets",
+     "meaning": "유가네츠(러시아 지역의 공격받은 지점)",
+     "level": 3
     }
    ],
    "views": [
@@ -5488,6 +5508,21 @@
      "text": "cautioned",
      "meaning": "경고했다",
      "level": 2
+    },
+    {
+     "text": "Lipton",
+     "meaning": "립턴(콜로라도대 기업법 교수)",
+     "level": 3
+    },
+    {
+     "text": "Denholm",
+     "meaning": "로빈 덴홈(테슬라 이사회 의장)",
+     "level": 3
+    },
+    {
+     "text": "Randy Glein",
+     "meaning": "랜디 글레인(스페이스X 측 투자자 · 이사)",
+     "level": 3
     }
    ],
    "views": [
@@ -7111,6 +7146,11 @@
      "text": "personnel",
      "meaning": "인력",
      "level": 3
+    },
+    {
+     "text": "Suk",
+     "meaning": "윤석열(전 한국 대통령)",
+     "level": 0
     }
    ],
    "views": [
@@ -8181,6 +8221,11 @@
      "text": "automatically",
      "meaning": "자동으로",
      "level": 2
+    },
+    {
+     "text": "end-of",
+     "meaning": "~말의(2030년 말 기한처럼 해의 끝을 뜻함)",
+     "level": 2
     }
    ],
    "views": [
@@ -9204,6 +9249,41 @@
      "text": "committing",
      "meaning": "약속하는",
      "level": 3
+    },
+    {
+     "text": "indication",
+     "meaning": "기미, 징후(보복 조치가 무엇일지 짐작할 단서)",
+     "level": 2
+    },
+    {
+     "text": "Kaunas",
+     "meaning": "로베르타스 카우나스(리투아니아 국방장관)",
+     "level": 3
+    },
+    {
+     "text": "de",
+     "meaning": "~의(프랑스 인명의 성 앞에 붙는 말)",
+     "level": 1
+    },
+    {
+     "text": "drag",
+     "meaning": "질질 끌다",
+     "level": 2
+    },
+    {
+     "text": "distracted",
+     "meaning": "주의를 딴 데로 돌려진",
+     "level": 2
+    },
+    {
+     "text": "Robertas Kaunas",
+     "meaning": "로베르타스 카우나스(리투아니아 국방장관)",
+     "level": 3
+    },
+    {
+     "text": "listing",
+     "meaning": "열거하며",
+     "level": 2
     }
    ],
    "views": [
@@ -10107,6 +10187,11 @@
      "text": "unlikely",
      "meaning": "~할 것 같지 않은",
      "level": 2
+    },
+    {
+     "text": "Støre",
+     "meaning": "스퇴레(노르웨이 총리)",
+     "level": 3
     }
    ],
    "views": [
@@ -10867,6 +10952,16 @@
      "text": "troops",
      "meaning": "병력",
      "level": 2
+    },
+    {
+     "text": "Choe Hyon",
+     "meaning": "최현호(북한 신형 구축함)",
+     "level": 3
+    },
+    {
+     "text": "Kang Kon",
+     "meaning": "강건호(북한 신형 구축함)",
+     "level": 3
     }
    ],
    "views": [
@@ -12475,6 +12570,16 @@
      "text": "orientation",
      "meaning": "신입 의원 오리엔테이션",
      "level": 2
+    },
+    {
+     "text": "officials",
+     "meaning": "(선거) 관리들",
+     "level": 1
+    },
+    {
+     "text": "KTTC's",
+     "meaning": "KTTC(미국 미네소타 지역 방송사)",
+     "level": 3
     }
    ],
    "views": [
@@ -13154,6 +13259,11 @@
     {
      "text": "Merlyn Thomas",
      "meaning": "멀린 토머스(BBC 베리파이 기자)",
+     "level": 3
+    },
+    {
+     "text": "Baidur",
+     "meaning": "바이두르(네팔 트리슐리강변 마을)",
      "level": 3
     }
    ],
@@ -14907,6 +15017,31 @@
      "text": "Jared Kushner",
      "meaning": "재러드 쿠슈너(트럼프 대통령의 사위이자 특사)",
      "level": 0
+    },
+    {
+     "text": "António Guterres",
+     "meaning": "안토니우 구테흐스(유엔 사무총장)",
+     "level": 0
+    },
+    {
+     "text": "Gilder",
+     "meaning": "길더(영국 레딩대 교수)",
+     "level": 3
+    },
+    {
+     "text": "Hellyer",
+     "meaning": "헬리어(영국 왕립합동군사연구소 연구원)",
+     "level": 3
+    },
+    {
+     "text": "Jeffers",
+     "meaning": "제퍼스(국제안정화군 사령관, 미 육군 소장)",
+     "level": 3
+    },
+    {
+     "text": "University of Reading",
+     "meaning": "레딩대학교(영국)",
+     "level": 3
     }
    ],
    "views": [
@@ -15708,6 +15843,11 @@
     {
      "text": "firsthand",
      "meaning": "직접",
+     "level": 3
+    },
+    {
+     "text": "RobotaxiTracker",
+     "meaning": "로보택시트래커(로보택시 대수 추적 사이트)",
      "level": 3
     }
    ],
@@ -17227,6 +17367,16 @@
      "text": "weakening",
      "meaning": "약해지는",
      "level": 2
+    },
+    {
+     "text": "fell",
+     "meaning": "하락했다",
+     "level": 1
+    },
+    {
+     "text": "ADP's",
+     "meaning": "ADP(미국 급여 처리 업체)",
+     "level": 3
     }
    ],
    "views": [
@@ -18100,6 +18250,11 @@
      "text": "revise",
      "meaning": "개편하다",
      "level": 2
+    },
+    {
+     "text": "Ford's",
+     "meaning": "포드(미국 자동차 회사)의",
+     "level": 0
     }
    ],
    "views": [
@@ -19615,6 +19770,16 @@
      "text": "respondents",
      "meaning": "응답자들",
      "level": 3
+    },
+    {
+     "text": "Andersson",
+     "meaning": "마그달레나 안데르손(스웨덴 사회민주당 대표)",
+     "level": 3
+    },
+    {
+     "text": "Akesson",
+     "meaning": "오케손(스웨덴민주당 대표)",
+     "level": 3
     }
    ],
    "views": [
@@ -20344,6 +20509,11 @@
      "text": "overlapping",
      "meaning": "중첩되는",
      "level": 3
+    },
+    {
+     "text": "protection",
+     "meaning": "보호",
+     "level": 1
     }
    ],
    "views": [
@@ -21024,6 +21194,11 @@
      "text": "unsure",
      "meaning": "확신하지 못하는",
      "level": 1
+    },
+    {
+     "text": "Fels",
+     "meaning": "앨런 펠스(전 호주 경쟁소비자위원회 위원장)",
+     "level": 3
     }
    ],
    "views": [
@@ -23261,6 +23436,11 @@
      "text": "guidance",
      "meaning": "안내 지침",
      "level": 2
+    },
+    {
+     "text": "Franz",
+     "meaning": "프란츠(어린이 단체 페어플레이 프로그램 책임자)",
+     "level": 3
     }
    ],
    "views": [
@@ -24850,6 +25030,16 @@
      "text": "relaxed",
      "meaning": "편안한",
      "level": 2
+    },
+    {
+     "text": "21st",
+     "meaning": "제21차, 21번째",
+     "level": 1
+    },
+    {
+     "text": "Taekwon-Do",
+     "meaning": "태권도",
+     "level": 0
     }
    ],
    "views": [
@@ -30495,6 +30685,21 @@
      "text": "reinstatement",
      "meaning": "복직",
      "level": 4
+    },
+    {
+     "text": "DW",
+     "meaning": "도이체벨레(독일 국제 공영방송)",
+     "level": 3
+    },
+    {
+     "text": "non-US",
+     "meaning": "미국 외의",
+     "level": 1
+    },
+    {
+     "text": "Fleet",
+     "meaning": "플릿 인텔리전스(엔비디아 모니터링 프로그램)",
+     "level": 3
     }
    ],
    "views": [
@@ -37367,6 +37572,11 @@
      "text": "organization",
      "meaning": "단체, 기구",
      "level": 2
+    },
+    {
+     "text": "Sriram Gutta",
+     "meaning": "스리람 구타(세계경제포럼 신경제사회센터 소장)",
+     "level": 3
     }
    ],
    "views": [
@@ -37914,6 +38124,16 @@
      "text": "developers",
      "meaning": "개발사, 개발자",
      "level": 2
+    },
+    {
+     "text": "sensitive",
+     "meaning": "민감한(유출되면 곤란한)",
+     "level": 2
+    },
+    {
+     "text": "Sumitomo Mitsui Financial Group",
+     "meaning": "스미토모미쓰이 금융그룹(일본 금융그룹)",
+     "level": 3
     }
    ],
    "views": [
@@ -39196,6 +39416,11 @@
      "text": "nonprofit",
      "meaning": "비영리 단체",
      "level": 3
+    },
+    {
+     "text": "expands",
+     "meaning": "확대되다",
+     "level": 1
     }
    ],
    "views": [
@@ -39980,6 +40205,11 @@
     {
      "text": "ensued",
      "meaning": "뒤따랐다",
+     "level": 3
+    },
+    {
+     "text": "Safa",
+     "meaning": "사파(헤즈볼라 고위 간부)",
      "level": 3
     }
    ],
@@ -41784,6 +42014,11 @@
      "text": "refusals",
      "meaning": "(비자) 거부",
      "level": 3
+    },
+    {
+     "text": "extending",
+     "meaning": "(다음 학년도까지) 이어지는",
+     "level": 2
     }
    ],
    "views": [
@@ -43773,6 +44008,31 @@
      "text": "broader",
      "meaning": "더 넓은",
      "level": 2
+    },
+    {
+     "text": "expanded",
+     "meaning": "확대된, 늘어난",
+     "level": 2
+    },
+    {
+     "text": "surge",
+     "meaning": "급증",
+     "level": 2
+    },
+    {
+     "text": "percentage",
+     "meaning": "퍼센트 비율",
+     "level": 1
+    },
+    {
+     "text": "combined",
+     "meaning": "결합된 · 합쳐진",
+     "level": 2
+    },
+    {
+     "text": "collaboration",
+     "meaning": "협력",
+     "level": 2
     }
    ],
    "views": [
@@ -44418,6 +44678,11 @@
      "text": "directly",
      "meaning": "직접",
      "level": 1
+    },
+    {
+     "text": "Wisevoter",
+     "meaning": "와이즈보터(통계 정리 웹사이트)",
+     "level": 3
     }
    ],
    "views": [
@@ -45631,6 +45896,11 @@
     {
      "text": "frequency",
      "meaning": "빈도",
+     "level": 3
+    },
+    {
+     "text": "Krause",
+     "meaning": "안드레아스 크라우제(뮌헨공대 지구시스템 과학자)",
      "level": 3
     }
    ],
@@ -48175,6 +48445,21 @@
      "text": "United States",
      "meaning": "미국",
      "level": 0
+    },
+    {
+     "text": "Hart-Scott-Rodino",
+     "meaning": "하트스콧로디노(미국 반독점 개선법 이름)",
+     "level": 3
+    },
+    {
+     "text": "Biohaven's",
+     "meaning": "바이오헤이븐(미국 제약사)의",
+     "level": 3
+    },
+    {
+     "text": "BHV-7000",
+     "meaning": "BHV-7000(오파칼림의 개발 코드명)",
+     "level": 3
     }
    ],
    "views": [
@@ -48763,6 +49048,26 @@
      "text": "position",
      "meaning": "입장",
      "level": 1
+    },
+    {
+     "text": "Yeah",
+     "meaning": "그래, 그렇지(확인·강조하는 말)",
+     "level": 0
+    },
+    {
+     "text": "agreement",
+     "meaning": "합의",
+     "level": 1
+    },
+    {
+     "text": "whom",
+     "meaning": "누구",
+     "level": 1
+    },
+    {
+     "text": "arises",
+     "meaning": "(기회가) 생기다",
+     "level": 2
     }
    ],
    "views": [
@@ -49685,6 +49990,11 @@
      "text": "burden",
      "meaning": "부담",
      "level": 2
+    },
+    {
+     "text": "Rep.",
+     "meaning": "하원의원(Representative의 약어)",
+     "level": 2
     }
    ],
    "views": [
@@ -50408,6 +50718,11 @@
      "text": "warned",
      "meaning": "경고했다",
      "level": 1
+    },
+    {
+     "text": "FluSNIFF-Toddler",
+     "meaning": "플루스니프 토들러(영국 유아 독감 백신 연구)",
+     "level": 3
     }
    ],
    "views": [
@@ -51146,6 +51461,11 @@
      "text": "martial",
      "meaning": "무술의",
      "level": 2
+    },
+    {
+     "text": "Kalaa of Beni Hammad",
+     "meaning": "베니 하마드의 칼라(알제리 유네스코 세계유산 유적)",
+     "level": 3
     }
    ],
    "views": [
@@ -51878,6 +52198,11 @@
     {
      "text": "Dmitry Bakanov",
      "meaning": "드미트리 바카노프(러시아 우주기관 수장)",
+     "level": 3
+    },
+    {
+     "text": "Trishkin",
+     "meaning": "게오르기 트리시킨(러시아 로켓 분석가)",
      "level": 3
     }
    ],
@@ -52728,6 +53053,11 @@
      "text": "verification",
      "meaning": "검증",
      "level": 3
+    },
+    {
+     "text": "Kim Jong-un's",
+     "meaning": "김정은(북한 국무위원장)의",
+     "level": 0
     }
    ],
    "views": [
@@ -54899,6 +55229,16 @@
      "text": "fiscal",
      "meaning": "회계연도의",
      "level": 3
+    },
+    {
+     "text": "leaning",
+     "meaning": "(~에) 크게 기대는, 비중을 두는",
+     "level": 2
+    },
+    {
+     "text": "broadly",
+     "meaning": "대략, 폭넓게",
+     "level": 2
     }
    ],
    "views": [
@@ -56199,6 +56539,16 @@
      "text": "homework",
      "meaning": "해야 할 공부(숙제)",
      "level": 1
+    },
+    {
+     "text": "Vechev",
+     "meaning": "마틴 베체프(취리히연방공대 컴퓨터과학 교수)",
+     "level": 3
+    },
+    {
+     "text": "Brian Conrad",
+     "meaning": "브라이언 콘래드(미국 수학자)",
+     "level": 3
     }
    ],
    "views": [
@@ -56988,6 +57338,46 @@
      "text": "Park Jeong-sang",
      "meaning": "박정상(한국 바둑 기사)",
      "level": 3
+    },
+    {
+     "text": "Truebook Sinsago",
+     "meaning": "좋은책신사고(교육 출판사)",
+     "level": 3
+    },
+    {
+     "text": "debut",
+     "meaning": "첫 등장, 데뷔",
+     "level": 2
+    },
+    {
+     "text": "Shin-telligence",
+     "meaning": "신텔리전스(신진서 9단의 별명, 신+인텔리전스)",
+     "level": 3
+    },
+    {
+     "text": "Ssen Math",
+     "meaning": "쎈수학(트루북 신사고의 수학 교재 브랜드)",
+     "level": 3
+    },
+    {
+     "text": "nd",
+     "meaning": "(102nd의 서수 꼬리) ~번째",
+     "level": 1
+    },
+    {
+     "text": "Kishin Match",
+     "meaning": "기신 매치(AI 바둑 대국 시리즈)",
+     "level": 3
+    },
+    {
+     "text": "Lee Dan-bi",
+     "meaning": "이단비(초단 프로기사)",
+     "level": 3
+    },
+    {
+     "text": "spare",
+     "meaning": "(시간이) 남는 · 여유",
+     "level": 2
     }
    ],
    "views": [
@@ -58193,6 +58583,11 @@
      "text": "official",
      "meaning": "관계자",
      "level": 2
+    },
+    {
+     "text": "global",
+     "meaning": "세계적인",
+     "level": 1
     }
    ],
    "views": [
