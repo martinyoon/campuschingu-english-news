@@ -1,0 +1,2225 @@
+{
+ "edition": "2026-12-04-pm",
+ "publishedAt": "2026-12-04T09:21:44+00:00",
+ "issues": [
+  {
+   "key": "2026-12-04-pm-1",
+   "topic": "경제",
+   "title": "KOSPI Plunges 5% on Report of OpenAI Revenue Slowdown, Triggering Sell-Side Sidecar",
+   "titleKo": "오픈AI 매출 둔화 보도에 코스피 5% 급락, 매도 사이드카 발동",
+   "summary": "The KOSPI rose during the session on the 4th but closed down 5.01 percent at 5,241.55 after a report of slowing revenue growth at OpenAI. Samsung Electronics and SK hynix each fell more than 6 percent, and a sell-side sidecar was triggered on the KOSPI market.",
+   "why": "Big swings in share prices can affect not only the assets of college students invested in stocks and funds but also everyday economic factors such as the exchange rate.",
+   "paragraphs": [
+    {
+     "en": "The KOSPI closed at 5,241.55 on the 4th, down 276.72 points, or 5.01 percent, from the previous session. That ended a six-session winning streak that had run since the 26th of last month, and it was the first decline in seven sessions. The KOSDAQ also finished lower, down 44.74 points, or 5.92 percent, at 711.39.",
+     "ko": "4일 코스피가 전 거래일보다 276.72포인트(5.01%) 내린 5,241.55에 거래를 마쳤어요. 지난달 26일부터 이어진 6거래일 연속 상승이 끝났고, 7거래일 만에 하락 마감한 거예요. 코스닥도 44.74포인트(5.92%) 하락한 711.39로 장을 마쳤어요.",
+     "sents": [
+      {
+       "en": "The KOSPI closed at 5,241.55 on the 4th, down 276.72 points, or 5.01 percent, from the previous session.",
+       "ko": "4일 코스피가 전 거래일보다 276.72포인트(5.01%) 내린 5,241.55에 거래를 마쳤어요."
+      },
+      {
+       "en": "That ended a six-session winning streak that had run since the 26th of last month, and it was the first decline in seven sessions.",
+       "ko": "지난달 26일부터 이어진 6거래일 연속 상승이 끝났고, 7거래일 만에 하락 마감한 거예요."
+      },
+      {
+       "en": "The KOSDAQ also finished lower, down 44.74 points, or 5.92 percent, at 711.39.",
+       "ko": "코스닥도 44.74포인트(5.92%) 하락한 711.39로 장을 마쳤어요."
+      }
+     ]
+    },
+    {
+     "en": "The index opened at 5,619.51 and climbed to 5,682.55 around 11 a.m. before sharply giving back its gains. In the afternoon it was pushed down to as low as 5,226.87 during the session. In the process, a sell-side sidecar was triggered on the KOSPI market, suspending the effect of program sell orders for five minutes. Samsung Electronics closed down 6.07 percent at 188,800 won, and SK hynix closed down 6.28 percent at 1,253,000 won.",
+     "ko": "지수는 5,619.51에 출발해 오전 11시쯤 5,682.55까지 올랐다가 급격히 상승분을 반납했어요. 오후에는 장중 5,226.87까지 밀렸어요. 이 과정에서 유가증권시장에 매도 사이드카가 발동돼 프로그램 매도호가 효력이 5분간 정지됐어요. 삼성전자는 6.07% 내린 18만8,800원, SK하이닉스는 6.28% 내린 125만3,000원에 마감했어요.",
+     "sents": [
+      {
+       "en": "The index opened at 5,619.51 and climbed to 5,682.55 around 11 a.m. before sharply giving back its gains.",
+       "ko": "지수는 5,619.51에 출발해 오전 11시쯤 5,682.55까지 올랐다가 급격히 상승분을 반납했어요."
+      },
+      {
+       "en": "In the afternoon it was pushed down to as low as 5,226.87 during the session.",
+       "ko": "오후에는 장중 5,226.87까지 밀렸어요."
+      },
+      {
+       "en": "In the process, a sell-side sidecar was triggered on the KOSPI market, suspending the effect of program sell orders for five minutes.",
+       "ko": "이 과정에서 유가증권시장에 매도 사이드카가 발동돼 프로그램 매도호가 효력이 5분간 정지됐어요."
+      },
+      {
+       "en": "Samsung Electronics closed down 6.07 percent at 188,800 won, and SK hynix closed down 6.28 percent at 1,253,000 won.",
+       "ko": "삼성전자는 6.07% 내린 18만8,800원, SK하이닉스는 6.28% 내린 125만3,000원에 마감했어요."
+      }
+     ]
+    },
+    {
+     "en": "Foreign investors net sold 1.3378 trillion won worth of shares on the KOSPI market. Foreigners, who had been net buying more than 700 billion won at one point in the morning, switched to selling during the session. On the same day, the won-dollar exchange rate closed at 1,322.60 won in daytime trading, up 1.30 won.",
+     "ko": "외국인은 유가증권시장에서 1조3,378억원어치를 순매도했어요. 오전에 한때 7천억원 넘게 순매수하던 외국인이 장중 매도로 돌아선 거예요. 같은 날 원달러 환율은 주간거래 종가 기준 1,322.60원으로 1.30원 올랐어요.",
+     "sents": [
+      {
+       "en": "Foreign investors net sold 1.3378 trillion won worth of shares on the KOSPI market.",
+       "ko": "외국인은 유가증권시장에서 1조3,378억원어치를 순매도했어요."
+      },
+      {
+       "en": "Foreigners, who had been net buying more than 700 billion won at one point in the morning, switched to selling during the session.",
+       "ko": "오전에 한때 7천억원 넘게 순매수하던 외국인이 장중 매도로 돌아선 거예요."
+      },
+      {
+       "en": "On the same day, the won-dollar exchange rate closed at 1,322.60 won in daytime trading, up 1.30 won.",
+       "ko": "같은 날 원달러 환율은 주간거래 종가 기준 1,322.60원으로 1.30원 올랐어요."
+      }
+     ]
+    },
+    {
+     "en": "The drop is attributed to a Wall Street Journal (WSJ) report on the 3rd, U.S. time. According to the report, OpenAI's annualized revenue at the end of November was about $50 billion, similar to two months earlier, and about 20 percent below its internal fourth-quarter target. The reasons reported were a reaction to its latest model, GPT-6.2, that fell short of expectations, slower growth in spending by individual and corporate customers, and intensifying competition with Anthropic.",
+     "ko": "하락의 배경으로는 월스트리트저널(WSJ)의 3일(현지시간) 보도가 꼽혀요. 이 보도에 따르면 오픈AI의 11월 말 연환산 매출은 약 500억달러로 두 달 전과 비슷한 수준이었고, 4분기 내부 목표보다 약 20% 낮았어요. 최신 모델 GPT-6.2에 대한 반응이 기대에 못 미친 점, 개인·기업 고객 지출 증가세 둔화, 앤트로픽과의 경쟁 심화가 이유로 전해졌어요.",
+     "sents": [
+      {
+       "en": "The drop is attributed to a Wall Street Journal (WSJ) report on the 3rd, U.S. time.",
+       "ko": "하락의 배경으로는 월스트리트저널(WSJ)의 3일(현지시간) 보도가 꼽혀요."
+      },
+      {
+       "en": "According to the report, OpenAI's annualized revenue at the end of November was about $50 billion, similar to two months earlier, and about 20 percent below its internal fourth-quarter target.",
+       "ko": "이 보도에 따르면 오픈AI의 11월 말 연환산 매출은 약 500억달러로 두 달 전과 비슷한 수준이었고, 4분기 내부 목표보다 약 20% 낮았어요."
+      },
+      {
+       "en": "The reasons reported were a reaction to its latest model, GPT-6.2, that fell short of expectations, slower growth in spending by individual and corporate customers, and intensifying competition with Anthropic.",
+       "ko": "최신 모델 GPT-6.2에 대한 반응이 기대에 못 미친 점, 개인·기업 고객 지출 증가세 둔화, 앤트로픽과의 경쟁 심화가 이유로 전해졌어요."
+      }
+     ]
+    },
+    {
+     "en": "Lee Kyung-min, a researcher at Daishin Securities, said OpenAI's slowing revenue growth is adding to uncertainty. He said the uncertainty reaches the whole structure of AI infrastructure investment and financing that runs through Oracle and SoftBank. Lee Jae-won, a researcher at Yuanta Securities, said it remains to be seen whether the uncertainty will ease after events such as the U.S. Federal Open Market Committee (FOMC) meeting on the 8th and 9th of next week.",
+     "ko": "대신증권 이경민 연구원은 오픈AI의 매출 성장 둔화가 불확실성을 키운다고 분석했어요. 그 불확실성은 오라클과 소프트뱅크로 이어지는 AI 인프라 투자와 자금조달 구조 전반에 걸친다고 했어요. 유안타증권 이재원 연구원은 다음 주 8~9일 열리는 미국 연방공개시장위원회(FOMC) 등을 거치며 불확실성이 풀릴지 확인해야 한다고 말했어요.",
+     "sents": [
+      {
+       "en": "Lee Kyung-min, a researcher at Daishin Securities, said OpenAI's slowing revenue growth is adding to uncertainty.",
+       "ko": "대신증권 이경민 연구원은 오픈AI의 매출 성장 둔화가 불확실성을 키운다고 분석했어요."
+      },
+      {
+       "en": "He said the uncertainty reaches the whole structure of AI infrastructure investment and financing that runs through Oracle and SoftBank.",
+       "ko": "그 불확실성은 오라클과 소프트뱅크로 이어지는 AI 인프라 투자와 자금조달 구조 전반에 걸친다고 했어요."
+      },
+      {
+       "en": "Lee Jae-won, a researcher at Yuanta Securities, said it remains to be seen whether the uncertainty will ease after events such as the U.S. Federal Open Market Committee (FOMC) meeting on the 8th and 9th of next week.",
+       "ko": "유안타증권 이재원 연구원은 다음 주 8~9일 열리는 미국 연방공개시장위원회(FOMC) 등을 거치며 불확실성이 풀릴지 확인해야 한다고 말했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "sidecar",
+     "meaning": "사이드카(프로그램 매매 일시 정지 제도)",
+     "level": 3
+    },
+    {
+     "text": "winning streak",
+     "meaning": "연속 상승",
+     "level": 1
+    },
+    {
+     "text": "program sell orders",
+     "meaning": "프로그램 매도호가",
+     "level": 4
+    },
+    {
+     "text": "net sold",
+     "meaning": "순매도했다",
+     "level": 3
+    },
+    {
+     "text": "net buying",
+     "meaning": "순매수",
+     "level": 3
+    },
+    {
+     "text": "exchange rate",
+     "meaning": "환율",
+     "level": 2
+    },
+    {
+     "text": "annualized revenue",
+     "meaning": "연환산 매출",
+     "level": 4
+    },
+    {
+     "text": "attributed",
+     "meaning": "~의 탓으로 돌려지다",
+     "level": 3
+    },
+    {
+     "text": "intensifying",
+     "meaning": "심해지는",
+     "level": 3
+    },
+    {
+     "text": "uncertainty",
+     "meaning": "불확실성",
+     "level": 2
+    },
+    {
+     "text": "slowing",
+     "meaning": "둔화되는",
+     "level": 2
+    },
+    {
+     "text": "infrastructure",
+     "meaning": "인프라, 기반 시설",
+     "level": 2
+    },
+    {
+     "text": "financing",
+     "meaning": "자금조달",
+     "level": 3
+    },
+    {
+     "text": "giving back its gains",
+     "meaning": "상승분을 반납하다",
+     "level": 3
+    },
+    {
+     "text": "session",
+     "meaning": "거래일, 장",
+     "level": 2
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG",
+    "author": "hyolee2",
+    "license": "CC BY-SA 3.0"
+   },
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "상승세 타던 코스피 '오픈AI 암초'에 급락마감…반등세 꺾이나(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261204101451008",
+     "publishedAt": "2026-12-04T16:30:36+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "“제가 오전에 꿈을 꿨던건가요”…코스피, 오픈AI발 충격에 5.1% 하락",
+     "url": "https://www.mk.co.kr/news/stock/12226247",
+     "publishedAt": "2026-12-04T16:05:28+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "코스피, 7거래일만에 상승세 꺾여…5% 급락 마감",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878150",
+     "publishedAt": "2026-12-04T15:57:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04-pm-2",
+   "topic": "정치",
+   "title": "Appeals Court Sentences Ex-President Yoon Suk Yeol to 23 Years Over Pyongyang Drone Operation",
+   "titleKo": "평양 무인기 사건 항소심, 윤석열 전 대통령 징역 23년",
+   "summary": "The Seoul High Court on the 4th sentenced former President Yoon Suk Yeol to 23 years in prison in his appeal trial on a charge of benefiting the enemy over the operation to send drones to Pyongyang. That is seven years less than the 30 years given in the first trial, but the court upheld the guilty finding.",
+   "why": "The ruling shows how a court judges whether the military chain of command and security conditions were used for political ends, and it is a reminder that the rule of law and security underpin everyday life.",
+   "paragraphs": [
+    {
+     "en": "Criminal Division 1 of the Seoul High Court, led by presiding judge Yoon Seong-sik, on the 4th sentenced former President Yoon Suk Yeol and former Defense Minister Kim Yong Hyun to 23 years in prison each. The two had been indicted on charges including benefiting the enemy. The first-trial ruling, which gave both men 30 years, was overturned. The charges concerned allegations that drones were sent to North Korea to create a situation in which the Dec. 3 emergency martial law could be declared.",
+     "ko": "서울고법 형사1부(윤성식 부장판사)는 4일 윤석열 전 대통령과 김용현 전 국방부 장관에게 각각 징역 23년을 선고했어요. 두 사람은 일반이적 등 혐의로 기소된 상태였어요. 두 사람에게 징역 30년을 선고한 1심 판결은 파기됐어요. 12·3 비상계엄을 선포할 수 있는 상황을 만들려고 북한에 무인기를 보냈다는 혐의가 대상이었어요.",
+     "sents": [
+      {
+       "en": "Criminal Division 1 of the Seoul High Court, led by presiding judge Yoon Seong-sik, on the 4th sentenced former President Yoon Suk Yeol and former Defense Minister Kim Yong Hyun to 23 years in prison each.",
+       "ko": "서울고법 형사1부(윤성식 부장판사)는 4일 윤석열 전 대통령과 김용현 전 국방부 장관에게 각각 징역 23년을 선고했어요."
+      },
+      {
+       "en": "The two had been indicted on charges including benefiting the enemy.",
+       "ko": "두 사람은 일반이적 등 혐의로 기소된 상태였어요."
+      },
+      {
+       "en": "The first-trial ruling, which gave both men 30 years, was overturned.",
+       "ko": "두 사람에게 징역 30년을 선고한 1심 판결은 파기됐어요."
+      },
+      {
+       "en": "The charges concerned allegations that drones were sent to North Korea to create a situation in which the Dec. 3 emergency martial law could be declared.",
+       "ko": "12·3 비상계엄을 선포할 수 있는 상황을 만들려고 북한에 무인기를 보냈다는 혐의가 대상이었어요."
+      }
+     ]
+    },
+    {
+     "en": "Yeo In-hyung, the former Defense Counterintelligence Command chief, had his sentence cut from 15 years to 10 years. Kim Yong-dae, the former Drone Operations Command chief, was given a reduced sentence of two years and six months suspended for four years, down from three years suspended for five years. Unlike the first trial, the court found some charges against Kim Yong Hyun and Kim Yong-dae related to concealing the drone operation not guilty.",
+     "ko": "여인형 전 국군방첩사령관은 징역 15년에서 10년으로 줄었어요. 김용대 전 드론작전사령관은 징역 3년에 집행유예 5년에서 징역 2년 6개월에 집행유예 4년으로 감형됐어요. 무인기 작전 은폐와 관련한 김 전 장관과 김 전 사령관의 일부 혐의는 1심과 달리 무죄로 봤어요.",
+     "sents": [
+      {
+       "en": "Yeo In-hyung, the former Defense Counterintelligence Command chief, had his sentence cut from 15 years to 10 years.",
+       "ko": "여인형 전 국군방첩사령관은 징역 15년에서 10년으로 줄었어요."
+      },
+      {
+       "en": "Kim Yong-dae, the former Drone Operations Command chief, was given a reduced sentence of two years and six months suspended for four years, down from three years suspended for five years.",
+       "ko": "김용대 전 드론작전사령관은 징역 3년에 집행유예 5년에서 징역 2년 6개월에 집행유예 4년으로 감형됐어요."
+      },
+      {
+       "en": "Unlike the first trial, the court found some charges against Kim Yong Hyun and Kim Yong-dae related to concealing the drone operation not guilty.",
+       "ko": "무인기 작전 은폐와 관련한 김 전 장관과 김 전 사령관의 일부 혐의는 1심과 달리 무죄로 봤어요."
+      }
+     ]
+    },
+    {
+     "en": "The court upheld the first trial's guilty finding that the three men ordered the Drone Operations Command to send drones to Pyongyang to create a pretext for declaring martial law. It accepted the insurrection special counsel's argument that the plan was drawn up around September 2024 and that the operation began in early October with Yoon's approval. The court said the essence of the case was the exploitation of military tension between the two Koreas, and called the crime egregious because it sought to provoke North Korea.",
+     "ko": "재판부는 세 사람이 계엄 선포 명분을 만들 목적으로 드론작전사령부에 평양 무인기 투입을 지시했다는 1심의 유죄 판단을 유지했어요. 내란특검 측이 주장한 대로 2024년 9월쯤 계획이 세워지고 윤 전 대통령의 승인 아래 10월 초부터 작전이 이뤄졌다고 본 거예요. 재판부는 이 사건의 본질이 남북 간 군사적 긴장 상황을 이용한 것이고 북한의 도발을 유도하려 했다는 점에서 죄질이 불량하다고 밝혔어요.",
+     "sents": [
+      {
+       "en": "The court upheld the first trial's guilty finding that the three men ordered the Drone Operations Command to send drones to Pyongyang to create a pretext for declaring martial law.",
+       "ko": "재판부는 세 사람이 계엄 선포 명분을 만들 목적으로 드론작전사령부에 평양 무인기 투입을 지시했다는 1심의 유죄 판단을 유지했어요."
+      },
+      {
+       "en": "It accepted the insurrection special counsel's argument that the plan was drawn up around September 2024 and that the operation began in early October with Yoon's approval.",
+       "ko": "내란특검 측이 주장한 대로 2024년 9월쯤 계획이 세워지고 윤 전 대통령의 승인 아래 10월 초부터 작전이 이뤄졌다고 본 거예요."
+      },
+      {
+       "en": "The court said the essence of the case was the exploitation of military tension between the two Koreas, and called the crime egregious because it sought to provoke North Korea.",
+       "ko": "재판부는 이 사건의 본질이 남북 간 군사적 긴장 상황을 이용한 것이고 북한의 도발을 유도하려 했다는 점에서 죄질이 불량하다고 밝혔어요."
+      }
+     ]
+    },
+    {
+     "en": "One reason for the reduced sentences was a legal judgment. The court held that the crime of benefiting the enemy is established when military interests are actually harmed. It also treated benefiting the enemy and abuse of authority as a single act, ruling that the two charges overlap as an ideal concurrence of offenses. It pointed out that the first trial had misapplied the law by treating the two offenses separately and adding the sentences together. The court also explained that in setting the sentence it took into account that a prison term had already been finalized for special obstruction of official duties and other charges, as well as the sentences handed down in other ongoing criminal trials.",
+     "ko": "감형의 이유 가운데 하나는 법리 판단이에요. 재판부는 일반이적죄가 현실적으로 군사상 이익을 해쳤을 때 성립한다고 보았어요. 또 일반이적죄와 직권남용죄를 하나의 행위로 보아 상상적 경합 관계라고 판단했어요. 두 죄를 따로 보아 형을 더한 1심에 법리 오해가 있다고 지적한 거예요. 또 형량을 정할 때 특수공무집행방해 등으로 이미 징역형이 확정된 점과 진행 중인 다른 형사재판의 선고 형량을 고려했다고 설명했어요.",
+     "sents": [
+      {
+       "en": "One reason for the reduced sentences was a legal judgment.",
+       "ko": "감형의 이유 가운데 하나는 법리 판단이에요."
+      },
+      {
+       "en": "The court held that the crime of benefiting the enemy is established when military interests are actually harmed.",
+       "ko": "재판부는 일반이적죄가 현실적으로 군사상 이익을 해쳤을 때 성립한다고 보았어요."
+      },
+      {
+       "en": "It also treated benefiting the enemy and abuse of authority as a single act, ruling that the two charges overlap as an ideal concurrence of offenses.",
+       "ko": "또 일반이적죄와 직권남용죄를 하나의 행위로 보아 상상적 경합 관계라고 판단했어요."
+      },
+      {
+       "en": "It pointed out that the first trial had misapplied the law by treating the two offenses separately and adding the sentences together.",
+       "ko": "두 죄를 따로 보아 형을 더한 1심에 법리 오해가 있다고 지적한 거예요."
+      },
+      {
+       "en": "The court also explained that in setting the sentence it took into account that a prison term had already been finalized for special obstruction of official duties and other charges, as well as the sentences handed down in other ongoing criminal trials.",
+       "ko": "또 형량을 정할 때 특수공무집행방해 등으로 이미 징역형이 확정된 점과 진행 중인 다른 형사재판의 선고 형량을 고려했다고 설명했어요."
+      }
+     ]
+    },
+    {
+     "en": "The court said Yoon approved the operation believing he could use the authority of commander in chief for political gain, and that without that approval Kim Yong Hyun could not even have attempted it. It judged that Kim Yong Hyun planned and directed the operation most actively. As for Yeo, it took into account that his degree of involvement was relatively small.",
+     "ko": "재판부는 윤 전 대통령에 대해 군 통수권자의 권한을 정치적 이익을 위해 쓸 수 있다고 믿고 작전을 승인했고, 그 승인이 없었다면 김 전 장관이 작전을 시도조차 못 했을 것이라고 밝혔어요. 김 전 장관은 작전을 가장 주도적으로 계획하고 지시했다고 판단했어요. 여 전 사령관은 가담 정도가 상대적으로 적은 점을 참작했어요.",
+     "sents": [
+      {
+       "en": "The court said Yoon approved the operation believing he could use the authority of commander in chief for political gain, and that without that approval Kim Yong Hyun could not even have attempted it.",
+       "ko": "재판부는 윤 전 대통령에 대해 군 통수권자의 권한을 정치적 이익을 위해 쓸 수 있다고 믿고 작전을 승인했고, 그 승인이 없었다면 김 전 장관이 작전을 시도조차 못 했을 것이라고 밝혔어요."
+      },
+      {
+       "en": "It judged that Kim Yong Hyun planned and directed the operation most actively.",
+       "ko": "김 전 장관은 작전을 가장 주도적으로 계획하고 지시했다고 판단했어요."
+      },
+      {
+       "en": "As for Yeo, it took into account that his degree of involvement was relatively small.",
+       "ko": "여 전 사령관은 가담 정도가 상대적으로 적은 점을 참작했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "indicted",
+     "meaning": "기소된",
+     "level": 3
+    },
+    {
+     "text": "overturned",
+     "meaning": "파기되다",
+     "level": 3
+    },
+    {
+     "text": "suspended",
+     "meaning": "집행유예된",
+     "level": 3
+    },
+    {
+     "text": "not guilty",
+     "meaning": "무죄",
+     "level": 2
+    },
+    {
+     "text": "upheld",
+     "meaning": "유지했다",
+     "level": 3
+    },
+    {
+     "text": "pretext",
+     "meaning": "명분, 구실",
+     "level": 3
+    },
+    {
+     "text": "provoke",
+     "meaning": "도발하다, 자극하다",
+     "level": 2
+    },
+    {
+     "text": "insurrection",
+     "meaning": "내란",
+     "level": 3
+    },
+    {
+     "text": "special counsel",
+     "meaning": "특별검사",
+     "level": 3
+    },
+    {
+     "text": "abuse of authority",
+     "meaning": "직권남용",
+     "level": 4
+    },
+    {
+     "text": "ideal concurrence of offenses",
+     "meaning": "상상적 경합",
+     "level": 4
+    },
+    {
+     "text": "misapplied the law",
+     "meaning": "법리를 오해했다",
+     "level": 4
+    },
+    {
+     "text": "finalized",
+     "meaning": "확정된",
+     "level": 3
+    },
+    {
+     "text": "commander in chief",
+     "meaning": "군 통수권자",
+     "level": 3
+    },
+    {
+     "text": "martial law",
+     "meaning": "계엄령",
+     "level": 2
+    },
+    {
+     "text": "presiding judge",
+     "meaning": "재판장, 부장판사",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "'평양 무인기' 尹 2심서 징역 23년…\"계엄 위해 北도발 유도\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261204129451004",
+     "publishedAt": "2026-12-04T16:22:26+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "'평양 무인기' 윤석열 2심서 징역 23년…\"계엄 위해 북한 도발 유도\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878191",
+     "publishedAt": "2026-12-04T16:55:00+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "[속보] ‘평양 무인기 투입’ 윤석열 2심 징역 23년…1심보다 7년 줄어",
+     "url": "https://www.khan.co.kr/article/202612041554001/",
+     "publishedAt": "2026-12-04T15:54:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04-pm-3",
+   "topic": "일자리",
+   "title": "Party-Government Talks Seek to Expand Youth Hiring as AI Committee Launches Youth Leap Task Force",
+   "titleKo": "청년 고용 확대 모색하는 당정협의, AI위원회는 청년 도약 TF 출범",
+   "summary": "The Democratic Party and the government discussed ways to expand youth employment on the 4th, and the National AI Strategy Committee opened a youth leap task force to help young people build careers in government AI transformation projects. The government said it would expand the K-New Deal Academy to 50,000 people next year.",
+   "why": "With entry-level hiring shrinking and first work experience hard to come by, policies such as work-experience programs and hiring subsidies could be a path for college students preparing for jobs.",
+   "paragraphs": [
+    {
+     "en": "The Democratic Party and the government held a party-government consultative meeting on expanding youth employment on the 4th at the National Assembly Members' Office Building. Attending were Democratic Party leader Kim Min-seok, Deputy Prime Minister and Minister of Economy and Finance Lee Hyung-il, and ministers including Kim Young-hoon of Employment and Labor, Kim Jung-kwan of Industry and Trade and Lee So-young of SMEs and Startups. The talks followed concern that hiring of young people could shrink after the Democratic Party introduced a bill to raise the statutory retirement age to 65 by 2037.",
+     "ko": "더불어민주당과 정부는 4일 국회 의원회관에서 청년고용 확대 정책 당정협의회를 열었어요. 김민석 민주당 대표와 이형일 경제부총리 겸 재정경제부 장관, 김영훈 고용노동부·김정관 산업통상부·이소영 중소벤처기업부 장관 등이 참석했어요. 민주당이 법정 정년을 2037년까지 65세로 늘리는 법안을 내면서 청년층 신규 채용이 위축될 수 있다는 우려가 나오자 논의에 나선 거예요.",
+     "sents": [
+      {
+       "en": "The Democratic Party and the government held a party-government consultative meeting on expanding youth employment on the 4th at the National Assembly Members' Office Building.",
+       "ko": "더불어민주당과 정부는 4일 국회 의원회관에서 청년고용 확대 정책 당정협의회를 열었어요."
+      },
+      {
+       "en": "Attending were Democratic Party leader Kim Min-seok, Deputy Prime Minister and Minister of Economy and Finance Lee Hyung-il, and ministers including Kim Young-hoon of Employment and Labor, Kim Jung-kwan of Industry and Trade and Lee So-young of SMEs and Startups.",
+       "ko": "김민석 민주당 대표와 이형일 경제부총리 겸 재정경제부 장관, 김영훈 고용노동부·김정관 산업통상부·이소영 중소벤처기업부 장관 등이 참석했어요."
+      },
+      {
+       "en": "The talks followed concern that hiring of young people could shrink after the Democratic Party introduced a bill to raise the statutory retirement age to 65 by 2037.",
+       "ko": "민주당이 법정 정년을 2037년까지 65세로 늘리는 법안을 내면서 청년층 신규 채용이 위축될 수 있다는 우려가 나오자 논의에 나선 거예요."
+      }
+     ]
+    },
+    {
+     "en": "Kim Min-seok said expanding youth employment is the top priority on which the party and government must join forces. He added that they would find solutions in which middle-aged and older workers and young people can thrive together. Deputy Prime Minister Lee Hyung-il pointed out that the youth employment rate has been falling and the number of employed young people has continued to decline. The government said it would expand the K-New Deal Academy, which trains young people at corporate sites, to 50,000 people next year. It also said it would create a new hiring subsidy for companies that employ young people who took part in education and training.",
+     "ko": "김민석 대표는 청년 고용 확대가 당정이 최우선으로 힘을 모아야 할 과제라고 말했어요. 중장년과 청년이 함께 상생할 해법을 마련하겠다고 했어요. 이형일 부총리는 청년층 고용률 하락과 취업자 수 감소가 이어지고 있다고 짚었어요. 정부는 기업 현장에서 청년을 훈련시키는 K-뉴딜 아카데미를 내년 5만 명으로 확대하겠다고 했어요. 또 교육훈련에 참여한 청년을 고용한 기업에 주는 채용 장려금을 새로 만들겠다고 했어요.",
+     "sents": [
+      {
+       "en": "Kim Min-seok said expanding youth employment is the top priority on which the party and government must join forces.",
+       "ko": "김민석 대표는 청년 고용 확대가 당정이 최우선으로 힘을 모아야 할 과제라고 말했어요."
+      },
+      {
+       "en": "He added that they would find solutions in which middle-aged and older workers and young people can thrive together.",
+       "ko": "중장년과 청년이 함께 상생할 해법을 마련하겠다고 했어요."
+      },
+      {
+       "en": "Deputy Prime Minister Lee Hyung-il pointed out that the youth employment rate has been falling and the number of employed young people has continued to decline.",
+       "ko": "이형일 부총리는 청년층 고용률 하락과 취업자 수 감소가 이어지고 있다고 짚었어요."
+      },
+      {
+       "en": "The government said it would expand the K-New Deal Academy, which trains young people at corporate sites, to 50,000 people next year.",
+       "ko": "정부는 기업 현장에서 청년을 훈련시키는 K-뉴딜 아카데미를 내년 5만 명으로 확대하겠다고 했어요."
+      },
+      {
+       "en": "It also said it would create a new hiring subsidy for companies that employ young people who took part in education and training.",
+       "ko": "또 교육훈련에 참여한 청년을 고용한 기업에 주는 채용 장려금을 새로 만들겠다고 했어요."
+      }
+     ]
+    },
+    {
+     "en": "On the same day, the National AI Strategy Committee held the first meeting of its Youth Leap task force. The group aims to respond to a situation in which the spread of AI is cutting entry-level hiring and making it harder for young people to gain field experience. The government's proposed AI budget for next year is 21.3 trillion won, up from 10.1 trillion won this year. The task force will look for ways to link the growing AI transformation (AX) projects with work experience, employment and startups for young people.",
+     "ko": "같은 날 국가인공지능전략위원회는 청년 도약 태스크포스(TF) 첫 회의를 열었어요. AI 확산으로 신입 채용이 줄고 청년이 현장 경험을 쌓기 어려워지는 상황에 대응하려는 모임이에요. 정부가 제시한 내년 AI 예산안은 21조3천억원으로 올해 10조1천억원보다 늘었어요. 이 가운데 커지는 AI 전환(AX) 사업을 청년의 일경험과 취업·창업으로 잇는 방안을 찾아요.",
+     "sents": [
+      {
+       "en": "On the same day, the National AI Strategy Committee held the first meeting of its Youth Leap task force.",
+       "ko": "같은 날 국가인공지능전략위원회는 청년 도약 태스크포스(TF) 첫 회의를 열었어요."
+      },
+      {
+       "en": "The group aims to respond to a situation in which the spread of AI is cutting entry-level hiring and making it harder for young people to gain field experience.",
+       "ko": "AI 확산으로 신입 채용이 줄고 청년이 현장 경험을 쌓기 어려워지는 상황에 대응하려는 모임이에요."
+      },
+      {
+       "en": "The government's proposed AI budget for next year is 21.3 trillion won, up from 10.1 trillion won this year.",
+       "ko": "정부가 제시한 내년 AI 예산안은 21조3천억원으로 올해 10조1천억원보다 늘었어요."
+      },
+      {
+       "en": "The task force will look for ways to link the growing AI transformation (AX) projects with work experience, employment and startups for young people.",
+       "ko": "이 가운데 커지는 AI 전환(AX) 사업을 청년의 일경험과 취업·창업으로 잇는 방안을 찾아요."
+      }
+     ]
+    },
+    {
+     "en": "The task force is led by Ha Jung-woo, the committee's full-time vice chairman, and has eight private-sector members. The Ministry of Science and ICT, the Ministry of Industry and Trade, the Ministry of SMEs and Startups, the Ministry of Employment and Labor and the Ministry of Education also take part. About 20 people, including young job seekers, gathered for the first meeting. The job seekers complained that entry-level hiring has dropped and chances to gain hands-on experience are scarce, and a proposal was also made to recognize project experience as work experience.",
+     "ko": "TF는 하정우 상근 부위원장이 이끌고 민간위원 8명이 참여해요. 과학기술정보통신부·산업통상부·중소벤처기업부·고용노동부·교육부 등도 참여해요. 첫 회의에는 구직 청년을 포함해 20여 명이 모였어요. 구직 청년들은 신입 채용이 줄고 실무 경험을 쌓을 기회도 부족하다고 호소했고, 프로젝트 수행 경험을 경력으로 인정해 달라는 건의도 나왔어요.",
+     "sents": [
+      {
+       "en": "The task force is led by Ha Jung-woo, the committee's full-time vice chairman, and has eight private-sector members.",
+       "ko": "TF는 하정우 상근 부위원장이 이끌고 민간위원 8명이 참여해요."
+      },
+      {
+       "en": "The Ministry of Science and ICT, the Ministry of Industry and Trade, the Ministry of SMEs and Startups, the Ministry of Employment and Labor and the Ministry of Education also take part.",
+       "ko": "과학기술정보통신부·산업통상부·중소벤처기업부·고용노동부·교육부 등도 참여해요."
+      },
+      {
+       "en": "About 20 people, including young job seekers, gathered for the first meeting.",
+       "ko": "첫 회의에는 구직 청년을 포함해 20여 명이 모였어요."
+      },
+      {
+       "en": "The job seekers complained that entry-level hiring has dropped and chances to gain hands-on experience are scarce, and a proposal was also made to recognize project experience as work experience.",
+       "ko": "구직 청년들은 신입 채용이 줄고 실무 경험을 쌓을 기회도 부족하다고 호소했고, 프로젝트 수행 경험을 경력으로 인정해 달라는 건의도 나왔어요."
+      }
+     ]
+    },
+    {
+     "en": "Starting with this meeting, the committee plans to analyze each ministry's AX projects and youth support policies and draw up concrete ways to use young talent at industrial sites. Ha said he would make AI transformation an opportunity for young people rather than a source of anxiety.",
+     "ko": "위원회는 이번 회의를 시작으로 부처별 AX 사업과 청년 지원정책을 분석해 산업 현장에서 청년 인력을 활용할 구체적인 방안을 마련할 계획이에요. 하 부위원장은 AI 전환이 청년에게 불안이 아니라 기회가 되도록 하겠다고 밝혔어요.",
+     "sents": [
+      {
+       "en": "Starting with this meeting, the committee plans to analyze each ministry's AX projects and youth support policies and draw up concrete ways to use young talent at industrial sites.",
+       "ko": "위원회는 이번 회의를 시작으로 부처별 AX 사업과 청년 지원정책을 분석해 산업 현장에서 청년 인력을 활용할 구체적인 방안을 마련할 계획이에요."
+      },
+      {
+       "en": "Ha said he would make AI transformation an opportunity for young people rather than a source of anxiety.",
+       "ko": "하 부위원장은 AI 전환이 청년에게 불안이 아니라 기회가 되도록 하겠다고 밝혔어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "party-government",
+     "meaning": "당정(여당과 정부)",
+     "level": 3
+    },
+    {
+     "text": "consultative meeting",
+     "meaning": "협의회",
+     "level": 3
+    },
+    {
+     "text": "statutory retirement age",
+     "meaning": "법정 정년",
+     "level": 4
+    },
+    {
+     "text": "shrink",
+     "meaning": "위축되다, 줄다",
+     "level": 2
+    },
+    {
+     "text": "employment rate",
+     "meaning": "고용률",
+     "level": 2
+    },
+    {
+     "text": "hiring subsidy",
+     "meaning": "채용 장려금",
+     "level": 3
+    },
+    {
+     "text": "entry-level",
+     "meaning": "신입의, 초급의",
+     "level": 3
+    },
+    {
+     "text": "task force",
+     "meaning": "태스크포스, 전담 조직",
+     "level": 3
+    },
+    {
+     "text": "vice chairman",
+     "meaning": "부위원장",
+     "level": 2
+    },
+    {
+     "text": "private-sector",
+     "meaning": "민간 부문의",
+     "level": 3
+    },
+    {
+     "text": "AI transformation",
+     "meaning": "AI 전환",
+     "level": 3
+    },
+    {
+     "text": "hands-on",
+     "meaning": "실무의, 직접 해 보는",
+     "level": 3
+    },
+    {
+     "text": "startups",
+     "meaning": "창업, 신생 기업",
+     "level": 2
+    },
+    {
+     "text": "anxiety",
+     "meaning": "불안",
+     "level": 2
+    },
+    {
+     "text": "thrive",
+     "meaning": "번영하다, 잘 지내다",
+     "level": 3
+    },
+    {
+     "text": "budget",
+     "meaning": "예산",
+     "level": 2
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg",
+    "author": "Alain Seguin at Flickr, from Ottawa, Canada",
+    "license": "CC BY-SA 3.0"
+   },
+   "sources": [
+    {
+     "name": "SBS",
+     "title": "당정, 청년 고용 확대 논의…\"고용 여건 개선 총력\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877310",
+     "publishedAt": "2026-12-04T09:14:00+09:00"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "AI전략위, 청년 도약 TF 출범…AX 사업에 청년참여 방안 모색",
+     "url": "https://www.yna.co.kr/view/AKR20261204108500017",
+     "publishedAt": "2026-12-04T16:00:00+09:00"
+    },
+    {
+     "name": "지디넷코리아",
+     "title": "정부, AI 사업과 청년 취업 연계…'청년 도약 TF' 가동",
+     "url": "https://zdnet.co.kr/view/?no=20261204153701",
+     "publishedAt": "2026-12-04T16:00:03+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04-pm-4",
+   "topic": "생활",
+   "title": "Draft Fifth National Rail Network Plan Unveiled With GTX-D, E and F Lines All Included",
+   "titleKo": "제5차 국가철도망 계획안 공개, GTX-D·E·F 노선 모두 포함",
+   "summary": "The Ministry of Land, Infrastructure and Transport on the 4th unveiled a draft of the Fifth National Railway Network Construction Plan, which sets the direction of rail investment for the next 10 years. The newly added projects total about 104 trillion won and include the GTX-D, E and F lines and an extension of the Wirye-Sinsa Line to Hanam.",
+   "why": "The plan gives college students in the Seoul area and the provinces, who may face long commutes, a way to gauge how transportation conditions could change.",
+   "paragraphs": [
+    {
+     "en": "The Ministry of Land, Infrastructure and Transport on the 4th held a public hearing with the Korea Transport Institute at the Korea Rail Network Authority in Dong District, Daejeon, and unveiled its draft of the Fifth National Railway Network Construction Plan for 2026-2035. The new projects included in the plan for the first time total about 103.6 trillion won, 2.4 times the scale of new projects in the Fourth Plan and the largest ever, the Kyunghyang Shinmun reported.",
+     "ko": "국토교통부는 4일 대전 동구 국가철도공단에서 한국교통연구원과 함께 공청회를 열고 제5차 국가철도망 구축계획(2026~2035년) 수립안을 공개했어요. 이번 계획에 처음 담긴 신규 사업은 약 103조6000억원 규모로, 4차 계획의 신규 사업 규모보다 2.4배 크고 역대 최대라고 경향신문은 전했어요.",
+     "sents": [
+      {
+       "en": "The Ministry of Land, Infrastructure and Transport on the 4th held a public hearing with the Korea Transport Institute at the Korea Rail Network Authority in Dong District, Daejeon, and unveiled its draft of the Fifth National Railway Network Construction Plan for 2026-2035.",
+       "ko": "국토교통부는 4일 대전 동구 국가철도공단에서 한국교통연구원과 함께 공청회를 열고 제5차 국가철도망 구축계획(2026~2035년) 수립안을 공개했어요."
+      },
+      {
+       "en": "The new projects included in the plan for the first time total about 103.6 trillion won, 2.4 times the scale of new projects in the Fourth Plan and the largest ever, the Kyunghyang Shinmun reported.",
+       "ko": "이번 계획에 처음 담긴 신규 사업은 약 103조6000억원 규모로, 4차 계획의 신규 사업 규모보다 2.4배 크고 역대 최대라고 경향신문은 전했어요."
+      }
+     ]
+    },
+    {
+     "en": "A total of 21.6 trillion won was allocated to the three Great Train eXpress (GTX) lines D, E and F. Line D branches from Incheon Airport and Gimpo through Gangnam to Paldang and Wonju. Line E links the northern part of the Seoul metropolitan area from east to west, from Incheon Airport to Deokso in Namyangju. Line F is a loop line running through areas such as Uijeongbu, Suwon and Bucheon. A project to extend the Wirye-Sinsa Line to Hanam was also included in the national rail plan for the first time.",
+     "ko": "수도권광역급행철도(GTX) D·E·F 세 노선에는 모두 21조6000억원이 배정됐어요. D노선은 인천공항·김포에서 강남을 지나 팔당과 원주로 나뉘어요. E노선은 인천공항에서 남양주 덕소까지 수도권 북부를 동서로 이어요. F노선은 의정부·수원·부천 등을 도는 순환선이에요. 위례신사선을 하남까지 늘리는 사업도 국가 철도 계획에 처음 들어갔어요.",
+     "sents": [
+      {
+       "en": "A total of 21.6 trillion won was allocated to the three Great Train eXpress (GTX) lines D, E and F.",
+       "ko": "수도권광역급행철도(GTX) D·E·F 세 노선에는 모두 21조6000억원이 배정됐어요."
+      },
+      {
+       "en": "Line D branches from Incheon Airport and Gimpo through Gangnam to Paldang and Wonju.",
+       "ko": "D노선은 인천공항·김포에서 강남을 지나 팔당과 원주로 나뉘어요."
+      },
+      {
+       "en": "Line E links the northern part of the Seoul metropolitan area from east to west, from Incheon Airport to Deokso in Namyangju.",
+       "ko": "E노선은 인천공항에서 남양주 덕소까지 수도권 북부를 동서로 이어요."
+      },
+      {
+       "en": "Line F is a loop line running through areas such as Uijeongbu, Suwon and Bucheon.",
+       "ko": "F노선은 의정부·수원·부천 등을 도는 순환선이에요."
+      },
+      {
+       "en": "A project to extend the Wirye-Sinsa Line to Hanam was also included in the national rail plan for the first time.",
+       "ko": "위례신사선을 하남까지 늘리는 사업도 국가 철도 계획에 처음 들어갔어요."
+      }
+     ]
+    },
+    {
+     "en": "Regional projects followed. Seoul Subway Line 2's Sinjeong branch will be extended from Kkachisan Station through Sinwol-dong to Gimpo, with a total project cost of about 2.6 trillion won. Gimpo city said the trip from Janggi Station to Gangnam Station currently takes 70 minutes with at least two transfers. It expects that once the project is finished, the trip will take 30 to 40 minutes without transfers. Gyeonggi Province said 29 projects were reflected in the plan, including the Gyeonggi Southern Express Railway (Jamsil-Pangyo-Suji-Gwanggyo-Bongdam).",
+     "ko": "지역별 사업도 이어졌어요. 서울지하철 2호선 신정지선은 까치산역에서 신월동을 거쳐 김포까지 연장되며 총사업비는 2조6000억원 규모예요. 김포시는 지금 장기역에서 강남역까지 70분이 걸리고 두 번 이상 갈아타야 한다고 했어요. 사업이 끝나면 환승 없이 30~40분대에 갈 수 있을 것으로 내다봤어요. 경기도는 경기남부광역철도(잠실~판교~수지~광교~봉담)를 포함해 29개 사업이 반영됐다고 밝혔어요.",
+     "sents": [
+      {
+       "en": "Regional projects followed.",
+       "ko": "지역별 사업도 이어졌어요."
+      },
+      {
+       "en": "Seoul Subway Line 2's Sinjeong branch will be extended from Kkachisan Station through Sinwol-dong to Gimpo, with a total project cost of about 2.6 trillion won.",
+       "ko": "서울지하철 2호선 신정지선은 까치산역에서 신월동을 거쳐 김포까지 연장되며 총사업비는 2조6000억원 규모예요."
+      },
+      {
+       "en": "Gimpo city said the trip from Janggi Station to Gangnam Station currently takes 70 minutes with at least two transfers.",
+       "ko": "김포시는 지금 장기역에서 강남역까지 70분이 걸리고 두 번 이상 갈아타야 한다고 했어요."
+      },
+      {
+       "en": "It expects that once the project is finished, the trip will take 30 to 40 minutes without transfers.",
+       "ko": "사업이 끝나면 환승 없이 30~40분대에 갈 수 있을 것으로 내다봤어요."
+      },
+      {
+       "en": "Gyeonggi Province said 29 projects were reflected in the plan, including the Gyeonggi Southern Express Railway (Jamsil-Pangyo-Suji-Gwanggyo-Bongdam).",
+       "ko": "경기도는 경기남부광역철도(잠실~판교~수지~광교~봉담)를 포함해 29개 사업이 반영됐다고 밝혔어요."
+      }
+     ]
+    },
+    {
+     "en": "The Korea Transport Institute estimated that if the plan is carried out, travel times would fall from 55 minutes to 18 minutes between Bucheon and Gangnam, and from 106 minutes to 49 minutes between Incheon and Namyangju. It added that the actual reduction could vary depending on specific project plans and conditions for carrying them out.",
+     "ko": "한국교통연구원은 계획이 실행되면 이동 시간이 부천~강남은 55분에서 18분으로, 인천~남양주는 106분에서 49분으로 줄 것으로 추산했어요. 다만 실제 단축 효과는 구체적인 사업계획과 추진 여건에 따라 달라질 수 있다고 덧붙였어요.",
+     "sents": [
+      {
+       "en": "The Korea Transport Institute estimated that if the plan is carried out, travel times would fall from 55 minutes to 18 minutes between Bucheon and Gangnam, and from 106 minutes to 49 minutes between Incheon and Namyangju.",
+       "ko": "한국교통연구원은 계획이 실행되면 이동 시간이 부천~강남은 55분에서 18분으로, 인천~남양주는 106분에서 49분으로 줄 것으로 추산했어요."
+      },
+      {
+       "en": "It added that the actual reduction could vary depending on specific project plans and conditions for carrying them out.",
+       "ko": "다만 실제 단축 효과는 구체적인 사업계획과 추진 여건에 따라 달라질 수 있다고 덧붙였어요."
+      }
+     ]
+    },
+    {
+     "en": "Inclusion in the plan does not mean construction begins right away. Projects must go through steps such as pre-feasibility and preliminary feasibility studies, and of the 44 new projects in the Fourth Plan, 18 (41 percent) have been confirmed to proceed. The ministry plans to review opinions from the hearing and consultations with related agencies, go through deliberation and a vote by the Railway Industry Committee, and officially announce the plan this month.",
+     "ko": "계획에 담겼다고 바로 공사가 시작되는 것은 아니에요. 사전타당성조사와 예비타당성조사 등을 거쳐야 하고, 4차 계획의 신규 사업 44개 가운데 추진이 확정된 것은 18개(41%)였어요. 국토부는 공청회 의견과 관계기관 협의를 검토하고 철도산업위원회 심의·의결을 거쳐 이달 중 계획을 고시할 예정이에요.",
+     "sents": [
+      {
+       "en": "Inclusion in the plan does not mean construction begins right away.",
+       "ko": "계획에 담겼다고 바로 공사가 시작되는 것은 아니에요."
+      },
+      {
+       "en": "Projects must go through steps such as pre-feasibility and preliminary feasibility studies, and of the 44 new projects in the Fourth Plan, 18 (41 percent) have been confirmed to proceed.",
+       "ko": "사전타당성조사와 예비타당성조사 등을 거쳐야 하고, 4차 계획의 신규 사업 44개 가운데 추진이 확정된 것은 18개(41%)였어요."
+      },
+      {
+       "en": "The ministry plans to review opinions from the hearing and consultations with related agencies, go through deliberation and a vote by the Railway Industry Committee, and officially announce the plan this month.",
+       "ko": "국토부는 공청회 의견과 관계기관 협의를 검토하고 철도산업위원회 심의·의결을 거쳐 이달 중 계획을 고시할 예정이에요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "public hearing",
+     "meaning": "공청회",
+     "level": 3
+    },
+    {
+     "text": "allocated",
+     "meaning": "배정되다",
+     "level": 3
+    },
+    {
+     "text": "loop line",
+     "meaning": "순환선",
+     "level": 2
+    },
+    {
+     "text": "extend",
+     "meaning": "연장하다",
+     "level": 2
+    },
+    {
+     "text": "transfers",
+     "meaning": "환승",
+     "level": 2
+    },
+    {
+     "text": "estimated",
+     "meaning": "추산했다",
+     "level": 3
+    },
+    {
+     "text": "feasibility studies",
+     "meaning": "타당성조사",
+     "level": 4
+    },
+    {
+     "text": "preliminary",
+     "meaning": "예비의",
+     "level": 3
+    },
+    {
+     "text": "deliberation",
+     "meaning": "심의",
+     "level": 4
+    },
+    {
+     "text": "related agencies",
+     "meaning": "관계기관",
+     "level": 3
+    },
+    {
+     "text": "construction",
+     "meaning": "공사, 건설",
+     "level": 1
+    },
+    {
+     "text": "largest ever",
+     "meaning": "역대 최대",
+     "level": 2
+    },
+    {
+     "text": "metropolitan area",
+     "meaning": "수도권",
+     "level": 2
+    },
+    {
+     "text": "branches",
+     "meaning": "갈라지다",
+     "level": 2
+    },
+    {
+     "text": "confirmed",
+     "meaning": "확정된",
+     "level": 2
+    },
+    {
+     "text": "officially announce",
+     "meaning": "고시하다, 공식 발표하다",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "경향신문",
+     "title": "부천서 강남까지 18분 등 GTX-D·E·F 신설, 서해안선 등 지역에도 새 철도 놓여",
+     "url": "https://www.khan.co.kr/article/202612041357001/",
+     "publishedAt": "2026-12-04T13:57:00+09:00"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "남부광역철도 등 경기도 29개 사업 국가철도망 계획 반영",
+     "url": "https://www.yna.co.kr/view/AKR20261204131000060",
+     "publishedAt": "2026-12-04T16:11:41+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "“김포~강남 30~40분 시대”···서울 2호선 연장·GTX-D, 국가철도망에 반영",
+     "url": "https://www.khan.co.kr/article/202612041409001/",
+     "publishedAt": "2026-12-04T14:09:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04-pm-5",
+   "topic": "국제",
+   "title": "Nvidia's Jensen Huang Acknowledges Chip Smuggling at U.S. Senate Hearing",
+   "titleKo": "엔비디아 젠슨 황, 미국 상원 청문회에서 칩 밀수 인정",
+   "summary": "Nvidia CEO Jensen Huang said at a U.S. Senate Banking Committee hearing on the 3rd (local time) that he believes computers containing Nvidia chips are being smuggled. He also said he would submit the company's Southeast Asia sales and chip shipment records to the committee.",
+   "why": "How AI chip export controls are enforced affects the semiconductor industry and global technology competition, which also bears on Korea's industry and job outlook.",
+   "paragraphs": [
+    {
+     "en": "Nvidia CEO Jensen Huang appeared at a public hearing of the U.S. Senate Banking Committee in Washington on the 3rd (local time). When committee Chairman Tim Scott (R-South Carolina) asked whether chip smuggling was taking place, Huang said he believes computers containing Nvidia chips are being smuggled.",
+     "ko": "젠슨 황 엔비디아 CEO는 3일(현지시간) 워싱턴DC에서 열린 미국 상원 은행위원회 공개 청문회에 출석했어요. 팀 스콧 위원장(공화·사우스캐롤라이나)이 칩 밀수가 일어나고 있는지 묻자 황 CEO는 엔비디아 칩이 들어간 컴퓨터가 밀수되고 있다고 믿는다고 답했어요.",
+     "sents": [
+      {
+       "en": "Nvidia CEO Jensen Huang appeared at a public hearing of the U.S. Senate Banking Committee in Washington on the 3rd (local time).",
+       "ko": "젠슨 황 엔비디아 CEO는 3일(현지시간) 워싱턴DC에서 열린 미국 상원 은행위원회 공개 청문회에 출석했어요."
+      },
+      {
+       "en": "When committee Chairman Tim Scott (R-South Carolina) asked whether chip smuggling was taking place, Huang said he believes computers containing Nvidia chips are being smuggled.",
+       "ko": "팀 스콧 위원장(공화·사우스캐롤라이나)이 칩 밀수가 일어나고 있는지 묻자 황 CEO는 엔비디아 칩이 들어간 컴퓨터가 밀수되고 있다고 믿는다고 답했어요."
+      }
+     ]
+    },
+    {
+     "en": "Huang explained that the supply chain is complex and vast, with leakage routes along the way. He also said he now understands that, even when export control laws are fully followed, working with the U.S. government is important to protect national security across the whole supply chain.",
+     "ko": "황 CEO는 공급망이 복잡하고 방대해 중간에 유출 경로가 있다고 설명했어요. 수출통제법을 완전히 지키더라도 공급망 전체에서 국가안보를 지키려면 미국 정부와 협력하는 일이 중요하다는 점을 이제 이해한다고도 말했어요.",
+     "sents": [
+      {
+       "en": "Huang explained that the supply chain is complex and vast, with leakage routes along the way.",
+       "ko": "황 CEO는 공급망이 복잡하고 방대해 중간에 유출 경로가 있다고 설명했어요."
+      },
+      {
+       "en": "He also said he now understands that, even when export control laws are fully followed, working with the U.S. government is important to protect national security across the whole supply chain.",
+       "ko": "수출통제법을 완전히 지키더라도 공급망 전체에서 국가안보를 지키려면 미국 정부와 협력하는 일이 중요하다는 점을 이제 이해한다고도 말했어요."
+      }
+     ]
+    },
+    {
+     "en": "Scott wanted to check whether Southeast Asia, including Singapore and Thailand, is the largest smuggling route. He demanded the region's sales and a full account of the chips sold and shipped, and Huang said he would submit them. The chairman also asked Nvidia to preserve all related records and correspondence.",
+     "ko": "스콧 위원장은 싱가포르와 태국 등 동남아시아가 최대 밀수 경로인지 확인하려 했어요. 그는 이 지역의 매출과 판매·출하된 칩의 전체 내역을 요구했고, 황 CEO는 제출하겠다고 답했어요. 위원장은 엔비디아에 관련 기록과 서신을 모두 보존해 달라고도 요청했어요.",
+     "sents": [
+      {
+       "en": "Scott wanted to check whether Southeast Asia, including Singapore and Thailand, is the largest smuggling route.",
+       "ko": "스콧 위원장은 싱가포르와 태국 등 동남아시아가 최대 밀수 경로인지 확인하려 했어요."
+      },
+      {
+       "en": "He demanded the region's sales and a full account of the chips sold and shipped, and Huang said he would submit them.",
+       "ko": "그는 이 지역의 매출과 판매·출하된 칩의 전체 내역을 요구했고, 황 CEO는 제출하겠다고 답했어요."
+      },
+      {
+       "en": "The chairman also asked Nvidia to preserve all related records and correspondence.",
+       "ko": "위원장은 엔비디아에 관련 기록과 서신을 모두 보존해 달라고도 요청했어요."
+      }
+     ]
+    },
+    {
+     "en": "Asked about allegations that Singapore firm Megaspeed diverted chips to China, Huang said he does not believe so, but added that he wants to get to the bottom of recent reports and the companies involved. Sen. Elizabeth Warren, the committee's ranking Democrat, questioned the credibility of Huang's earlier remarks, and Huang countered that they were true. Warren said the hearing was only the start of an investigation to determine the full extent of the damage. Before the hearing, Sen. Thom Tillis asked the committee to consider a subpoena resolution to ensure the attendance of Commerce Secretary Howard Lutnick, who had said he would appear at a public hearing on the 17th.",
+     "ko": "싱가포르 기업 메가스피드가 칩을 중국으로 돌렸다는 의혹에 대해 황 CEO는 그렇게 믿지 않는다면서도 최근 보도와 관련 기업들은 끝까지 진상을 규명하고 싶다고 밝혔어요. 민주당 간사인 엘리자베스 워런 의원은 황 CEO의 이전 발언의 신뢰성을 문제 삼았고, 황 CEO는 그 발언이 진실이었다고 맞섰어요. 워런 의원은 이번 청문회가 피해 전모를 파악하는 조사의 시작일 뿐이라고 말했어요. 청문회에 앞서 톰 틸리스 상원의원은 오는 17일 공개 청문회에 나오겠다는 뜻을 밝힌 하워드 러트닉 상무장관의 출석을 확실히 하려고 소환장 발부 안건을 검토해 달라고 위원회에 요청했어요.",
+     "sents": [
+      {
+       "en": "Asked about allegations that Singapore firm Megaspeed diverted chips to China, Huang said he does not believe so, but added that he wants to get to the bottom of recent reports and the companies involved.",
+       "ko": "싱가포르 기업 메가스피드가 칩을 중국으로 돌렸다는 의혹에 대해 황 CEO는 그렇게 믿지 않는다면서도 최근 보도와 관련 기업들은 끝까지 진상을 규명하고 싶다고 밝혔어요."
+      },
+      {
+       "en": "Sen. Elizabeth Warren, the committee's ranking Democrat, questioned the credibility of Huang's earlier remarks, and Huang countered that they were true.",
+       "ko": "민주당 간사인 엘리자베스 워런 의원은 황 CEO의 이전 발언의 신뢰성을 문제 삼았고, 황 CEO는 그 발언이 진실이었다고 맞섰어요."
+      },
+      {
+       "en": "Warren said the hearing was only the start of an investigation to determine the full extent of the damage.",
+       "ko": "워런 의원은 이번 청문회가 피해 전모를 파악하는 조사의 시작일 뿐이라고 말했어요."
+      },
+      {
+       "en": "Before the hearing, Sen. Thom Tillis asked the committee to consider a subpoena resolution to ensure the attendance of Commerce Secretary Howard Lutnick, who had said he would appear at a public hearing on the 17th.",
+       "ko": "청문회에 앞서 톰 틸리스 상원의원은 오는 17일 공개 청문회에 나오겠다는 뜻을 밝힌 하워드 러트닉 상무장관의 출석을 확실히 하려고 소환장 발부 안건을 검토해 달라고 위원회에 요청했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "smuggled",
+     "meaning": "밀수된",
+     "level": 2
+    },
+    {
+     "text": "supply chain",
+     "meaning": "공급망",
+     "level": 2
+    },
+    {
+     "text": "export control",
+     "meaning": "수출통제",
+     "level": 3
+    },
+    {
+     "text": "national security",
+     "meaning": "국가안보",
+     "level": 2
+    },
+    {
+     "text": "public hearing",
+     "meaning": "공개 청문회",
+     "level": 2
+    },
+    {
+     "text": "preserve",
+     "meaning": "보존하다",
+     "level": 2
+    },
+    {
+     "text": "correspondence",
+     "meaning": "서신, 주고받은 문서",
+     "level": 3
+    },
+    {
+     "text": "allegations",
+     "meaning": "의혹, 주장",
+     "level": 3
+    },
+    {
+     "text": "diverted",
+     "meaning": "돌렸다, 우회시켰다",
+     "level": 3
+    },
+    {
+     "text": "credibility",
+     "meaning": "신뢰성",
+     "level": 3
+    },
+    {
+     "text": "countered",
+     "meaning": "맞받아 반박했다",
+     "level": 3
+    },
+    {
+     "text": "subpoena",
+     "meaning": "소환장",
+     "level": 4
+    },
+    {
+     "text": "ranking democrat",
+     "meaning": "민주당 간사(최고위 야당 의원)",
+     "level": 3
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1280px-Capitol_Building_Full_View.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+    "author": "Noclip",
+    "license": "퍼블릭 도메인"
+   },
+   "sources": [
+    {
+     "name": "전자신문",
+     "title": "젠슨 황, 상원 청문회서 “칩 밀수 사실 인정”…동남아 매출 자료도 제출키로",
+     "url": "https://www.etnews.com/20261204000004",
+     "publishedAt": "2026-12-04T00:57:21+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "젠슨 황 청문회서 존재감 드러낸 여야 저격수···“이번 청문회, 진상 조사 첫 단계일 뿐”",
+     "url": "https://www.khan.co.kr/article/202612041515001/",
+     "publishedAt": "2026-12-04T15:15:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04-pm-6",
+   "topic": "IT·과학",
+   "title": "Major Nations Urge Shift to Post-Quantum Cryptography Amid Concerns Over AI Threat to Encryption",
+   "titleKo": "AI 발전에 따른 암호 안전 우려 속에 주요국이 양자내성암호 전환을 권고",
+   "summary": "The U.S. National Security Agency urged a faster move to post-quantum cryptography on the 2nd, and security authorities in Britain, Germany, Australia and the Netherlands issued similar recommendations. Reports also note, however, that it is too early to say AI has already broken current encryption.",
+   "why": "Encryption technology that protects financial transactions, electronic signatures and personal data is changing, which ties into the security of college students who use digital services every day.",
+   "paragraphs": [
+    {
+     "en": "The U.S. National Security Agency (NSA), together with the Cybersecurity and Infrastructure Security Agency (CISA) and the White House national cyber office, issued a joint statement on the 2nd. It urged national security-related agencies and companies to speed up the switch from existing cryptographic systems to post-quantum cryptography (PQC). Major big tech firms including OpenAI, Anthropic, Google and Amazon also issued a joint statement backing the government response.",
+     "ko": "미국 국가안보국(NSA)은 지난 2일 사이버안보·인프라보안국(CISA), 백악관 국가사이버국과 함께 공동성명을 냈어요. 성명은 국가 안보 관련 기관과 업체에 기존 암호체계를 양자내성암호(PQC)로 바꾸는 속도를 높이라고 촉구했어요. 오픈AI, 앤트로픽, 구글, 아마존 등 주요 빅테크도 공동성명을 내 정부 대응에 힘을 실었어요.",
+     "sents": [
+      {
+       "en": "The U.S. National Security Agency (NSA), together with the Cybersecurity and Infrastructure Security Agency (CISA) and the White House national cyber office, issued a joint statement on the 2nd.",
+       "ko": "미국 국가안보국(NSA)은 지난 2일 사이버안보·인프라보안국(CISA), 백악관 국가사이버국과 함께 공동성명을 냈어요."
+      },
+      {
+       "en": "It urged national security-related agencies and companies to speed up the switch from existing cryptographic systems to post-quantum cryptography (PQC).",
+       "ko": "성명은 국가 안보 관련 기관과 업체에 기존 암호체계를 양자내성암호(PQC)로 바꾸는 속도를 높이라고 촉구했어요."
+      },
+      {
+       "en": "Major big tech firms including OpenAI, Anthropic, Google and Amazon also issued a joint statement backing the government response.",
+       "ko": "오픈AI, 앤트로픽, 구글, 아마존 등 주요 빅테크도 공동성명을 내 정부 대응에 힘을 실었어요."
+      }
+     ]
+    },
+    {
+     "en": "Britain's National Cyber Security Centre then asked organizations running critical systems to respond quickly. Germany's Federal Office for Information Security recommended compiling a list of the cryptography used in systems and replacing the highest-risk items first. The Australian Signals Directorate and the Netherlands' National Cyber Security Centre also urged organizations to start the transition with critical systems and systems handling data that must stay secret for a long time.",
+     "ko": "이어 영국 국가사이버보안센터는 핵심 시스템을 운영하는 기관에 신속한 대응을 요청했어요. 독일 연방정보보안청은 시스템에 쓰인 암호 목록을 만들어 위험도가 높은 곳부터 바꾸라고 권고했어요. 호주신호정보국과 네덜란드 국가사이버보안센터도 핵심 시스템과 오래 기밀을 지켜야 하는 데이터를 다루는 시스템부터 전환하라고 당부했어요.",
+     "sents": [
+      {
+       "en": "Britain's National Cyber Security Centre then asked organizations running critical systems to respond quickly.",
+       "ko": "이어 영국 국가사이버보안센터는 핵심 시스템을 운영하는 기관에 신속한 대응을 요청했어요."
+      },
+      {
+       "en": "Germany's Federal Office for Information Security recommended compiling a list of the cryptography used in systems and replacing the highest-risk items first.",
+       "ko": "독일 연방정보보안청은 시스템에 쓰인 암호 목록을 만들어 위험도가 높은 곳부터 바꾸라고 권고했어요."
+      },
+      {
+       "en": "The Australian Signals Directorate and the Netherlands' National Cyber Security Centre also urged organizations to start the transition with critical systems and systems handling data that must stay secret for a long time.",
+       "ko": "호주신호정보국과 네덜란드 국가사이버보안센터도 핵심 시스템과 오래 기밀을 지켜야 하는 데이터를 다루는 시스템부터 전환하라고 당부했어요."
+      }
+     ]
+    },
+    {
+     "en": "According to the Kyunghyang Shinmun, bitcoin fell on the 3rd to its lowest level since August 2024 amid concerns that the cryptography behind crypto assets is not free from the threat. Shares of cybersecurity companies rose. The concerns reportedly grew after Anthropic said on the 30th of last month that an unreleased model had made theoretical progress on a mathematical problem underlying cryptographic technology.",
+     "ko": "경향신문에 따르면 3일 비트코인은 가상자산 암호체계도 위협에서 자유롭지 않다는 우려 속에 2024년 8월 이후 최저 수준으로 떨어졌어요. 사이버보안 업체 주가는 올랐어요. 앤트로픽이 지난달 30일 미공개 모델이 암호 기술의 바탕이 되는 수학 문제에서 이론적 진전을 이뤘다고 밝힌 것이 우려를 키운 계기로 꼽혀요.",
+     "sents": [
+      {
+       "en": "According to the Kyunghyang Shinmun, bitcoin fell on the 3rd to its lowest level since August 2024 amid concerns that the cryptography behind crypto assets is not free from the threat.",
+       "ko": "경향신문에 따르면 3일 비트코인은 가상자산 암호체계도 위협에서 자유롭지 않다는 우려 속에 2024년 8월 이후 최저 수준으로 떨어졌어요."
+      },
+      {
+       "en": "Shares of cybersecurity companies rose.",
+       "ko": "사이버보안 업체 주가는 올랐어요."
+      },
+      {
+       "en": "The concerns reportedly grew after Anthropic said on the 30th of last month that an unreleased model had made theoretical progress on a mathematical problem underlying cryptographic technology.",
+       "ko": "앤트로픽이 지난달 30일 미공개 모델이 암호 기술의 바탕이 되는 수학 문제에서 이론적 진전을 이뤘다고 밝힌 것이 우려를 키운 계기로 꼽혀요."
+      }
+     ]
+    },
+    {
+     "en": "That does not mean encryption has collapsed. The Wall Street Journal reported that a U.S. government official said the NSA alert was related to a different cryptographic discovery, not Anthropic's. Hwang Seok-jin, a professor at Dongguk University and an expert, also said it has not been proven that AI can neutralize existing encryption right now.",
+     "ko": "그렇다고 암호가 당장 무너진 것은 아니에요. 월스트리트저널은 미 정부 당국자가 NSA 경보는 앤트로픽이 아닌 다른 암호 기술 발견과 관련 있다고 밝혔다고 보도했어요. 전문가인 황석진 동국대 교수도 AI가 기존 암호를 당장 무력화한다는 점이 입증된 상황은 아니라고 말했어요.",
+     "sents": [
+      {
+       "en": "That does not mean encryption has collapsed.",
+       "ko": "그렇다고 암호가 당장 무너진 것은 아니에요."
+      },
+      {
+       "en": "The Wall Street Journal reported that a U.S. government official said the NSA alert was related to a different cryptographic discovery, not Anthropic's.",
+       "ko": "월스트리트저널은 미 정부 당국자가 NSA 경보는 앤트로픽이 아닌 다른 암호 기술 발견과 관련 있다고 밝혔다고 보도했어요."
+      },
+      {
+       "en": "Hwang Seok-jin, a professor at Dongguk University and an expert, also said it has not been proven that AI can neutralize existing encryption right now.",
+       "ko": "전문가인 황석진 동국대 교수도 AI가 기존 암호를 당장 무력화한다는 점이 입증된 상황은 아니라고 말했어요."
+      }
+     ]
+    },
+    {
+     "en": "In South Korea, the National Intelligence Service announced last month that it is moving up the deadline for switching critical systems such as state secrets and infrastructure to post-quantum cryptography from 2035 to 2031. The Ministry of Science and ICT selected five core industry areas as targets for pilot conversion: telecommunications, finance, transportation, defense and space. Experts point out that the transition roadmap should be reviewed.",
+     "ko": "한국에서는 지난달 국가정보원이 국가기밀과 기반시설 등 중요 시스템의 양자내성암호 전환 시기를 2035년에서 2031년으로 앞당긴다고 발표했어요. 과학기술정보통신부는 통신·금융·교통·국방·우주 등 5개 핵심 산업 영역을 시범 전환 대상으로 골랐어요. 전문가들은 전환 로드맵을 재검토해야 한다고 지적해요.",
+     "sents": [
+      {
+       "en": "In South Korea, the National Intelligence Service announced last month that it is moving up the deadline for switching critical systems such as state secrets and infrastructure to post-quantum cryptography from 2035 to 2031.",
+       "ko": "한국에서는 지난달 국가정보원이 국가기밀과 기반시설 등 중요 시스템의 양자내성암호 전환 시기를 2035년에서 2031년으로 앞당긴다고 발표했어요."
+      },
+      {
+       "en": "The Ministry of Science and ICT selected five core industry areas as targets for pilot conversion: telecommunications, finance, transportation, defense and space.",
+       "ko": "과학기술정보통신부는 통신·금융·교통·국방·우주 등 5개 핵심 산업 영역을 시범 전환 대상으로 골랐어요."
+      },
+      {
+       "en": "Experts point out that the transition roadmap should be reviewed.",
+       "ko": "전문가들은 전환 로드맵을 재검토해야 한다고 지적해요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "post-quantum cryptography",
+     "meaning": "양자내성암호",
+     "level": 4
+    },
+    {
+     "text": "encryption",
+     "meaning": "암호화",
+     "level": 3
+    },
+    {
+     "text": "cryptographic",
+     "meaning": "암호의, 암호 관련",
+     "level": 4
+    },
+    {
+     "text": "critical systems",
+     "meaning": "핵심 시스템",
+     "level": 3
+    },
+    {
+     "text": "backing",
+     "meaning": "지지하는, 힘을 싣는",
+     "level": 3
+    },
+    {
+     "text": "unreleased",
+     "meaning": "미공개된",
+     "level": 2
+    },
+    {
+     "text": "theoretical progress",
+     "meaning": "이론적 진전",
+     "level": 3
+    },
+    {
+     "text": "crypto assets",
+     "meaning": "가상자산",
+     "level": 3
+    },
+    {
+     "text": "alert",
+     "meaning": "경보",
+     "level": 2
+    },
+    {
+     "text": "neutralize",
+     "meaning": "무력화하다",
+     "level": 3
+    },
+    {
+     "text": "transition",
+     "meaning": "전환",
+     "level": 2
+    },
+    {
+     "text": "infrastructure",
+     "meaning": "기반시설",
+     "level": 3
+    },
+    {
+     "text": "pilot conversion",
+     "meaning": "시범 전환",
+     "level": 3
+    },
+    {
+     "text": "big tech",
+     "meaning": "빅테크, 대형 IT기업",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "전자신문",
+     "title": "AI발 암호 위협에 긴장한 주요국…양자내성암호 전환 촉구",
+     "url": "https://www.etnews.com/20261204000244",
+     "publishedAt": "2026-12-04T14:31:51+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "AI발 암호 위협까지 본격화하나…한국도 ‘양자내성암호 전환’ 속도 내야 지적",
+     "url": "https://www.khan.co.kr/article/202612041535001/",
+     "publishedAt": "2026-12-04T15:35:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04-pm-7",
+   "topic": "사회",
+   "title": "Military Manpower Administration Study Proposes Ending Asian Games Service Exemptions, Keeping Olympics",
+   "titleKo": "병무청 연구용역, 아시안게임 병역 특례 폐지와 올림픽 특례 유지 제안",
+   "summary": "A final report from a study commissioned by the Military Manpower Administration proposed abolishing all military service exemptions for Asian Games medalists while leaving the Olympic exemption as it is. The agency plans to settle on a final plan after consulting the Ministry of National Defense and the Ministry of Culture, Sports and Tourism, among others.",
+   "why": "The discussion could change the fairness and scope of service exemptions for college students approaching enlistment, so it is worth watching.",
+   "paragraphs": [
+    {
+     "en": "A final report on a policy study to improve the art and sports personnel system, released by the Military Manpower Administration, proposed abolishing the military service exemption given to medalists at the Summer and Winter Asian Games. Citing international representativeness, it said the exemption for Olympic medalists should stay as it is, and the Olympic exemption applies through bronze medals.",
+     "ko": "병무청이 공개한 '예술·체육 요원 제도 개선 정책 연구용역 최종 보고서'가 하계·동계 아시안게임 입상자에게 주던 병역 특례를 모두 폐지하는 방안을 제시했어요. 국제적 대표성을 고려해 올림픽 입상자 특례는 지금처럼 유지하도록 했고, 올림픽은 동메달까지 특례가 인정돼요.",
+     "sents": [
+      {
+       "en": "A final report on a policy study to improve the art and sports personnel system, released by the Military Manpower Administration, proposed abolishing the military service exemption given to medalists at the Summer and Winter Asian Games.",
+       "ko": "병무청이 공개한 '예술·체육 요원 제도 개선 정책 연구용역 최종 보고서'가 하계·동계 아시안게임 입상자에게 주던 병역 특례를 모두 폐지하는 방안을 제시했어요."
+      },
+      {
+       "en": "Citing international representativeness, it said the exemption for Olympic medalists should stay as it is, and the Olympic exemption applies through bronze medals.",
+       "ko": "국제적 대표성을 고려해 올림픽 입상자 특례는 지금처럼 유지하도록 했고, 올림픽은 동메달까지 특례가 인정돼요."
+      }
+     ]
+    },
+    {
+     "en": "According to the report, 295 people received military service exemptions as sports personnel from 2009 through April this year. Of them, 219 (74 percent) were Asian Games medalists, nearly three times the 76 Olympic medalists.",
+     "ko": "보고서에 따르면 2009년부터 올해 4월까지 체육 요원 병역 특례를 받은 사람은 295명이에요. 이 가운데 아시안게임 입상자가 219명(74%)으로, 올림픽 입상자 76명의 3배 가까이 됐어요.",
+     "sents": [
+      {
+       "en": "According to the report, 295 people received military service exemptions as sports personnel from 2009 through April this year.",
+       "ko": "보고서에 따르면 2009년부터 올해 4월까지 체육 요원 병역 특례를 받은 사람은 295명이에요."
+      },
+      {
+       "en": "Of them, 219 (74 percent) were Asian Games medalists, nearly three times the 76 Olympic medalists.",
+       "ko": "이 가운데 아시안게임 입상자가 219명(74%)으로, 올림픽 입상자 76명의 3배 가까이 됐어요."
+      }
+     ]
+    },
+    {
+     "en": "The controversy grew during the Aichi-Nagoya Asian Games in October. Remarks and social media posts by national soccer team players who earned the exemption with a gold medal sparked a debate over the fairness of the exemption. The defense minister at the time said the Defense Ministry's goal is to gradually reduce the exemptions and ultimately abolish them.",
+     "ko": "논란은 지난 10월 아이치·나고야 아시안게임 때 커졌어요. 금메달로 특례를 받게 된 축구대표팀 선수들의 발언과 SNS 게시물을 두고 병역 특례의 공정성 논란이 일었어요. 당시 국방부 장관은 특례를 점진적으로 줄여 궁극적으로 폐지하는 것이 국방부의 목표라고 밝혔어요.",
+     "sents": [
+      {
+       "en": "The controversy grew during the Aichi-Nagoya Asian Games in October.",
+       "ko": "논란은 지난 10월 아이치·나고야 아시안게임 때 커졌어요."
+      },
+      {
+       "en": "Remarks and social media posts by national soccer team players who earned the exemption with a gold medal sparked a debate over the fairness of the exemption.",
+       "ko": "금메달로 특례를 받게 된 축구대표팀 선수들의 발언과 SNS 게시물을 두고 병역 특례의 공정성 논란이 일었어요."
+      },
+      {
+       "en": "The defense minister at the time said the Defense Ministry's goal is to gradually reduce the exemptions and ultimately abolish them.",
+       "ko": "당시 국방부 장관은 특례를 점진적으로 줄여 궁극적으로 폐지하는 것이 국방부의 목표라고 밝혔어요."
+      }
+     ]
+    },
+    {
+     "en": "For the arts, the report proposes cutting the number of international competitions that qualify for the exemption from 35 to 24 and selecting the competitions regularly rather than deciding in advance which to exclude. It recognized achievements in popular culture, such as winning a Grammy or entering the Billboard chart, and winning a Nobel Prize as national contributions, but judged that making use of the person's special skills or supporting professional activity would be more fitting than a military service exemption. The Military Manpower Administration said it will decide the final plan based on the study results after consulting related agencies such as the Ministry of National Defense and the Ministry of Culture, Sports and Tourism.",
+     "ko": "예술 분야는 특례가 인정되는 국제대회를 35개에서 24개로 줄이고, 제외할 대회를 미리 정하지 않고 정기적으로 선정하는 방안이 담겼어요. 그래미상 수상이나 빌보드 차트 진입 같은 대중문화 성과와 노벨상 수상은 국가적 공로로는 인정되지만 병역 특례보다 특기 활용이나 전문 활동 지원이 더 알맞다고 봤어요. 병무청은 연구용역 결과를 바탕으로 국방부, 문체부 등 관련 기관과 협의해 최종안을 결정하겠다고 밝혔어요.",
+     "sents": [
+      {
+       "en": "For the arts, the report proposes cutting the number of international competitions that qualify for the exemption from 35 to 24 and selecting the competitions regularly rather than deciding in advance which to exclude.",
+       "ko": "예술 분야는 특례가 인정되는 국제대회를 35개에서 24개로 줄이고, 제외할 대회를 미리 정하지 않고 정기적으로 선정하는 방안이 담겼어요."
+      },
+      {
+       "en": "It recognized achievements in popular culture, such as winning a Grammy or entering the Billboard chart, and winning a Nobel Prize as national contributions, but judged that making use of the person's special skills or supporting professional activity would be more fitting than a military service exemption.",
+       "ko": "그래미상 수상이나 빌보드 차트 진입 같은 대중문화 성과와 노벨상 수상은 국가적 공로로는 인정되지만 병역 특례보다 특기 활용이나 전문 활동 지원이 더 알맞다고 봤어요."
+      },
+      {
+       "en": "The Military Manpower Administration said it will decide the final plan based on the study results after consulting related agencies such as the Ministry of National Defense and the Ministry of Culture, Sports and Tourism.",
+       "ko": "병무청은 연구용역 결과를 바탕으로 국방부, 문체부 등 관련 기관과 협의해 최종안을 결정하겠다고 밝혔어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "exemption",
+     "meaning": "면제, 특례",
+     "level": 3
+    },
+    {
+     "text": "medalists",
+     "meaning": "메달 입상자",
+     "level": 2
+    },
+    {
+     "text": "abolishing",
+     "meaning": "폐지하는 것",
+     "level": 3
+    },
+    {
+     "text": "personnel",
+     "meaning": "인원, 요원",
+     "level": 3
+    },
+    {
+     "text": "representativeness",
+     "meaning": "대표성",
+     "level": 4
+    },
+    {
+     "text": "controversy",
+     "meaning": "논란",
+     "level": 2
+    },
+    {
+     "text": "sparked",
+     "meaning": "불러일으켰다",
+     "level": 3
+    },
+    {
+     "text": "fairness",
+     "meaning": "공정성",
+     "level": 2
+    },
+    {
+     "text": "gradually",
+     "meaning": "점진적으로",
+     "level": 2
+    },
+    {
+     "text": "ultimately",
+     "meaning": "궁극적으로",
+     "level": 2
+    },
+    {
+     "text": "qualify",
+     "meaning": "자격이 되다, 인정되다",
+     "level": 2
+    },
+    {
+     "text": "popular culture",
+     "meaning": "대중문화",
+     "level": 2
+    },
+    {
+     "text": "national contributions",
+     "meaning": "국가적 공로",
+     "level": 3
+    },
+    {
+     "text": "consulting",
+     "meaning": "협의하다",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "SBS",
+     "title": "\"병역 특례 아시안게임 제외…올림픽은 유지\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877054",
+     "publishedAt": "2026-12-04T08:42:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "\"군대 안 갑니다!\" 아시안게임에선 사라지나",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876972",
+     "publishedAt": "2026-12-04T00:24:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "[에디터픽] 금메달 따도 \"군대는 가야지?\"..'병특' 후폭풍 결국",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878248",
+     "publishedAt": "2026-12-04T16:37:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04-pm-8",
+   "topic": "생활",
+   "title": "Seoul Apartment Prices Fall for First Time in 2 Years 8 Months, Weakness Spreads From Gangnam to Han River Belt",
+   "titleKo": "서울 아파트값 2년 8개월 만에 하락 전환, 약세가 강남권에서 한강벨트로 확산",
+   "summary": "Korea Real Estate Board data show Seoul apartment sale prices fell 0.01 percent from the previous week this week, turning down for the first time in two years and eight months. Weakness that began in the Gangnam area has spread to Seongdong, Yongsan and Mapo districts, but jeonse prices rose 0.09 percent.",
+   "why": "This housing cost trend affects monthly rent, jeonse and plans to buy a home, so college students who will soon be young workers should know about it.",
+   "paragraphs": [
+    {
+     "en": "According to the Korea Real Estate Board, Seoul apartment sale prices fell 0.01 percent this week from the previous week, turning down for the first time in two years and eight months. Songpa District dropped 0.57 percent and Gangnam District 0.35 percent, and SBS reported that Gangnam and Seocho districts have fallen for a 17th straight week.",
+     "ko": "한국부동산원에 따르면 이번 주 서울 아파트 매매가는 지난주보다 0.01% 떨어져 2년 8개월 만에 하락 전환했어요. 송파구가 0.57%, 강남구가 0.35% 내렸고, 강남·서초구는 17주째 하락세라고 SBS는 전했어요.",
+     "sents": [
+      {
+       "en": "According to the Korea Real Estate Board, Seoul apartment sale prices fell 0.01 percent this week from the previous week, turning down for the first time in two years and eight months.",
+       "ko": "한국부동산원에 따르면 이번 주 서울 아파트 매매가는 지난주보다 0.01% 떨어져 2년 8개월 만에 하락 전환했어요."
+      },
+      {
+       "en": "Songpa District dropped 0.57 percent and Gangnam District 0.35 percent, and SBS reported that Gangnam and Seocho districts have fallen for a 17th straight week.",
+       "ko": "송파구가 0.57%, 강남구가 0.35% 내렸고, 강남·서초구는 17주째 하락세라고 SBS는 전했어요."
+      }
+     ]
+    },
+    {
+     "en": "After Seongdong and Yongsan districts, Mapo District also fell 0.01 percent this week, so the decline is spreading to major Han River Belt areas. Gains also narrowed in the Gangbuk area, which had risen sharply until now.",
+     "ko": "성동구와 용산구에 이어 이번 주에는 마포구도 0.01% 내려 한강벨트 주요 지역으로 하락세가 번지고 있어요. 그동안 가파르게 올랐던 강북권도 상승폭이 줄었어요.",
+     "sents": [
+      {
+       "en": "After Seongdong and Yongsan districts, Mapo District also fell 0.01 percent this week, so the decline is spreading to major Han River Belt areas.",
+       "ko": "성동구와 용산구에 이어 이번 주에는 마포구도 0.01% 내려 한강벨트 주요 지역으로 하락세가 번지고 있어요."
+      },
+      {
+       "en": "Gains also narrowed in the Gangbuk area, which had risen sharply until now.",
+       "ko": "그동안 가파르게 올랐던 강북권도 상승폭이 줄었어요."
+      }
+     ]
+    },
+    {
+     "en": "According to SBS reporting, an 84-square-meter unit at Jamsil Els in Songpa District hit a record high of 3.7 billion won in February and traded at 3.1 billion won last month. Local real estate agents said many unsold listings have piled up, and listings in the three Gangnam districts rose by nearly 700 in a month. A heavier holding tax burden was also mentioned as a background factor.",
+     "ko": "SBS 취재에 따르면 송파구 잠실엘스 전용 84제곱미터는 지난 2월 37억 원으로 최고가를 찍었다가 지난달 31억 원에 거래됐어요. 현지 공인중개소는 매물이 많이 쌓였다고 전했고, 강남 3구 매물은 한 달 새 700건 가까이 늘었어요. 보유세 부담이 커진 점도 배경으로 언급됐어요.",
+     "sents": [
+      {
+       "en": "According to SBS reporting, an 84-square-meter unit at Jamsil Els in Songpa District hit a record high of 3.7 billion won in February and traded at 3.1 billion won last month.",
+       "ko": "SBS 취재에 따르면 송파구 잠실엘스 전용 84제곱미터는 지난 2월 37억 원으로 최고가를 찍었다가 지난달 31억 원에 거래됐어요."
+      },
+      {
+       "en": "Local real estate agents said many unsold listings have piled up, and listings in the three Gangnam districts rose by nearly 700 in a month.",
+       "ko": "현지 공인중개소는 매물이 많이 쌓였다고 전했고, 강남 3구 매물은 한 달 새 700건 가까이 늘었어요."
+      },
+      {
+       "en": "A heavier holding tax burden was also mentioned as a background factor.",
+       "ko": "보유세 부담이 커진 점도 배경으로 언급됐어요."
+      }
+     ]
+    },
+    {
+     "en": "Some analysts say it is too early to call it a full-scale downturn. Gyeonggi apartment prices rose 0.15 percent again this week, and Seoul jeonse prices rose 0.09 percent, continuing their upward trend. An expert at Korea Investment & Securities projected that once rate hikes and the tightening phase end after the first quarter of next year and the stock market recovers, bargain-hunting demand could emerge in the second half of next year.",
+     "ko": "다만 본격적인 하락장이라고 보기엔 이르다는 분석도 있어요. 경기 아파트값은 이번 주에도 0.15% 올랐고, 서울 전셋값은 0.09% 올라 상승세를 이어가고 있어요. 한국투자증권 전문위원은 내년 1분기 이후 금리 인상과 긴축 국면이 마무리되고 증시가 회복되면 내년 하반기에 저점 매수 수요가 생길 수 있다고 내다봤어요.",
+     "sents": [
+      {
+       "en": "Some analysts say it is too early to call it a full-scale downturn.",
+       "ko": "다만 본격적인 하락장이라고 보기엔 이르다는 분석도 있어요."
+      },
+      {
+       "en": "Gyeonggi apartment prices rose 0.15 percent again this week, and Seoul jeonse prices rose 0.09 percent, continuing their upward trend.",
+       "ko": "경기 아파트값은 이번 주에도 0.15% 올랐고, 서울 전셋값은 0.09% 올라 상승세를 이어가고 있어요."
+      },
+      {
+       "en": "An expert at Korea Investment & Securities projected that once rate hikes and the tightening phase end after the first quarter of next year and the stock market recovers, bargain-hunting demand could emerge in the second half of next year.",
+       "ko": "한국투자증권 전문위원은 내년 1분기 이후 금리 인상과 긴축 국면이 마무리되고 증시가 회복되면 내년 하반기에 저점 매수 수요가 생길 수 있다고 내다봤어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "turning down",
+     "meaning": "하락세로 돌아서다",
+     "level": 2
+    },
+    {
+     "text": "jeonse",
+     "meaning": "전세(보증금 임대)",
+     "level": 2
+    },
+    {
+     "text": "straight week",
+     "meaning": "연속 주",
+     "level": 2
+    },
+    {
+     "text": "decline",
+     "meaning": "하락",
+     "level": 2
+    },
+    {
+     "text": "narrowed",
+     "meaning": "줄어들었다",
+     "level": 2
+    },
+    {
+     "text": "record high",
+     "meaning": "사상 최고가",
+     "level": 2
+    },
+    {
+     "text": "unsold listings",
+     "meaning": "팔리지 않은 매물",
+     "level": 3
+    },
+    {
+     "text": "piled up",
+     "meaning": "쌓였다",
+     "level": 2
+    },
+    {
+     "text": "holding tax",
+     "meaning": "보유세",
+     "level": 3
+    },
+    {
+     "text": "full-scale",
+     "meaning": "본격적인",
+     "level": 2
+    },
+    {
+     "text": "downturn",
+     "meaning": "하락장, 침체",
+     "level": 3
+    },
+    {
+     "text": "rate hikes",
+     "meaning": "금리 인상",
+     "level": 3
+    },
+    {
+     "text": "tightening",
+     "meaning": "긴축",
+     "level": 3
+    },
+    {
+     "text": "bargain-hunting demand",
+     "meaning": "저점 매수 수요",
+     "level": 4
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0"
+   },
+   "sources": [
+    {
+     "name": "SBS",
+     "title": "서울 아파트값 2년 8개월 만에 하락…강남 이어 마포도",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876373",
+     "publishedAt": "2026-12-03T17:07:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "서울 집값 2년 8개월 만에 하락…본격 조정?",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877052",
+     "publishedAt": "2026-12-04T06:36:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04-pm-9",
+   "topic": "교육·대학",
+   "title": "Education Grant Link to Domestic Tax Revenue Scrapped, Superintendents Voice Regret and Promise Response",
+   "titleKo": "교육교부금과 내국세 연동 폐지, 교육감들 유감 표명하며 대응 예고",
+   "summary": "The Korean Council of Superintendents of Education and Ulsan's superintendent expressed regret after the National Assembly on the 2nd passed an amendment ending the link between education grants and domestic tax revenue. Meanwhile, the Ministry of Education's 2027 budget was set at 119.2288 trillion won, with higher education funding at 19.324 trillion won.",
+   "why": "The framework for education funding is changing and the higher education budget is rising, so the effects on school support and university finances are relevant to college students as well.",
+   "paragraphs": [
+    {
+     "en": "The National Assembly passed an amendment to the Local Education Finance Grant Act at a plenary session on the 2nd. Starting next year, the size of the grants will be determined by the economic growth rate and the rate of change in the school-age population, rather than by domestic tax revenue.",
+     "ko": "국회는 2일 본회의에서 지방교육재정교부금법 개정안을 가결했어요. 이에 따라 내년부터 교부금 규모는 내국세 수입이 아니라 경제성장률과 학령인구 변화율에 따라 결정돼요.",
+     "sents": [
+      {
+       "en": "The National Assembly passed an amendment to the Local Education Finance Grant Act at a plenary session on the 2nd.",
+       "ko": "국회는 2일 본회의에서 지방교육재정교부금법 개정안을 가결했어요."
+      },
+      {
+       "en": "Starting next year, the size of the grants will be determined by the economic growth rate and the rate of change in the school-age population, rather than by domestic tax revenue.",
+       "ko": "이에 따라 내년부터 교부금 규모는 내국세 수입이 아니라 경제성장률과 학령인구 변화율에 따라 결정돼요."
+      }
+     ]
+    },
+    {
+     "en": "In a message to the public on the 4th, the Korean Council of Superintendents of Education expressed regret that a system that had supported public education for 55 years was overhauled without fully reflecting views from schools. The council said it had called for a compromise plan that would keep the linkage system, payment of the grant settlement amount, and the use of the Future Response Fund for primary and secondary education. It pointed to the lack of any separate measure for the 2026 settlement amount as a problem. Even so, it said it would take the Assembly's decision seriously and do its best to keep students' learning from being undermined.",
+     "ko": "대한민국교육감협의회는 4일 대국민 메시지에서 55년간 공교육을 지탱한 제도가 현장 의견을 충분히 반영하지 못한 채 개편됐다며 유감을 표했어요. 협의회는 연동제를 유지하는 상생안과 교부금 정산분 지급, 미래대응기금의 초·중등교육 지원을 요구해 왔다고 밝혔어요. 2026년 정산분에 대한 별도 대책이 없는 점을 문제로 꼽았어요. 그러면서도 국회의 결정을 무겁게 받아들이고 학생들의 배움이 위축되지 않도록 최선을 다하겠다고 했어요.",
+     "sents": [
+      {
+       "en": "In a message to the public on the 4th, the Korean Council of Superintendents of Education expressed regret that a system that had supported public education for 55 years was overhauled without fully reflecting views from schools.",
+       "ko": "대한민국교육감협의회는 4일 대국민 메시지에서 55년간 공교육을 지탱한 제도가 현장 의견을 충분히 반영하지 못한 채 개편됐다며 유감을 표했어요."
+      },
+      {
+       "en": "The council said it had called for a compromise plan that would keep the linkage system, payment of the grant settlement amount, and the use of the Future Response Fund for primary and secondary education.",
+       "ko": "협의회는 연동제를 유지하는 상생안과 교부금 정산분 지급, 미래대응기금의 초·중등교육 지원을 요구해 왔다고 밝혔어요."
+      },
+      {
+       "en": "It pointed to the lack of any separate measure for the 2026 settlement amount as a problem.",
+       "ko": "2026년 정산분에 대한 별도 대책이 없는 점을 문제로 꼽았어요."
+      },
+      {
+       "en": "Even so, it said it would take the Assembly's decision seriously and do its best to keep students' learning from being undermined.",
+       "ko": "그러면서도 국회의 결정을 무겁게 받아들이고 학생들의 배움이 위축되지 않도록 최선을 다하겠다고 했어요."
+      }
+     ]
+    },
+    {
+     "en": "Ulsan Superintendent Cho Yong-sik also said in a letter to parents that guaranteeing the settlement amount was left out of the support measures. He added that the request to use the Future Response Fund for elementary, middle and high school education was not reflected either. He said the essential budgets of education offices nationwide alone fall short by about 9.5 trillion won, and disruptions are expected to school improvements, basic academic support and future education. The council of superintendents plans to hold a press conference on the 8th to announce its response to the overhaul of the system.",
+     "ko": "조용식 울산교육감도 가정통신문에서 정산분 보장이 지원 대책에서 빠졌다고 밝혔어요. 미래대응기금을 초중고 교육에 쓰자는 요청도 반영되지 않았다고 했어요. 전국 교육청의 필수 예산만 따져도 약 9조 5천억 원이 부족해 학교 환경 개선, 기초학력 지원, 미래 교육에 차질이 예상된다는 입장이에요. 교육감협의회는 오는 8일 기자회견을 열어 제도 개편에 따른 대응 방안을 발표할 예정이에요.",
+     "sents": [
+      {
+       "en": "Ulsan Superintendent Cho Yong-sik also said in a letter to parents that guaranteeing the settlement amount was left out of the support measures.",
+       "ko": "조용식 울산교육감도 가정통신문에서 정산분 보장이 지원 대책에서 빠졌다고 밝혔어요."
+      },
+      {
+       "en": "He added that the request to use the Future Response Fund for elementary, middle and high school education was not reflected either.",
+       "ko": "미래대응기금을 초중고 교육에 쓰자는 요청도 반영되지 않았다고 했어요."
+      },
+      {
+       "en": "He said the essential budgets of education offices nationwide alone fall short by about 9.5 trillion won, and disruptions are expected to school improvements, basic academic support and future education.",
+       "ko": "전국 교육청의 필수 예산만 따져도 약 9조 5천억 원이 부족해 학교 환경 개선, 기초학력 지원, 미래 교육에 차질이 예상된다는 입장이에요."
+      },
+      {
+       "en": "The council of superintendents plans to hold a press conference on the 8th to announce its response to the overhaul of the system.",
+       "ko": "교육감협의회는 오는 8일 기자회견을 열어 제도 개편에 따른 대응 방안을 발표할 예정이에요."
+      }
+     ]
+    },
+    {
+     "en": "According to an editorial in the Korea University Newspaper, the Ministry of Education's 2027 budget was set at 119.2288 trillion won, up 1.6326 trillion won from the government proposal. The higher education budget rose 20.5 percent to 19.324 trillion won, and the Future Response Fund was newly created as the grants became tied to nominal gross domestic product and changes in the school-age population. The same editorial noted that the university innovation support program for general universities was frozen at 819.2 billion won, citing the reduced share of universities' discretionary funds as a challenge.",
+     "ko": "한국대학신문 사설에 따르면 2027년도 교육부 소관 예산은 119조 2288억 원으로 확정됐고, 정부안보다 1조 6326억 원 늘었어요. 고등교육 예산은 19조 3240억 원으로 증가율이 20.5%이고, 교부금이 명목 국내총생산과 학령인구 변화에 연동되는 방식으로 바뀌면서 미래대응기금이 새로 만들어졌어요. 같은 사설은 일반대학혁신지원사업이 8192억 원으로 동결된 점을 짚으며 대학의 자율적 재원 비중이 줄어든 것을 과제로 꼽았어요.",
+     "sents": [
+      {
+       "en": "According to an editorial in the Korea University Newspaper, the Ministry of Education's 2027 budget was set at 119.2288 trillion won, up 1.6326 trillion won from the government proposal.",
+       "ko": "한국대학신문 사설에 따르면 2027년도 교육부 소관 예산은 119조 2288억 원으로 확정됐고, 정부안보다 1조 6326억 원 늘었어요."
+      },
+      {
+       "en": "The higher education budget rose 20.5 percent to 19.324 trillion won, and the Future Response Fund was newly created as the grants became tied to nominal gross domestic product and changes in the school-age population.",
+       "ko": "고등교육 예산은 19조 3240억 원으로 증가율이 20.5%이고, 교부금이 명목 국내총생산과 학령인구 변화에 연동되는 방식으로 바뀌면서 미래대응기금이 새로 만들어졌어요."
+      },
+      {
+       "en": "The same editorial noted that the university innovation support program for general universities was frozen at 819.2 billion won, citing the reduced share of universities' discretionary funds as a challenge.",
+       "ko": "같은 사설은 일반대학혁신지원사업이 8192억 원으로 동결된 점을 짚으며 대학의 자율적 재원 비중이 줄어든 것을 과제로 꼽았어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "amendment",
+     "meaning": "개정안",
+     "level": 3
+    },
+    {
+     "text": "plenary session",
+     "meaning": "본회의",
+     "level": 3
+    },
+    {
+     "text": "economic growth rate",
+     "meaning": "경제성장률",
+     "level": 2
+    },
+    {
+     "text": "school-age population",
+     "meaning": "학령인구",
+     "level": 3
+    },
+    {
+     "text": "overhauled",
+     "meaning": "개편됐다",
+     "level": 3
+    },
+    {
+     "text": "compromise plan",
+     "meaning": "상생안",
+     "level": 3
+    },
+    {
+     "text": "settlement amount",
+     "meaning": "정산분",
+     "level": 3
+    },
+    {
+     "text": "guaranteeing",
+     "meaning": "보장",
+     "level": 2
+    },
+    {
+     "text": "essential budgets",
+     "meaning": "필수 예산",
+     "level": 3
+    },
+    {
+     "text": "fall short",
+     "meaning": "부족하다",
+     "level": 2
+    },
+    {
+     "text": "editorial",
+     "meaning": "사설",
+     "level": 3
+    },
+    {
+     "text": "nominal gross domestic product",
+     "meaning": "명목 국내총생산",
+     "level": 4
+    },
+    {
+     "text": "frozen",
+     "meaning": "동결된",
+     "level": 3
+    },
+    {
+     "text": "discretionary funds",
+     "meaning": "자율적 재원",
+     "level": 4
+    },
+    {
+     "text": "linkage system",
+     "meaning": "연동제",
+     "level": 4
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg",
+    "author": "Cjb8293",
+    "license": "CC BY-SA 4.0"
+   },
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "전국교육감들 \"교부금 개편 안타까워…배움 위축되지 않게 최선\"",
+     "url": "https://www.yna.co.kr/view/AKR20261204131600530",
+     "publishedAt": "2026-12-04T16:08:52+09:00"
+    },
+    {
+     "name": "한국대학신문",
+     "title": "[사설] 2027년도 교육예산의 의미와 과제",
+     "url": "https://news.unn.net/news/articleView.html?idxno=602036",
+     "publishedAt": "2026-12-04T14:17:38+09:00"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "조용식 울산교육감 \"교부금법 개편 깊은 유감…학부모께 송구\"",
+     "url": "https://www.yna.co.kr/view/AKR20261204122900057",
+     "publishedAt": "2026-12-04T15:41:22+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04-pm-10",
+   "topic": "국제",
+   "title": "Japan to Raise Minimum Salary Requirement for Highly Skilled Foreign Professional Residency",
+   "titleKo": "일본, 고도전문직 외국인 체류자격의 최저연봉 기준 상향",
+   "summary": "The Japanese government will raise the minimum salary requirement for the highly skilled foreign professional residency status from April next year. Standards will rise in the academic, technical and management fields, with the biggest increase in management.",
+   "why": "For college students thinking about working in Japan, it is a sign that conditions for getting a job there are becoming stricter.",
+   "paragraphs": [
+    {
+     "en": "The Japanese government has decided to raise the bar for the Highly Skilled Professional residency status granted to foreigners with advanced knowledge and skills. In a report on the 4th, Yonhap News Agency, citing the Mainichi Shimbun, said the salary requirement, one of the eligibility conditions, will be raised from April next year.",
+     "ko": "일본 정부가 고도의 지식과 기능을 가진 외국인에게 주는 '고도전문직' 재류자격의 문턱을 높이기로 했어요. 연합뉴스가 마이니치신문을 인용해 4일 전한 내용으로, 자격 조건 가운데 하나인 연봉 기준을 내년 4월부터 올린다고 해요.",
+     "sents": [
+      {
+       "en": "The Japanese government has decided to raise the bar for the Highly Skilled Professional residency status granted to foreigners with advanced knowledge and skills.",
+       "ko": "일본 정부가 고도의 지식과 기능을 가진 외국인에게 주는 '고도전문직' 재류자격의 문턱을 높이기로 했어요."
+      },
+      {
+       "en": "In a report on the 4th, Yonhap News Agency, citing the Mainichi Shimbun, said the salary requirement, one of the eligibility conditions, will be raised from April next year.",
+       "ko": "연합뉴스가 마이니치신문을 인용해 4일 전한 내용으로, 자격 조건 가운데 하나인 연봉 기준을 내년 4월부터 올린다고 해요."
+      }
+     ]
+    },
+    {
+     "en": "In the academic field, where there was previously no minimum salary requirement, the threshold will be set at 4 million yen for Category 1 and 7 million yen for Category 2. In the technical field, the requirement of 3 million yen for both categories will rise to 4 million yen for Category 1 and 7 million yen for Category 2. In the management field, where both categories were at 3 million yen, the figures will jump sharply to 9 million yen for Category 1 and 15 million yen for Category 2.",
+     "ko": "학술 분야는 그동안 최저연봉 기준이 없었는데, 앞으로 1호는 400만엔, 2호는 700만엔으로 정해져요. 기술 분야는 1호와 2호 모두 300만엔이던 것을 1호 400만엔, 2호 700만엔으로 올려요. 경영 분야는 1호와 2호 모두 300만엔이었는데 1호 900만엔, 2호 1천500만엔으로 크게 높아져요.",
+     "sents": [
+      {
+       "en": "In the academic field, where there was previously no minimum salary requirement, the threshold will be set at 4 million yen for Category 1 and 7 million yen for Category 2.",
+       "ko": "학술 분야는 그동안 최저연봉 기준이 없었는데, 앞으로 1호는 400만엔, 2호는 700만엔으로 정해져요."
+      },
+      {
+       "en": "In the technical field, the requirement of 3 million yen for both categories will rise to 4 million yen for Category 1 and 7 million yen for Category 2.",
+       "ko": "기술 분야는 1호와 2호 모두 300만엔이던 것을 1호 400만엔, 2호 700만엔으로 올려요."
+      },
+      {
+       "en": "In the management field, where both categories were at 3 million yen, the figures will jump sharply to 9 million yen for Category 1 and 15 million yen for Category 2.",
+       "ko": "경영 분야는 1호와 2호 모두 300만엔이었는데 1호 900만엔, 2호 1천500만엔으로 크게 높아져요."
+      }
+     ]
+    },
+    {
+     "en": "Highly Skilled Professional status is divided into three fields, academic, technical and management, and applicants who score above 70 points on factors such as education, career and salary can receive it. Category 1 allows a stay of five years, after which those who continue their activities receive Category 2, which has no limit on the length of stay. At the end of last year, 32,000 of the 4.12 million foreign residents in Japan held this status, less than 1 percent.",
+     "ko": "고도전문직은 학술, 기술, 경영 세 분야로 나눠 학력, 경력, 연봉 등에 점수를 매기고 70점을 넘으면 받을 수 있어요. 1호는 5년간 머물 수 있고, 이후 활동을 계속하면 체류 기간에 제한이 없는 2호를 받아요. 지난해 말 기준 일본 체류 외국인 412만명 중 이 자격을 가진 사람은 3만2천명으로 1%가 안 돼요.",
+     "sents": [
+      {
+       "en": "Highly Skilled Professional status is divided into three fields, academic, technical and management, and applicants who score above 70 points on factors such as education, career and salary can receive it.",
+       "ko": "고도전문직은 학술, 기술, 경영 세 분야로 나눠 학력, 경력, 연봉 등에 점수를 매기고 70점을 넘으면 받을 수 있어요."
+      },
+      {
+       "en": "Category 1 allows a stay of five years, after which those who continue their activities receive Category 2, which has no limit on the length of stay.",
+       "ko": "1호는 5년간 머물 수 있고, 이후 활동을 계속하면 체류 기간에 제한이 없는 2호를 받아요."
+      },
+      {
+       "en": "At the end of last year, 32,000 of the 4.12 million foreign residents in Japan held this status, less than 1 percent.",
+       "ko": "지난해 말 기준 일본 체류 외국인 412만명 중 이 자격을 가진 사람은 3만2천명으로 1%가 안 돼요."
+      }
+     ]
+    },
+    {
+     "en": "The Mainichi explained that the Japanese government sees salary as the most objective yardstick of the value of labor and reset the standards accordingly. Yonhap reported that the move is in line with a recent trend of tightening screening of foreigners. Since March, Japan has been requiring companies that hire foreigners to submit a pledge that they will not have them engage in activities outside their status, and it has made proof of Japanese language ability mandatory for some occupations.",
+     "ko": "마이니치는 일본 정부가 연봉을 노동력의 가치를 재는 가장 객관적인 기준으로 보고 기준을 다시 정했다고 설명했어요. 연합뉴스는 이번 조치가 외국인 심사를 강화하는 최근 흐름과 같은 선상에 있다고 전했어요. 일본은 지난 3월부터 외국인을 고용하는 회사에 자격 밖 활동을 시키지 않겠다는 서약서를 받고 있고, 일부 직종에는 일본어 능력 증명을 의무화했어요.",
+     "sents": [
+      {
+       "en": "The Mainichi explained that the Japanese government sees salary as the most objective yardstick of the value of labor and reset the standards accordingly.",
+       "ko": "마이니치는 일본 정부가 연봉을 노동력의 가치를 재는 가장 객관적인 기준으로 보고 기준을 다시 정했다고 설명했어요."
+      },
+      {
+       "en": "Yonhap reported that the move is in line with a recent trend of tightening screening of foreigners.",
+       "ko": "연합뉴스는 이번 조치가 외국인 심사를 강화하는 최근 흐름과 같은 선상에 있다고 전했어요."
+      },
+      {
+       "en": "Since March, Japan has been requiring companies that hire foreigners to submit a pledge that they will not have them engage in activities outside their status, and it has made proof of Japanese language ability mandatory for some occupations.",
+       "ko": "일본은 지난 3월부터 외국인을 고용하는 회사에 자격 밖 활동을 시키지 않겠다는 서약서를 받고 있고, 일부 직종에는 일본어 능력 증명을 의무화했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "residency status",
+     "meaning": "재류자격",
+     "level": 3
+    },
+    {
+     "text": "raise the bar",
+     "meaning": "문턱을 높이다",
+     "level": 3
+    },
+    {
+     "text": "eligibility",
+     "meaning": "자격 요건",
+     "level": 3
+    },
+    {
+     "text": "minimum salary",
+     "meaning": "최저연봉",
+     "level": 2
+    },
+    {
+     "text": "threshold",
+     "meaning": "기준선",
+     "level": 3
+    },
+    {
+     "text": "applicants",
+     "meaning": "신청자",
+     "level": 2
+    },
+    {
+     "text": "objective",
+     "meaning": "객관적인",
+     "level": 2
+    },
+    {
+     "text": "yardstick",
+     "meaning": "척도",
+     "level": 4
+    },
+    {
+     "text": "tightening",
+     "meaning": "강화",
+     "level": 3
+    },
+    {
+     "text": "screening",
+     "meaning": "심사",
+     "level": 3
+    },
+    {
+     "text": "pledge",
+     "meaning": "서약서",
+     "level": 3
+    },
+    {
+     "text": "mandatory",
+     "meaning": "의무적인",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "日, 외국인 전문직 재류자격 문턱 높인다…최저연봉기준 상향",
+     "url": "https://www.yna.co.kr/view/AKR20261204137700009",
+     "publishedAt": "2026-12-04T16:44:04+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "일본, 외국인 전문직 최저연봉기준 상향…체류자격 문턱 높이기",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878341",
+     "publishedAt": "2026-12-04T17:15:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04-pm-11",
+   "topic": "경제",
+   "title": "KT Cuts Executive Ranks by 25 Percent and Reorganizes Into Seven Divisions in AX Push",
+   "titleKo": "KT, 임원 25% 줄이고 AX 강화 위해 7개 부문 체제로 조직 개편",
+   "summary": "KT carried out its 2027 reorganization and executive reshuffle on the 4th. It cut the number of associate executive officers and management executives by 25 percent and expanded its divisions from five to seven, putting weight on its AX business.",
+   "why": "Large companies are reorganizing around AI transformation talent, a trend worth watching for students considering jobs in telecommunications and IT.",
+   "paragraphs": [
+    {
+     "en": "KT announced its 2027 reorganization and executive reshuffle on the 4th. The combined number of associate executive officers (sangmu-bo) and management executives was cut by about 25 percent from a year earlier, and the organization grew from five divisions to seven. The aim is to raise the competitiveness of its core telecommunications business while producing real results in artificial intelligence transformation (AX).",
+     "ko": "KT가 4일 2027년 조직개편과 임원인사를 발표했어요. 상무보와 경영임원을 합한 규모를 전년보다 약 25% 줄였고, 조직은 기존 5개 부문에서 7개 부문으로 늘렸어요. 통신 본업 경쟁력을 높이면서 인공지능 전환(AX) 사업에서 실제 성과를 내겠다는 취지예요.",
+     "sents": [
+      {
+       "en": "KT announced its 2027 reorganization and executive reshuffle on the 4th.",
+       "ko": "KT가 4일 2027년 조직개편과 임원인사를 발표했어요."
+      },
+      {
+       "en": "The combined number of associate executive officers (sangmu-bo) and management executives was cut by about 25 percent from a year earlier, and the organization grew from five divisions to seven.",
+       "ko": "상무보와 경영임원을 합한 규모를 전년보다 약 25% 줄였고, 조직은 기존 5개 부문에서 7개 부문으로 늘렸어요."
+      },
+      {
+       "en": "The aim is to raise the competitiveness of its core telecommunications business while producing real results in artificial intelligence transformation (AX).",
+       "ko": "통신 본업 경쟁력을 높이면서 인공지능 전환(AX) 사업에서 실제 성과를 내겠다는 취지예요."
+      }
+     ]
+    },
+    {
+     "en": "The newly created divisions are the Management Planning Division and the Management Support Division. Executive Vice President Heo Tae-jun will head Management Planning, and Executive Vice President Lee Seon-ju will head Management Support. Executive Vice President Min Hye-byeong was named head of the Customer Division, Executive Vice President Kim Won-tae head of the AX Business Division, and Senior Vice President Choi Jeong-gyu head of the AX Future Technology Institute. The Electronic Times reported that all four executive vice presidents promoted this time became division heads, and that many leaders appointed in March gave up their posts after eight months.",
+     "ko": "새로 만든 부문은 경영기획부문과 경영지원부문이에요. 경영기획부문장은 허태준 부사장, 경영지원부문장은 이선주 부사장이 맡아요. Customer부문장에는 민혜병 부사장, AX사업부문장에는 김원태 부사장, AX미래기술원장에는 최정규 전무가 선임됐어요. 전자신문은 이번에 승진한 부사장 4명이 모두 부문장에 올랐고, 3월에 임명된 리더 상당수가 8개월 만에 자리를 내줬다고 전했어요.",
+     "sents": [
+      {
+       "en": "The newly created divisions are the Management Planning Division and the Management Support Division.",
+       "ko": "새로 만든 부문은 경영기획부문과 경영지원부문이에요."
+      },
+      {
+       "en": "Executive Vice President Heo Tae-jun will head Management Planning, and Executive Vice President Lee Seon-ju will head Management Support.",
+       "ko": "경영기획부문장은 허태준 부사장, 경영지원부문장은 이선주 부사장이 맡아요."
+      },
+      {
+       "en": "Executive Vice President Min Hye-byeong was named head of the Customer Division, Executive Vice President Kim Won-tae head of the AX Business Division, and Senior Vice President Choi Jeong-gyu head of the AX Future Technology Institute.",
+       "ko": "Customer부문장에는 민혜병 부사장, AX사업부문장에는 김원태 부사장, AX미래기술원장에는 최정규 전무가 선임됐어요."
+      },
+      {
+       "en": "The Electronic Times reported that all four executive vice presidents promoted this time became division heads, and that many leaders appointed in March gave up their posts after eight months.",
+       "ko": "전자신문은 이번에 승진한 부사장 4명이 모두 부문장에 올랐고, 3월에 임명된 리더 상당수가 8개월 만에 자리를 내줬다고 전했어요."
+      }
+     ]
+    },
+    {
+     "en": "On the AX side, the company split the AX Business Headquarters into the AX Platform Business Headquarters and the AX Solution Business Headquarters. For corporate clients, it newly created the AX Consulting Headquarters by pooling business development functions that had been scattered. For general customers, it set up the AX Digital Innovation Headquarters to bring AI services to digital channels. In the core telecommunications business, it newly established the Next IT Promotion Headquarters in the IT Division and a dedicated team for a next-generation operations support system in the Network Division.",
+     "ko": "AX 쪽에서는 AX사업본부를 AX플랫폼사업본부와 AX솔루션사업본부로 나눴어요. 기업 대상 사업에서는 흩어져 있던 사업개발 기능을 모아 AX컨설팅본부를 새로 만들었어요. 일반 고객 쪽에는 AX디지털혁신본부를 두어 디지털 채널에 AI 서비스를 도입해요. 통신 본업에서는 IT부문에 Next IT추진본부를, 네트워크부문에 차세대 운영지원시스템 전담조직을 새로 뒀어요.",
+     "sents": [
+      {
+       "en": "On the AX side, the company split the AX Business Headquarters into the AX Platform Business Headquarters and the AX Solution Business Headquarters.",
+       "ko": "AX 쪽에서는 AX사업본부를 AX플랫폼사업본부와 AX솔루션사업본부로 나눴어요."
+      },
+      {
+       "en": "For corporate clients, it newly created the AX Consulting Headquarters by pooling business development functions that had been scattered.",
+       "ko": "기업 대상 사업에서는 흩어져 있던 사업개발 기능을 모아 AX컨설팅본부를 새로 만들었어요."
+      },
+      {
+       "en": "For general customers, it set up the AX Digital Innovation Headquarters to bring AI services to digital channels.",
+       "ko": "일반 고객 쪽에는 AX디지털혁신본부를 두어 디지털 채널에 AI 서비스를 도입해요."
+      },
+      {
+       "en": "In the core telecommunications business, it newly established the Next IT Promotion Headquarters in the IT Division and a dedicated team for a next-generation operations support system in the Network Division.",
+       "ko": "통신 본업에서는 IT부문에 Next IT추진본부를, 네트워크부문에 차세대 운영지원시스템 전담조직을 새로 뒀어요."
+      }
+     ]
+    },
+    {
+     "en": "The way promotions are handled has changed as well. This time, KT made no new promotions to associate executive officer and instead increased promotions to executive for existing associate executive officers whose performance and capabilities had been proven. It will revise the associate executive officer rank system in stages. KT CEO Park Yoon-young said the company would strengthen its core business and connect AX to substantive growth.",
+     "ko": "인사 방식도 바뀌었어요. 이번에는 신규 상무보 승진을 하지 않는 대신 기존 상무보 중 성과와 역량이 검증된 사람의 임원 승진을 늘렸어요. 상무보 직급 체계는 단계적으로 고치기로 했어요. 박윤영 KT 대표는 본업 경쟁력을 단단히 하고 AX를 실질적인 성장으로 연결하겠다고 밝혔어요.",
+     "sents": [
+      {
+       "en": "The way promotions are handled has changed as well.",
+       "ko": "인사 방식도 바뀌었어요."
+      },
+      {
+       "en": "This time, KT made no new promotions to associate executive officer and instead increased promotions to executive for existing associate executive officers whose performance and capabilities had been proven.",
+       "ko": "이번에는 신규 상무보 승진을 하지 않는 대신 기존 상무보 중 성과와 역량이 검증된 사람의 임원 승진을 늘렸어요."
+      },
+      {
+       "en": "It will revise the associate executive officer rank system in stages.",
+       "ko": "상무보 직급 체계는 단계적으로 고치기로 했어요."
+      },
+      {
+       "en": "KT CEO Park Yoon-young said the company would strengthen its core business and connect AX to substantive growth.",
+       "ko": "박윤영 KT 대표는 본업 경쟁력을 단단히 하고 AX를 실질적인 성장으로 연결하겠다고 밝혔어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "reorganization",
+     "meaning": "조직개편",
+     "level": 3
+    },
+    {
+     "text": "reshuffle",
+     "meaning": "인사 개편",
+     "level": 3
+    },
+    {
+     "text": "executives",
+     "meaning": "임원",
+     "level": 2
+    },
+    {
+     "text": "competitiveness",
+     "meaning": "경쟁력",
+     "level": 2
+    },
+    {
+     "text": "core",
+     "meaning": "핵심의",
+     "level": 2
+    },
+    {
+     "text": "artificial intelligence",
+     "meaning": "인공지능",
+     "level": 1
+    },
+    {
+     "text": "pooling",
+     "meaning": "한데 모으다",
+     "level": 3
+    },
+    {
+     "text": "scattered",
+     "meaning": "흩어진",
+     "level": 2
+    },
+    {
+     "text": "dedicated team",
+     "meaning": "전담조직",
+     "level": 3
+    },
+    {
+     "text": "promotions",
+     "meaning": "승진",
+     "level": 2
+    },
+    {
+     "text": "in stages",
+     "meaning": "단계적으로",
+     "level": 3
+    },
+    {
+     "text": "substantive",
+     "meaning": "실질적인",
+     "level": 4
+    },
+    {
+     "text": "clients",
+     "meaning": "고객",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "전자신문",
+     "title": "KT, 임원 25% 줄이고 직급 간소화…7개 부문 체제로 개편",
+     "url": "https://www.etnews.com/20261204000272",
+     "publishedAt": "2026-12-04T15:06:01+09:00"
+    },
+    {
+     "name": "조선일보",
+     "title": "KT, 임원·상무보 25% 감축... AX 조직 강화",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/04/6ELLZ43NKRF6PM7HCUW5AWUWDM/",
+     "publishedAt": "2026-12-04T16:04:09+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "\"상무보 승진 없다\" KT의 결단…임원 25% 줄인 이유 '깜짝'",
+     "url": "https://www.hankyung.com/article/202612040061g",
+     "publishedAt": "2026-12-04T15:24:50+09:00"
+    },
+    {
+     "name": "전자신문",
+     "title": "박윤영호 KT, 8개월만 조직쇄신…AX 사업 실행력에 방점",
+     "url": "https://www.etnews.com/20261204000309",
+     "publishedAt": "2026-12-04T16:20:14+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-04-pm-12",
+   "topic": "스포츠",
+   "title": "Koo Ja-wook Signs Record 30.8 Billion Won, Eight-Year Free Agent Deal With SSG",
+   "titleKo": "구자욱, SSG와 8년 308억원 FA 계약 체결…KBO리그 역대 최대 규모",
+   "summary": "Samsung's Koo Ja-wook signed a free agent contract with SSG worth 30.8 billion won over eight years. It is the largest deal in KBO League history, and his introductory ceremony will be held on the 10th.",
+   "why": "A new record has been set for professional baseball salaries, which is worth watching for sports fans and for students following changes in the size of the market.",
+   "paragraphs": [
+    {
+     "en": "The SSG Landers announced on the 3rd that they had signed Koo Ja-wook to a free agent contract. The contract runs eight years and totals 30.8 billion won, made up of a 15 billion won signing bonus, 12.9 billion won in salary and 2.9 billion won in options.",
+     "ko": "SSG 랜더스가 지난 3일 구자욱 선수와 FA 계약을 맺었다고 발표했어요. 계약 기간은 8년이고, 계약금 150억원, 연봉 129억원, 옵션 29억원을 합쳐 총액이 308억원이에요.",
+     "sents": [
+      {
+       "en": "The SSG Landers announced on the 3rd that they had signed Koo Ja-wook to a free agent contract.",
+       "ko": "SSG 랜더스가 지난 3일 구자욱 선수와 FA 계약을 맺었다고 발표했어요."
+      },
+      {
+       "en": "The contract runs eight years and totals 30.8 billion won, made up of a 15 billion won signing bonus, 12.9 billion won in salary and 2.9 billion won in options.",
+       "ko": "계약 기간은 8년이고, 계약금 150억원, 연봉 129억원, 옵션 29억원을 합쳐 총액이 308억원이에요."
+      }
+     ]
+    },
+    {
+     "en": "The sum is 100 million won more than the 11-year, 30.7 billion won multiyear non-FA deal that Noh Si-hwan signed with the Hanwha Eagles earlier this year, making it the largest in KBO League history. Koo was the captain of the Samsung Lions and the centerpiece of their batting order.",
+     "ko": "이 금액은 올해 초 한화 이글스와 노시환 선수가 맺은 11년 총액 307억원의 비FA 다년 계약보다 1억원 많아 KBO리그 역대 최대 규모예요. 구자욱 선수는 삼성 라이온즈의 주장이자 타선의 중심이었어요.",
+     "sents": [
+      {
+       "en": "The sum is 100 million won more than the 11-year, 30.7 billion won multiyear non-FA deal that Noh Si-hwan signed with the Hanwha Eagles earlier this year, making it the largest in KBO League history.",
+       "ko": "이 금액은 올해 초 한화 이글스와 노시환 선수가 맺은 11년 총액 307억원의 비FA 다년 계약보다 1억원 많아 KBO리그 역대 최대 규모예요."
+      },
+      {
+       "en": "Koo was the captain of the Samsung Lions and the centerpiece of their batting order.",
+       "ko": "구자욱 선수는 삼성 라이온즈의 주장이자 타선의 중심이었어요."
+      }
+     ]
+    },
+    {
+     "en": "According to the Kyunghyang Shinmun, Samsung tried hard to keep Koo, to the point that manager Park Jin-man publicly said he hoped he would stay. General manager Lee Jong-yeol, however, said the club did everything it could but could not win the battle over money. The Kyunghyang Shinmun reported that SSG had the edge in salary cap room and capacity to invest.",
+     "ko": "경향신문에 따르면 삼성은 박진만 감독이 공개적으로 잔류를 바랄 만큼 구자욱 선수를 붙잡으려 했어요. 하지만 이종열 단장은 구단이 할 수 있는 최선을 다했지만 금액 싸움에서 이길 수 없었다고 말했어요. 경향신문은 SSG가 샐러리캡 여유분과 투자 여력에서 앞섰다고 전했어요.",
+     "sents": [
+      {
+       "en": "According to the Kyunghyang Shinmun, Samsung tried hard to keep Koo, to the point that manager Park Jin-man publicly said he hoped he would stay.",
+       "ko": "경향신문에 따르면 삼성은 박진만 감독이 공개적으로 잔류를 바랄 만큼 구자욱 선수를 붙잡으려 했어요."
+      },
+      {
+       "en": "General manager Lee Jong-yeol, however, said the club did everything it could but could not win the battle over money.",
+       "ko": "하지만 이종열 단장은 구단이 할 수 있는 최선을 다했지만 금액 싸움에서 이길 수 없었다고 말했어요."
+      },
+      {
+       "en": "The Kyunghyang Shinmun reported that SSG had the edge in salary cap room and capacity to invest.",
+       "ko": "경향신문은 SSG가 샐러리캡 여유분과 투자 여력에서 앞섰다고 전했어요."
+      }
+     ]
+    },
+    {
+     "en": "Samsung must now focus on keeping Won Tae-in, another top free agent. The Kyunghyang Shinmun reported that NC is already moving publicly in the race to sign Won. Meanwhile, Koo's introductory ceremony and press conference are scheduled to be held in Incheon on the 10th.",
+     "ko": "삼성은 이제 또 다른 FA 대어인 원태인 선수를 잡는 데 집중해야 해요. 경향신문은 NC가 이미 원태인 영입전에서 공개적으로 움직이고 있다고 전했어요. 한편 구자욱 선수의 입단식과 기자회견은 10일 인천에서 열릴 예정이에요.",
+     "sents": [
+      {
+       "en": "Samsung must now focus on keeping Won Tae-in, another top free agent.",
+       "ko": "삼성은 이제 또 다른 FA 대어인 원태인 선수를 잡는 데 집중해야 해요."
+      },
+      {
+       "en": "The Kyunghyang Shinmun reported that NC is already moving publicly in the race to sign Won.",
+       "ko": "경향신문은 NC가 이미 원태인 영입전에서 공개적으로 움직이고 있다고 전했어요."
+      },
+      {
+       "en": "Meanwhile, Koo's introductory ceremony and press conference are scheduled to be held in Incheon on the 10th.",
+       "ko": "한편 구자욱 선수의 입단식과 기자회견은 10일 인천에서 열릴 예정이에요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "free agent",
+     "meaning": "자유계약선수",
+     "level": 2
+    },
+    {
+     "text": "signing bonus",
+     "meaning": "계약금",
+     "level": 3
+    },
+    {
+     "text": "salary",
+     "meaning": "연봉",
+     "level": 1
+    },
+    {
+     "text": "options",
+     "meaning": "옵션",
+     "level": 3
+    },
+    {
+     "text": "multiyear",
+     "meaning": "다년",
+     "level": 3
+    },
+    {
+     "text": "batting order",
+     "meaning": "타선",
+     "level": 3
+    },
+    {
+     "text": "centerpiece",
+     "meaning": "중심",
+     "level": 3
+    },
+    {
+     "text": "publicly",
+     "meaning": "공개적으로",
+     "level": 2
+    },
+    {
+     "text": "salary cap",
+     "meaning": "샐러리캡",
+     "level": 3
+    },
+    {
+     "text": "capacity to invest",
+     "meaning": "투자 여력",
+     "level": 3
+    },
+    {
+     "text": "introductory ceremony",
+     "meaning": "입단식",
+     "level": 3
+    },
+    {
+     "text": "captain",
+     "meaning": "주장",
+     "level": 1
+    },
+    {
+     "text": "press conference",
+     "meaning": "기자회견",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "경향신문",
+     "title": "역대 최고 308억원 머니 게임에 고배···‘캡틴’ 구자욱 놓친 삼성, 원태인 사수에 사활",
+     "url": "https://www.khan.co.kr/article/202612041513001/",
+     "publishedAt": "2026-12-04T15:13:00+09:00"
+    },
+    {
+     "name": "조선일보",
+     "title": "‘308억 사나이’ 구자욱 입단식 일정 떴다! 10일 정식 인천 입성→삼성 떠나 SSG 택한 이유 밝힌다",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/04/MM3WGMLCGIZGEOBTG5QTON3FGE/",
+     "publishedAt": "2026-12-04T16:38:00+09:00"
+    }
+   ]
+  }
+ ]
+}
