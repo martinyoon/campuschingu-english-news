@@ -1,0 +1,2504 @@
+{
+ "edition": "2026-12-06-am",
+ "publishedAt": "2026-12-05T21:22:26+00:00",
+ "issues": [
+  {
+   "key": "2026-12-06-am-1",
+   "topic": "경제",
+   "title": "Bitcoin Plunges to $40,000 Range as Quantum Computing Fears Spread",
+   "titleKo": "비트코인, 4만 달러대로 급락…양자컴퓨터 공포가 시장에 번지다",
+   "summary": "Bitcoin fell about 15 percent in a day to the low $40,000 range. Fears that AI and quantum computers could break cryptographic systems are shaking the market.",
+   "why": "Many university students invest in cryptocurrencies, so knowing why prices swing so sharply and what the risks are can help with investment decisions.",
+   "paragraphs": [
+    {
+     "en": "The price of bitcoin fell sharply, dropping to $43,041 at noon Eastern time on Dec. 5, according to Coinbase. That was down 14.74 percent from 24 hours earlier. Earlier that morning, the price slid as low as $40,810, coming close to breaking below the $40,000 mark.",
+     "ko": "비트코인 가격이 크게 떨어졌다. 코인베이스 기준으로 12월 5일 미 동부시간 낮 12시 가격은 4만3천41달러였다. 24시간 전보다 14.74% 내린 수준이다. 이날 오전에는 4만810달러까지 내려가 4만 달러선이 무너지기 직전까지 갔다.",
+     "sents": [
+      {
+       "en": "The price of bitcoin fell sharply, dropping to $43,041 at noon Eastern time on Dec. 5, according to Coinbase.",
+       "ko": "비트코인 가격이 크게 떨어졌다. 코인베이스 기준으로 12월 5일 미 동부시간 낮 12시 가격은 4만3천41달러였다."
+      },
+      {
+       "en": "That was down 14.74 percent from 24 hours earlier.",
+       "ko": "24시간 전보다 14.74% 내린 수준이다."
+      },
+      {
+       "en": "Earlier that morning, the price slid as low as $40,810, coming close to breaking below the $40,000 mark.",
+       "ko": "이날 오전에는 4만810달러까지 내려가 4만 달러선이 무너지기 직전까지 갔다."
+      }
+     ]
+    },
+    {
+     "en": "The price is the lowest since January 2024, about two years and 11 months ago. A month earlier, on Nov. 5, bitcoin was trading at around $80,000, meaning it has lost half its value in a month. It is also 66 percent below the all-time high of $126,210.5 set in October last year.",
+     "ko": "이 가격은 2024년 1월 이후 가장 낮은 수준으로, 약 2년 11개월 만이다. 한 달 전인 11월 5일에는 8만 달러 수준이었으니 한 달 만에 가치가 절반으로 줄었다. 지난해 10월에 세운 사상 최고가 12만6천210.5달러와 비교하면 66% 낮다.",
+     "sents": [
+      {
+       "en": "The price is the lowest since January 2024, about two years and 11 months ago.",
+       "ko": "이 가격은 2024년 1월 이후 가장 낮은 수준으로, 약 2년 11개월 만이다."
+      },
+      {
+       "en": "A month earlier, on Nov. 5, bitcoin was trading at around $80,000, meaning it has lost half its value in a month.",
+       "ko": "한 달 전인 11월 5일에는 8만 달러 수준이었으니 한 달 만에 가치가 절반으로 줄었다."
+      },
+      {
+       "en": "It is also 66 percent below the all-time high of $126,210.5 set in October last year.",
+       "ko": "지난해 10월에 세운 사상 최고가 12만6천210.5달러와 비교하면 66% 낮다."
+      }
+     ]
+    },
+    {
+     "en": "Behind the slide is fear that advances in AI and quantum computing could break the encryption systems used today. The U.S. National Security Agency and others have urged companies to switch to quantum-resistant cryptography, and major tech firms have responded. Exchanges such as Coinbase also issued security alerts. CoinDesk reported that $8.3 billion in forced liquidations in the futures market added to the pressure on prices. The fear and greed index fell to 8, a level of extreme fear.",
+     "ko": "하락의 배경에는 AI와 양자컴퓨터가 발전하면 지금의 암호 체계를 풀 수 있다는 걱정이 있다. 미국 국가안보국 등이 기업에 양자내성암호로 바꾸라고 촉구했고, 큰 기술 기업들이 호응했다. 코인베이스 같은 거래소도 보안 경보를 내렸다. 선물 시장에서 83억 달러 규모의 강제 청산이 겹친 것도 가격을 눌렀다고 코인데스크가 전했다. 공포-탐욕 지수는 8점까지 내려가 극도의 공포 수준이었다.",
+     "sents": [
+      {
+       "en": "Behind the slide is fear that advances in AI and quantum computing could break the encryption systems used today.",
+       "ko": "하락의 배경에는 AI와 양자컴퓨터가 발전하면 지금의 암호 체계를 풀 수 있다는 걱정이 있다."
+      },
+      {
+       "en": "The U.S. National Security Agency and others have urged companies to switch to quantum-resistant cryptography, and major tech firms have responded.",
+       "ko": "미국 국가안보국 등이 기업에 양자내성암호로 바꾸라고 촉구했고, 큰 기술 기업들이 호응했다."
+      },
+      {
+       "en": "Exchanges such as Coinbase also issued security alerts.",
+       "ko": "코인베이스 같은 거래소도 보안 경보를 내렸다."
+      },
+      {
+       "en": "CoinDesk reported that $8.3 billion in forced liquidations in the futures market added to the pressure on prices.",
+       "ko": "선물 시장에서 83억 달러 규모의 강제 청산이 겹친 것도 가격을 눌렀다고 코인데스크가 전했다."
+      },
+      {
+       "en": "The fear and greed index fell to 8, a level of extreme fear.",
+       "ko": "공포-탐욕 지수는 8점까지 내려가 극도의 공포 수준이었다."
+      }
+     ]
+    },
+    {
+     "en": "There were also moves to calm the market. Binance said it would roll out stronger quantum security and a support program, adding that there is currently no public evidence that quantum computers can break the signature methods of major cryptocurrencies. Elon Musk also posted on social media that there is no immediate risk to bank accounts or cryptocurrencies.",
+     "ko": "시장을 달래려는 움직임도 나왔다. 바이낸스는 양자 보안 강화와 지원 프로그램을 내놓겠다고 밝히면서, 지금은 양자컴퓨터가 주요 가상자산의 서명 방식을 풀 수 있다는 공개된 증거가 없다고 설명했다. 일론 머스크도 은행 계좌나 가상화폐에 당장 위험은 없다고 SNS에 글을 올렸다.",
+     "sents": [
+      {
+       "en": "There were also moves to calm the market.",
+       "ko": "시장을 달래려는 움직임도 나왔다."
+      },
+      {
+       "en": "Binance said it would roll out stronger quantum security and a support program, adding that there is currently no public evidence that quantum computers can break the signature methods of major cryptocurrencies.",
+       "ko": "바이낸스는 양자 보안 강화와 지원 프로그램을 내놓겠다고 밝히면서, 지금은 양자컴퓨터가 주요 가상자산의 서명 방식을 풀 수 있다는 공개된 증거가 없다고 설명했다."
+      },
+      {
+       "en": "Elon Musk also posted on social media that there is no immediate risk to bank accounts or cryptocurrencies.",
+       "ko": "일론 머스크도 은행 계좌나 가상화폐에 당장 위험은 없다고 SNS에 글을 올렸다."
+      }
+     ]
+    },
+    {
+     "en": "Some analysts note, however, that bitcoin has no central administrator, which makes it hard to change its security method. Citing this, Standard Chartered cut its bitcoin price forecast for next year in half, from $200,000 to $100,000.",
+     "ko": "다만 비트코인은 관리 주체가 없는 구조라 보안 방식을 바꾸기가 쉽지 않다는 분석도 있다. 스탠다드차타드는 이런 점을 들어 내년 비트코인 가격 전망을 20만 달러에서 10만 달러로 절반 낮췄다.",
+     "sents": [
+      {
+       "en": "Some analysts note, however, that bitcoin has no central administrator, which makes it hard to change its security method.",
+       "ko": "다만 비트코인은 관리 주체가 없는 구조라 보안 방식을 바꾸기가 쉽지 않다는 분석도 있다."
+      },
+      {
+       "en": "Citing this, Standard Chartered cut its bitcoin price forecast for next year in half, from $200,000 to $100,000.",
+       "ko": "스탠다드차타드는 이런 점을 들어 내년 비트코인 가격 전망을 20만 달러에서 10만 달러로 절반 낮췄다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "slid",
+     "meaning": "미끄러지듯 떨어졌다",
+     "level": 2
+    },
+    {
+     "text": "all-time high",
+     "meaning": "사상 최고가",
+     "level": 2
+    },
+    {
+     "text": "encryption",
+     "meaning": "암호화",
+     "level": 3
+    },
+    {
+     "text": "quantum-resistant cryptography",
+     "meaning": "양자내성암호",
+     "level": 4
+    },
+    {
+     "text": "forced liquidations",
+     "meaning": "강제 청산",
+     "level": 4
+    },
+    {
+     "text": "futures market",
+     "meaning": "선물 시장",
+     "level": 3
+    },
+    {
+     "text": "pressure",
+     "meaning": "압박",
+     "level": 1
+    },
+    {
+     "text": "extreme fear",
+     "meaning": "극도의 공포",
+     "level": 3
+    },
+    {
+     "text": "calm the market",
+     "meaning": "시장을 달래다",
+     "level": 3
+    },
+    {
+     "text": "signature methods",
+     "meaning": "서명 방식",
+     "level": 4
+    },
+    {
+     "text": "central administrator",
+     "meaning": "중앙 관리 주체",
+     "level": 3
+    },
+    {
+     "text": "forecast",
+     "meaning": "전망",
+     "level": 2
+    },
+    {
+     "text": "fear",
+     "meaning": "공포, 불안",
+     "level": 1
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
+     "url": "https://www.yna.co.kr/view/AKR20261206002000091",
+     "publishedAt": "2026-12-06T03:46:47+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "비트코인 4만 달러선 급락…양자 공포에 한 달 만 반토막",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879311",
+     "publishedAt": "2026-12-06T04:14:00+09:00"
+    },
+    {
+     "name": "한겨레",
+     "title": "비트코인, 6천만원 밑까지 추락…AI·양자컴의 가상자산 암호 해독 공포",
+     "url": "https://www.hani.co.kr/arti/economy/finance/1290663.html"
+    },
+    {
+     "name": "한국경제",
+     "title": "바이낸스, 양자컴 보안 연구에 131억 지원…비트코인 12% 하락",
+     "url": "https://www.hankyung.com/article/2026120514307",
+     "publishedAt": "2026-12-05T19:59:26+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-2",
+   "topic": "국제",
+   "title": "U.S. F-16 Crashes Over Strait of Hormuz as Iran Gives Conflicting Accounts of Cause",
+   "titleKo": "미군 F-16, 호르무즈 해협서 추락…이란은 원인을 놓고 엇갈린 주장",
+   "summary": "A U.S. F-16 fighter jet crashed over the Strait of Hormuz on Dec. 4, and the pilot was rescued. Iranian sources gave differing accounts, including a statement that U.S. forces fired on it by mistake and a report that air defenses shot it down.",
+   "why": "The Strait of Hormuz is a key route for energy shipments, so rising tension there can affect everyday prices such as oil prices and exchange rates.",
+   "paragraphs": [
+    {
+     "en": "A U.S. F-16 fighter jet crashed over the Strait of Hormuz on Dec. 4, local time. U.S. Central Command said it rescued the pilot, who ejected near the coast of Oman, and that he is in good condition.",
+     "ko": "미군 F-16 전투기 1대가 4일(현지시간) 호르무즈 해협 상공에서 추락했다. 미 중부사령부는 오만 해안 인근에서 비상 탈출한 조종사를 구조했고 상태가 양호하다고 전했다.",
+     "sents": [
+      {
+       "en": "A U.S. F-16 fighter jet crashed over the Strait of Hormuz on Dec. 4, local time.",
+       "ko": "미군 F-16 전투기 1대가 4일(현지시간) 호르무즈 해협 상공에서 추락했다."
+      },
+      {
+       "en": "U.S. Central Command said it rescued the pilot, who ejected near the coast of Oman, and that he is in good condition.",
+       "ko": "미 중부사령부는 오만 해안 인근에서 비상 탈출한 조종사를 구조했고 상태가 양호하다고 전했다."
+      }
+     ]
+    },
+    {
+     "en": "In a statement on Dec. 5, the Khatam al-Anbiya Military Command, which oversees Iran's armed forces, claimed the jet was hit by a missile fired by another U.S. F-16. Iran's semiofficial Mehr news agency, however, reported that Iranian air defense units shot it down with a surface-to-air missile, so accounts on the Iranian side also differed.",
+     "ko": "이란군을 통합 지휘하는 하탐 알안비아 군사사령부는 5일 성명에서 추락한 전투기가 다른 미군 F-16이 쏜 미사일에 맞았다고 주장했다. 반면 이란 반관영 메흐르 통신은 이란 방공부대가 지대공 미사일로 격추했다고 보도해 이란 쪽 설명도 갈렸다.",
+     "sents": [
+      {
+       "en": "In a statement on Dec. 5, the Khatam al-Anbiya Military Command, which oversees Iran's armed forces, claimed the jet was hit by a missile fired by another U.S. F-16.",
+       "ko": "이란군을 통합 지휘하는 하탐 알안비아 군사사령부는 5일 성명에서 추락한 전투기가 다른 미군 F-16이 쏜 미사일에 맞았다고 주장했다."
+      },
+      {
+       "en": "Iran's semiofficial Mehr news agency, however, reported that Iranian air defense units shot it down with a surface-to-air missile, so accounts on the Iranian side also differed.",
+       "ko": "반면 이란 반관영 메흐르 통신은 이란 방공부대가 지대공 미사일로 격추했다고 보도해 이란 쪽 설명도 갈렸다."
+      }
+     ]
+    },
+    {
+     "en": "President Trump said the jet may have been hit or may have had mechanical trouble. The U.S. military is investigating the cause of the crash, and the United States has not drawn a firm conclusion.",
+     "ko": "트럼프 미 대통령은 전투기가 피격됐을 수도 있고 기체에 문제가 있었을 수도 있다고 말했다. 미군은 추락 원인을 조사하고 있고, 미국은 원인을 단정하지 않고 있다.",
+     "sents": [
+      {
+       "en": "President Trump said the jet may have been hit or may have had mechanical trouble.",
+       "ko": "트럼프 미 대통령은 전투기가 피격됐을 수도 있고 기체에 문제가 있었을 수도 있다고 말했다."
+      },
+      {
+       "en": "The U.S. military is investigating the cause of the crash, and the United States has not drawn a firm conclusion.",
+       "ko": "미군은 추락 원인을 조사하고 있고, 미국은 원인을 단정하지 않고 있다."
+      }
+     ]
+    },
+    {
+     "en": "Armed clashes have continued in these waters since a war began in February this year. Iran has repeatedly attacked merchant ships and U.S. bases in the Middle East in recent weeks. Foreign media reported that the U.S. military has continued escorting merchant ships, striking Iranian coastal facilities and blockading ports.",
+     "ko": "올해 2월 전쟁이 시작된 뒤 이 해역에서는 무력 충돌이 이어져 왔다. 이란은 최근 몇 주 동안 상선과 중동의 미군 기지를 반복해서 공격했다. 미군은 상선 호위와 이란 해안 시설 공습, 항구 봉쇄를 이어가고 있다고 외신이 전했다.",
+     "sents": [
+      {
+       "en": "Armed clashes have continued in these waters since a war began in February this year.",
+       "ko": "올해 2월 전쟁이 시작된 뒤 이 해역에서는 무력 충돌이 이어져 왔다."
+      },
+      {
+       "en": "Iran has repeatedly attacked merchant ships and U.S. bases in the Middle East in recent weeks.",
+       "ko": "이란은 최근 몇 주 동안 상선과 중동의 미군 기지를 반복해서 공격했다."
+      },
+      {
+       "en": "Foreign media reported that the U.S. military has continued escorting merchant ships, striking Iranian coastal facilities and blockading ports.",
+       "ko": "미군은 상선 호위와 이란 해안 시설 공습, 항구 봉쇄를 이어가고 있다고 외신이 전했다."
+      }
+     ]
+    },
+    {
+     "en": "Full-scale fighting has stopped, but the outlook for talks to end the war is not bright. On Dec. 1, President Trump said he neither wants a deal nor thinks one is necessary.",
+     "ko": "전면전은 멈췄지만 종전 협상 전망은 밝지 않다. 트럼프 대통령은 지난 1일 합의를 바라지도 않고 필요하다고 생각하지도 않는다고 말했다.",
+     "sents": [
+      {
+       "en": "Full-scale fighting has stopped, but the outlook for talks to end the war is not bright.",
+       "ko": "전면전은 멈췄지만 종전 협상 전망은 밝지 않다."
+      },
+      {
+       "en": "On Dec. 1, President Trump said he neither wants a deal nor thinks one is necessary.",
+       "ko": "트럼프 대통령은 지난 1일 합의를 바라지도 않고 필요하다고 생각하지도 않는다고 말했다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "fighter jet",
+     "meaning": "전투기",
+     "level": 2
+    },
+    {
+     "text": "ejected",
+     "meaning": "비상 탈출했다",
+     "level": 3
+    },
+    {
+     "text": "in good condition",
+     "meaning": "상태가 양호한",
+     "level": 1
+    },
+    {
+     "text": "oversees",
+     "meaning": "총괄하다",
+     "level": 3
+    },
+    {
+     "text": "armed forces",
+     "meaning": "군대",
+     "level": 2
+    },
+    {
+     "text": "claimed",
+     "meaning": "주장했다",
+     "level": 2
+    },
+    {
+     "text": "semiofficial",
+     "meaning": "반관영의",
+     "level": 4
+    },
+    {
+     "text": "air defense units",
+     "meaning": "방공부대",
+     "level": 3
+    },
+    {
+     "text": "surface-to-air missile",
+     "meaning": "지대공 미사일",
+     "level": 3
+    },
+    {
+     "text": "shot it down",
+     "meaning": "격추했다",
+     "level": 2
+    },
+    {
+     "text": "investigating",
+     "meaning": "조사하다",
+     "level": 2
+    },
+    {
+     "text": "armed clashes",
+     "meaning": "무력 충돌",
+     "level": 3
+    },
+    {
+     "text": "merchant ships",
+     "meaning": "상선",
+     "level": 3
+    },
+    {
+     "text": "escorting",
+     "meaning": "호위하다",
+     "level": 3
+    },
+    {
+     "text": "blockading",
+     "meaning": "봉쇄하다",
+     "level": 3
+    },
+    {
+     "text": "outlook",
+     "meaning": "전망",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "호르무즈서 美 전투기 추락…\"격추\"·\"오인사격\" 엇갈려(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261205027251009",
+     "publishedAt": "2026-12-05T17:37:35+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "“미군 오인사격” “이란이 격추”…호르무즈 F-16 추락 진실은?",
+     "url": "https://www.khan.co.kr/article/202612052124001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-05T21:24:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "호르무즈서 미 전투기 추락…\"격추\" \"오인사격\" 엇갈려",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879176",
+     "publishedAt": "2026-12-05T18:35:00+09:00"
+    },
+    {
+     "name": "한겨레",
+     "title": "호르무즈 인근 미 전투기 추락…이란군 “미군 오인 사격” 주장",
+     "url": "https://www.hani.co.kr/arti/international/international_general/1290668.html"
+    },
+    {
+     "name": "경향신문",
+     "title": "미 F-16 전투기, 이란 인근 호르무즈 해협서 추락…조종사는 무인정으로 구조",
+     "url": "https://www.khan.co.kr/article/202612050828001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-05T08:28:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-3",
+   "topic": "일자리",
+   "title": "Six in 10 Young Koreans Say Parental Leave Is Hard to Use, Ministry Survey Finds",
+   "titleKo": "청년 10명 중 6명 \"육아휴직 쓰기 어렵다\"…정부 설문 결과",
+   "summary": "A Ministry of Gender Equality and Family survey found that six in 10 young people expect it to be hard to use parental leave or shorter working hours. Perceptions that child care falls more heavily on women also remained.",
+   "why": "For university students about to enter the workforce, it offers a clue to how well policies and workplace culture support combining child-rearing and work.",
+   "paragraphs": [
+    {
+     "en": "A survey found that six in 10 young people think it would be hard to use parental leave or reduced working hours for child-rearing. The Ministry of Gender Equality and Family announced the results on Dec. 5 at the final report meeting of the first Youth Coexistence and Empathy Committee, held at the Textile Center in Gangnam District, Seoul.",
+     "ko": "청년 10명 중 6명은 육아휴직이나 육아기 근로시간 단축 제도를 쓰기 어려울 것으로 본다는 조사 결과가 나왔다. 성평등가족부가 5일 서울 강남구 섬유센터에서 열린 제1기 청년 공존·공감위원회 최종보고회에서 설문 결과를 발표했다.",
+     "sents": [
+      {
+       "en": "A survey found that six in 10 young people think it would be hard to use parental leave or reduced working hours for child-rearing.",
+       "ko": "청년 10명 중 6명은 육아휴직이나 육아기 근로시간 단축 제도를 쓰기 어려울 것으로 본다는 조사 결과가 나왔다."
+      },
+      {
+       "en": "The Ministry of Gender Equality and Family announced the results on Dec. 5 at the final report meeting of the first Youth Coexistence and Empathy Committee, held at the Textile Center in Gangnam District, Seoul.",
+       "ko": "성평등가족부가 5일 서울 강남구 섬유센터에서 열린 제1기 청년 공존·공감위원회 최종보고회에서 설문 결과를 발표했다."
+      }
+     ]
+    },
+    {
+     "en": "The survey covered 2,024 men and women aged 19 to 39 nationwide from Oct. 19 to 26. The share saying it would be hard to use the programs was 58.8 percent among women and 58.0 percent among men, with almost no gender gap.",
+     "ko": "조사는 지난 10월 19일부터 26일까지 전국 19~39세 남녀 2024명을 대상으로 했다. 제도를 이용하기 어려울 것 같다는 응답은 여성 58.8%, 남성 58.0%로 성별 차이가 거의 없었다.",
+     "sents": [
+      {
+       "en": "The survey covered 2,024 men and women aged 19 to 39 nationwide from Oct. 19 to 26.",
+       "ko": "조사는 지난 10월 19일부터 26일까지 전국 19~39세 남녀 2024명을 대상으로 했다."
+      },
+      {
+       "en": "The share saying it would be hard to use the programs was 58.8 percent among women and 58.0 percent among men, with almost no gender gap.",
+       "ko": "제도를 이용하기 어려울 것 같다는 응답은 여성 58.8%, 남성 58.0%로 성별 차이가 거의 없었다."
+      }
+     ]
+    },
+    {
+     "en": "Views on the burden of care differed. Among men, 74.9 percent said calls about a child would likely go to their spouse first rather than to them. Among women, 60.3 percent said that if they left a child with someone else while working, they would likely be told they were neglecting child care. In dating and married life, men felt relatively more burdened by dating costs, and women by appearance and self-care.",
+     "ko": "돌봄 부담에 대한 인식은 달랐다. 남성의 74.9%는 아이와 관련한 연락이 오면 자신보다 배우자에게 먼저 갈 것 같다고 답했다. 여성의 60.3%는 일하면서 아이를 다른 사람에게 맡기면 돌봄에 소홀하다는 말을 들을 것 같다고 답했다. 연애와 결혼생활에서는 남성이 데이트 비용에, 여성이 외모와 자기관리에 상대적으로 부담을 느꼈다.",
+     "sents": [
+      {
+       "en": "Views on the burden of care differed.",
+       "ko": "돌봄 부담에 대한 인식은 달랐다."
+      },
+      {
+       "en": "Among men, 74.9 percent said calls about a child would likely go to their spouse first rather than to them.",
+       "ko": "남성의 74.9%는 아이와 관련한 연락이 오면 자신보다 배우자에게 먼저 갈 것 같다고 답했다."
+      },
+      {
+       "en": "Among women, 60.3 percent said that if they left a child with someone else while working, they would likely be told they were neglecting child care.",
+       "ko": "여성의 60.3%는 일하면서 아이를 다른 사람에게 맡기면 돌봄에 소홀하다는 말을 들을 것 같다고 답했다."
+      },
+      {
+       "en": "In dating and married life, men felt relatively more burdened by dating costs, and women by appearance and self-care.",
+       "ko": "연애와 결혼생활에서는 남성이 데이트 비용에, 여성이 외모와 자기관리에 상대적으로 부담을 느꼈다."
+      }
+     ]
+    },
+    {
+     "en": "Some 84.3 percent of men and 82.2 percent of women said a gender equality policy foundation in which both men and women can take part is needed. Kim Won-jung, head of the gender equality research division at the Korean Women's Development Institute, said institutions and practices that divided roles and burdens by gender must change to widen choices for both men and women.",
+     "ko": "남녀 모두 참여할 수 있는 성평등 정책 기반이 필요하다는 응답은 남성 84.3%, 여성 82.2%였다. 한국여성정책연구원의 김원정 양성평등연구본부장은 성별에 따라 역할과 부담을 나눠 온 제도와 관행을 바꿔 남녀 모두의 선택 폭을 넓혀야 한다고 말했다.",
+     "sents": [
+      {
+       "en": "Some 84.3 percent of men and 82.2 percent of women said a gender equality policy foundation in which both men and women can take part is needed.",
+       "ko": "남녀 모두 참여할 수 있는 성평등 정책 기반이 필요하다는 응답은 남성 84.3%, 여성 82.2%였다."
+      },
+      {
+       "en": "Kim Won-jung, head of the gender equality research division at the Korean Women's Development Institute, said institutions and practices that divided roles and burdens by gender must change to widen choices for both men and women.",
+       "ko": "한국여성정책연구원의 김원정 양성평등연구본부장은 성별에 따라 역할과 부담을 나눠 온 제도와 관행을 바꿔 남녀 모두의 선택 폭을 넓혀야 한다고 말했다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "parental leave",
+     "meaning": "육아휴직",
+     "level": 2
+    },
+    {
+     "text": "reduced working hours",
+     "meaning": "근로시간 단축",
+     "level": 3
+    },
+    {
+     "text": "child-rearing",
+     "meaning": "육아",
+     "level": 2
+    },
+    {
+     "text": "gender gap",
+     "meaning": "성별 격차",
+     "level": 3
+    },
+    {
+     "text": "burden",
+     "meaning": "부담",
+     "level": 2
+    },
+    {
+     "text": "spouse",
+     "meaning": "배우자",
+     "level": 2
+    },
+    {
+     "text": "neglecting",
+     "meaning": "소홀히 하는",
+     "level": 3
+    },
+    {
+     "text": "policy foundation",
+     "meaning": "정책 기반",
+     "level": 3
+    },
+    {
+     "text": "institutions",
+     "meaning": "제도",
+     "level": 3
+    },
+    {
+     "text": "practices",
+     "meaning": "관행",
+     "level": 3
+    },
+    {
+     "text": "widen choices",
+     "meaning": "선택 폭을 넓히다",
+     "level": 3
+    },
+    {
+     "text": "nationwide",
+     "meaning": "전국의",
+     "level": 2
+    },
+    {
+     "text": "relatively",
+     "meaning": "상대적으로",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "경향신문",
+     "title": "여전히 갈 길 멀다…청년 10명 중 6명 “육아휴직 쓰기 어려워요”",
+     "url": "https://www.khan.co.kr/article/202612051623001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-05T16:23:00+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "육아휴직 끝나자 새벽 1시 퇴근 통보…청년 60% 느낀 '문턱'",
+     "url": "https://www.hankyung.com/article/2026120512747",
+     "publishedAt": "2026-12-05T14:24:17+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-4",
+   "topic": "생활",
+   "title": "Jeju Hits 25.2 Degrees in December as Seoul Area Sets Winter Rainfall Records",
+   "titleKo": "12월에 제주 25.2도…수도권은 겨울비 기록 경신",
+   "summary": "On Dec. 5, the daily high at the Jeju station rose to 25.2 degrees, the highest for December in 90 years. The same day, heavy winter rain set new December daily rainfall records in Suwon, Paju, Ganghwa and elsewhere.",
+   "why": "Unseasonable downpours and warm temperatures can disrupt commutes and travel plans, so it is worth keeping an eye on the weather forecast.",
+   "paragraphs": [
+    {
+     "en": "On Dec. 5, Jeju felt like midsummer while the Seoul metropolitan area was drenched in heavy winter rain. The Jeju Regional Office of Meteorology said the daily high at the Jeju station reached 25.2 degrees, the highest ever recorded for December.",
+     "ko": "5일 제주는 한여름처럼 따뜻했고 수도권은 겨울비가 세차게 내렸다. 제주지방기상청은 제주 지점 일최고기온이 25.2도로 12월 기준 극값 1위라고 밝혔다.",
+     "sents": [
+      {
+       "en": "On Dec. 5, Jeju felt like midsummer while the Seoul metropolitan area was drenched in heavy winter rain.",
+       "ko": "5일 제주는 한여름처럼 따뜻했고 수도권은 겨울비가 세차게 내렸다."
+      },
+      {
+       "en": "The Jeju Regional Office of Meteorology said the daily high at the Jeju station reached 25.2 degrees, the highest ever recorded for December.",
+       "ko": "제주지방기상청은 제주 지점 일최고기온이 25.2도로 12월 기준 극값 1위라고 밝혔다."
+      }
+     ]
+    },
+    {
+     "en": "The previous second-highest reading was 23.3 degrees on Dec. 17, 1936, and the third-highest was 23.1 degrees on Dec. 10, 2023. The Seongsan station also reached 22.1 degrees, the fourth-highest December daily high. Seogwipo and Gosan each set record highs for December on earlier dates.",
+     "ko": "종전 2위는 1936년 12월 17일의 23.3도였고, 3위는 2023년 12월 10일의 23.1도다. 성산 지점도 22.1도로 12월 일최고기온 4위에 올랐다. 서귀포와 고산에서는 앞선 날짜에 각각 극값 1위가 나왔다.",
+     "sents": [
+      {
+       "en": "The previous second-highest reading was 23.3 degrees on Dec. 17, 1936, and the third-highest was 23.1 degrees on Dec. 10, 2023.",
+       "ko": "종전 2위는 1936년 12월 17일의 23.3도였고, 3위는 2023년 12월 10일의 23.1도다."
+      },
+      {
+       "en": "The Seongsan station also reached 22.1 degrees, the fourth-highest December daily high.",
+       "ko": "성산 지점도 22.1도로 12월 일최고기온 4위에 올랐다."
+      },
+      {
+       "en": "Seogwipo and Gosan each set record highs for December on earlier dates.",
+       "ko": "서귀포와 고산에서는 앞선 날짜에 각각 극값 1위가 나왔다."
+      }
+     ]
+    },
+    {
+     "en": "The Korea Meteorological Administration explained that warm southwesterly winds kept blowing in and sunshine pushed temperatures even higher. It expects temperatures to stay above normal (lows of 4 to 7 degrees, highs of 12 to 14).",
+     "ko": "기상청은 따뜻한 남서풍이 계속 들어오는 데다 햇볕으로 기온이 더 올랐다고 설명했다. 앞으로도 기온은 평년(최저 4~7도, 최고 12~14도)보다 높을 것으로 내다봤다.",
+     "sents": [
+      {
+       "en": "The Korea Meteorological Administration explained that warm southwesterly winds kept blowing in and sunshine pushed temperatures even higher.",
+       "ko": "기상청은 따뜻한 남서풍이 계속 들어오는 데다 햇볕으로 기온이 더 올랐다고 설명했다."
+      },
+      {
+       "en": "It expects temperatures to stay above normal (lows of 4 to 7 degrees, highs of 12 to 14).",
+       "ko": "앞으로도 기온은 평년(최저 4~7도, 최고 12~14도)보다 높을 것으로 내다봤다."
+      }
+     ]
+    },
+    {
+     "en": "In the capital area, Suwon recorded 44 millimeters as of 5 p.m., surpassing the previous December record of 32.6 millimeters set in 2016. Paju logged 50.5 millimeters, Dongducheon 47.2 and Ganghwa 58.6, all breaking earlier records. Seoul also received 38.7 millimeters by 6 p.m., the third-highest daily December rainfall on record.",
+     "ko": "수도권에서는 오후 5시 기준 수원이 44㎜로 종전 12월 최고인 32.6㎜(2016년)를 넘겼다. 파주는 50.5㎜, 동두천은 47.2㎜, 강화는 58.6㎜를 기록해 모두 기존 기록을 깼다. 서울도 오후 6시까지 38.7㎜가 내려 12월 하루 강수량 역대 3위에 올랐다.",
+     "sents": [
+      {
+       "en": "In the capital area, Suwon recorded 44 millimeters as of 5 p.m., surpassing the previous December record of 32.6 millimeters set in 2016.",
+       "ko": "수도권에서는 오후 5시 기준 수원이 44㎜로 종전 12월 최고인 32.6㎜(2016년)를 넘겼다."
+      },
+      {
+       "en": "Paju logged 50.5 millimeters, Dongducheon 47.2 and Ganghwa 58.6, all breaking earlier records.",
+       "ko": "파주는 50.5㎜, 동두천은 47.2㎜, 강화는 58.6㎜를 기록해 모두 기존 기록을 깼다."
+      },
+      {
+       "en": "Seoul also received 38.7 millimeters by 6 p.m., the third-highest daily December rainfall on record.",
+       "ko": "서울도 오후 6시까지 38.7㎜가 내려 12월 하루 강수량 역대 3위에 올랐다."
+      }
+     ]
+    },
+    {
+     "en": "An agency official speculated that El Nino caused the heavy December rain but said the exact cause is still being analyzed. The rain was expected to continue until early Dec. 6, ease briefly, and then fall again from midday.",
+     "ko": "기상청 관계자는 엘니뇨 때문에 12월에 비가 많이 내린 것으로 추측하지만 정확한 원인은 분석 중이라고 했다. 비는 6일 새벽까지 이어진 뒤 잠시 소강상태를 보이다가 낮부터 다시 내릴 것으로 예상했다.",
+     "sents": [
+      {
+       "en": "An agency official speculated that El Nino caused the heavy December rain but said the exact cause is still being analyzed.",
+       "ko": "기상청 관계자는 엘니뇨 때문에 12월에 비가 많이 내린 것으로 추측하지만 정확한 원인은 분석 중이라고 했다."
+      },
+      {
+       "en": "The rain was expected to continue until early Dec. 6, ease briefly, and then fall again from midday.",
+       "ko": "비는 6일 새벽까지 이어진 뒤 잠시 소강상태를 보이다가 낮부터 다시 내릴 것으로 예상했다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "midsummer",
+     "meaning": "한여름",
+     "level": 2
+    },
+    {
+     "text": "drenched",
+     "meaning": "흠뻑 젖은",
+     "level": 3
+    },
+    {
+     "text": "daily high",
+     "meaning": "일최고기온",
+     "level": 2
+    },
+    {
+     "text": "ever recorded",
+     "meaning": "관측 이래",
+     "level": 4
+    },
+    {
+     "text": "southwesterly winds",
+     "meaning": "남서풍",
+     "level": 3
+    },
+    {
+     "text": "above normal",
+     "meaning": "평년보다 높은",
+     "level": 3
+    },
+    {
+     "text": "surpassing",
+     "meaning": "넘어서다",
+     "level": 3
+    },
+    {
+     "text": "logged",
+     "meaning": "기록했다",
+     "level": 3
+    },
+    {
+     "text": "earlier records",
+     "meaning": "기존 기록",
+     "level": 2
+    },
+    {
+     "text": "daily December rainfall",
+     "meaning": "12월 하루 강수량",
+     "level": 3
+    },
+    {
+     "text": "analyzed",
+     "meaning": "분석되다",
+     "level": 2
+    },
+    {
+     "text": "ease briefly",
+     "meaning": "잠시 누그러지다",
+     "level": 3
+    },
+    {
+     "text": "record highs",
+     "meaning": "최고 기록",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "제주 일최고기온 25.2도…90년만에 12월 기준 역대 가장 따듯",
+     "url": "https://www.yna.co.kr/view/AKR20261205049100056",
+     "publishedAt": "2026-12-05T19:20:42+09:00"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "세차게 내린 겨울비…수원·파주 등 수도권 12월 일강수량 경신",
+     "url": "https://www.yna.co.kr/view/AKR20261205046700061",
+     "publishedAt": "2026-12-05T18:13:32+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "겨울비에 수도권 7곳 12월 일강수량 신기록…서울 38.7㎜",
+     "url": "https://www.hankyung.com/article/2026120514087",
+     "publishedAt": "2026-12-05T18:54:23+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "백록담 눈 녹겠네…12월인데 ‘25.2도’ 역대 최고기온 찍은 제주",
+     "url": "https://www.khan.co.kr/article/202612052204001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-05T22:04:00+09:00"
+    },
+    {
+     "name": "한겨레",
+     "title": "12월인데 제주 낮 최고 25.2도…90년 만에 기록 깨져",
+     "url": "https://www.hani.co.kr/arti/area/jeju/1290672.html"
+    },
+    {
+     "name": "조선일보",
+     "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/05/UBK3RUUQ2VGLXDVYEKZ2WXUBIA/",
+     "publishedAt": "2026-12-05T20:13:21+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-5",
+   "topic": "IT·과학",
+   "title": "11st Data Breach Exposes Personal Information of 7,485 Sellers and Customers",
+   "titleKo": "11번가 개인정보 유출…판매자·고객 7485명 정보 노출",
+   "summary": "Abnormal access to 11st's systems from outside leaked the names, mobile phone numbers and email addresses of 7,485 sellers and customers. The company said passwords and payment information were not exposed.",
+   "why": "University students who shop online often should watch for secondary damage through text messages or email and check whether they received a breach notice.",
+   "paragraphs": [
+    {
+     "en": "Personal information of sellers and customers was leaked from 11st after abnormal access to its systems from outside. 11st said on Dec. 5 that it had confirmed the breach on Dec. 3 and blocked the access route.",
+     "ko": "11번가에서 외부의 비정상적인 시스템 접근으로 판매자와 고객의 개인정보가 유출됐다. 11번가는 지난 3일 이를 확인하고 접근 경로를 막았다고 5일 밝혔다.",
+     "sents": [
+      {
+       "en": "Personal information of sellers and customers was leaked from 11st after abnormal access to its systems from outside.",
+       "ko": "11번가에서 외부의 비정상적인 시스템 접근으로 판매자와 고객의 개인정보가 유출됐다."
+      },
+      {
+       "en": "11st said on Dec. 5 that it had confirmed the breach on Dec. 3 and blocked the access route.",
+       "ko": "11번가는 지난 3일 이를 확인하고 접근 경로를 막았다고 5일 밝혔다."
+      }
+     ]
+    },
+    {
+     "en": "The leak affected 7,485 people, most of them sellers. For sellers, names, mobile phone numbers and email addresses that were already public on product pages were exposed. Most customer data was mobile phone numbers, and in 61 cases a name and number leaked together, making it possible to identify an individual.",
+     "ko": "유출 피해자는 7485명이고 대부분이 판매자다. 판매자는 상품 페이지에 이미 공개돼 있던 이름, 휴대전화번호, 이메일 주소 등이 나갔다. 고객 정보는 대부분 휴대전화번호이고, 이름과 번호가 함께 새어 개인을 특정할 수 있는 건은 61건이다.",
+     "sents": [
+      {
+       "en": "The leak affected 7,485 people, most of them sellers.",
+       "ko": "유출 피해자는 7485명이고 대부분이 판매자다."
+      },
+      {
+       "en": "For sellers, names, mobile phone numbers and email addresses that were already public on product pages were exposed.",
+       "ko": "판매자는 상품 페이지에 이미 공개돼 있던 이름, 휴대전화번호, 이메일 주소 등이 나갔다."
+      },
+      {
+       "en": "Most customer data was mobile phone numbers, and in 61 cases a name and number leaked together, making it possible to identify an individual.",
+       "ko": "고객 정보는 대부분 휴대전화번호이고, 이름과 번호가 함께 새어 개인을 특정할 수 있는 건은 61건이다."
+      }
+     ]
+    },
+    {
+     "en": "According to Electronic Times, key data such as customer IDs and passwords, purchase histories and card payment information was not leaked. 11st checked its website for weaknesses and fixed them, and on Dec. 4 it reported the incident to the Personal Information Protection Commission and the Korea Internet & Security Agency.",
+     "ko": "전자신문에 따르면 고객 아이디와 비밀번호, 구매 내역, 카드 결제 정보 같은 주요 정보는 유출되지 않았다. 11번가는 홈페이지 취약점을 점검해 보완했고, 4일 개인정보보호위원회와 한국인터넷진흥원에 신고했다.",
+     "sents": [
+      {
+       "en": "According to Electronic Times, key data such as customer IDs and passwords, purchase histories and card payment information was not leaked.",
+       "ko": "전자신문에 따르면 고객 아이디와 비밀번호, 구매 내역, 카드 결제 정보 같은 주요 정보는 유출되지 않았다."
+      },
+      {
+       "en": "11st checked its website for weaknesses and fixed them, and on Dec. 4 it reported the incident to the Personal Information Protection Commission and the Korea Internet & Security Agency.",
+       "ko": "11번가는 홈페이지 취약점을 점검해 보완했고, 4일 개인정보보호위원회와 한국인터넷진흥원에 신고했다."
+      }
+     ]
+    },
+    {
+     "en": "On Dec. 5, 11st notified the affected sellers and customers of the leak by text message and email. It also explained how to prevent secondary damage and how to receive compensation. The company apologized and said it would review its security management system to prevent a recurrence. Electronic Times reported that similar incidents have recently occurred at other e-commerce companies, including Gmarket, SSG.com and Kurly.",
+     "ko": "11번가는 5일 해당 판매자와 고객에게 문자와 이메일로 유출 사실을 알렸다. 2차 피해 예방 방법과 보상받을 수 있는 방법도 안내했다. 회사는 사과하면서 보안 관리 체계를 점검해 재발을 막겠다고 밝혔다. 최근 G마켓, SSG닷컴, 컬리 등 다른 이커머스에서도 비슷한 사고가 이어졌다고 전자신문은 전했다.",
+     "sents": [
+      {
+       "en": "On Dec. 5, 11st notified the affected sellers and customers of the leak by text message and email.",
+       "ko": "11번가는 5일 해당 판매자와 고객에게 문자와 이메일로 유출 사실을 알렸다."
+      },
+      {
+       "en": "It also explained how to prevent secondary damage and how to receive compensation.",
+       "ko": "2차 피해 예방 방법과 보상받을 수 있는 방법도 안내했다."
+      },
+      {
+       "en": "The company apologized and said it would review its security management system to prevent a recurrence.",
+       "ko": "회사는 사과하면서 보안 관리 체계를 점검해 재발을 막겠다고 밝혔다."
+      },
+      {
+       "en": "Electronic Times reported that similar incidents have recently occurred at other e-commerce companies, including Gmarket, SSG.com and Kurly.",
+       "ko": "최근 G마켓, SSG닷컴, 컬리 등 다른 이커머스에서도 비슷한 사고가 이어졌다고 전자신문은 전했다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "abnormal",
+     "meaning": "비정상적인",
+     "level": 2
+    },
+    {
+     "text": "leaked",
+     "meaning": "유출됐다",
+     "level": 3
+    },
+    {
+     "text": "breach",
+     "meaning": "침해 사고",
+     "level": 3
+    },
+    {
+     "text": "access route",
+     "meaning": "접근 경로",
+     "level": 3
+    },
+    {
+     "text": "identify an individual",
+     "meaning": "개인을 특정하다",
+     "level": 4
+    },
+    {
+     "text": "payment information",
+     "meaning": "결제 정보",
+     "level": 2
+    },
+    {
+     "text": "weaknesses",
+     "meaning": "취약점",
+     "level": 3
+    },
+    {
+     "text": "reported the incident",
+     "meaning": "사고를 신고했다",
+     "level": 3
+    },
+    {
+     "text": "notified",
+     "meaning": "알렸다",
+     "level": 2
+    },
+    {
+     "text": "secondary damage",
+     "meaning": "2차 피해",
+     "level": 3
+    },
+    {
+     "text": "compensation",
+     "meaning": "보상",
+     "level": 3
+    },
+    {
+     "text": "apologized",
+     "meaning": "사과했다",
+     "level": 2
+    },
+    {
+     "text": "recurrence",
+     "meaning": "재발",
+     "level": 3
+    },
+    {
+     "text": "e-commerce",
+     "meaning": "전자상거래",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+     "url": "https://www.yna.co.kr/view/AKR20261205045000030",
+     "publishedAt": "2026-12-05T17:43:52+09:00"
+    },
+    {
+     "name": "전자신문",
+     "title": "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
+     "url": "https://www.etnews.com/20261205000090",
+     "publishedAt": "2026-12-05T17:08:02+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "11번가도 고객 정보 유출…판매자 7485명 번호·메일 털렸다",
+     "url": "https://www.khan.co.kr/article/202612051848001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-05T18:48:00+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "11번가 개인정보 7485명분 유출…피해자 대부분 판매자",
+     "url": "https://www.hankyung.com/article/2026120513947",
+     "publishedAt": "2026-12-05T18:15:54+09:00"
+    },
+    {
+     "name": "지디넷코리아",
+     "title": "11번가, 판매자·고객 개인정보 7000여 건 유출",
+     "url": "https://zdnet.co.kr/view/?no=20261205182926",
+     "publishedAt": "2026-12-05T18:40:12+09:00"
+    },
+    {
+     "name": "한겨레",
+     "title": "11번가 판매자·고객 7485명 개인정보 유출…“외부 침입”",
+     "url": "https://www.hani.co.kr/arti/economy/consumer/1290673.html"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-6",
+   "topic": "교육·대학",
+   "title": "AI-Focused University Funding to Hit 169.3 Billion Won Next Year as 38 Software Schools Convert",
+   "titleKo": "내년 AI 중심대학 사업비 1693억 원으로 증가, SW 중심대학 38곳 전환",
+   "summary": "Next year's budget for AI-centered universities will grow 6.6-fold from this year to 169.3 billion won. Thirty-eight software-centered universities are slated to become AI-centered universities, and new schools will also be selected.",
+   "why": "If your university becomes an AI-centered school, basic AI education for all students and convergence courses with majors may expand, changing the classes you can choose from.",
+   "paragraphs": [
+    {
+     "en": "The Ministry of Education and the Ministry of Science and ICT plan to raise next year's budget for AI-centered universities to 169.3 billion won. That is about 143.8 billion won more than this year's 25.5 billion won, a 6.6-fold increase. The Korea University Newspaper reported the plan on Dec. 5.",
+     "ko": "교육부와 과학기술정보통신부가 내년 AI 중심대학 사업비를 1693억 원으로 늘리기로 했다. 올해 255억 원보다 약 1438억 원 많은 금액으로, 6.6배다. 한국대학신문이 5일 이 내용을 전했다.",
+     "sents": [
+      {
+       "en": "The Ministry of Education and the Ministry of Science and ICT plan to raise next year's budget for AI-centered universities to 169.3 billion won.",
+       "ko": "교육부와 과학기술정보통신부가 내년 AI 중심대학 사업비를 1693억 원으로 늘리기로 했다."
+      },
+      {
+       "en": "That is about 143.8 billion won more than this year's 25.5 billion won, a 6.6-fold increase.",
+       "ko": "올해 255억 원보다 약 1438억 원 많은 금액으로, 6.6배다."
+      },
+      {
+       "en": "The Korea University Newspaper reported the plan on Dec. 5.",
+       "ko": "한국대학신문이 5일 이 내용을 전했다."
+      }
+     ]
+    },
+    {
+     "en": "Next year, the government is pushing a plan to convert 38 software-centered universities into AI-centered universities, and it will also select new AI-centered universities separately. This year there are 18 AI-centered universities in all, seven in the Seoul metropolitan area and 11 elsewhere, and each can receive 3 billion won a year for up to eight years.",
+     "ko": "내년에는 SW 중심대학 38개교를 AI 중심대학으로 바꾸는 방안이 추진되고, 별도로 AI 중심대학 신규 대학도 뽑는다. 올해 AI 중심대학은 수도권 7곳, 비수도권 11곳 등 모두 18곳이며, 최대 8년간 해마다 30억 원을 지원받는다.",
+     "sents": [
+      {
+       "en": "Next year, the government is pushing a plan to convert 38 software-centered universities into AI-centered universities, and it will also select new AI-centered universities separately.",
+       "ko": "내년에는 SW 중심대학 38개교를 AI 중심대학으로 바꾸는 방안이 추진되고, 별도로 AI 중심대학 신규 대학도 뽑는다."
+      },
+      {
+       "en": "This year there are 18 AI-centered universities in all, seven in the Seoul metropolitan area and 11 elsewhere, and each can receive 3 billion won a year for up to eight years.",
+       "ko": "올해 AI 중심대학은 수도권 7곳, 비수도권 11곳 등 모두 18곳이며, 최대 8년간 해마다 30억 원을 지원받는다."
+      }
+     ]
+    },
+    {
+     "en": "Participating universities will strengthen AI major education and make basic AI education mandatory for all students. They will also run AI convergence courses and linked majors, and expand industry-academia projects that reflect industry demand. Exchanges of curricula and joint research are also planned among the AI-centered universities, the AI hub universities and the four science and technology institutes.",
+     "ko": "참여 대학은 AI 전공 교육을 강화하고 전교생에게 AI 기초교육을 의무화한다. AI 융합 교과목과 연계전공을 운영하고, 산업계 수요를 반영한 산학협력 프로젝트도 늘린다. AI 중심대학, AI 거점대학, 4대 과학기술원 사이에 교육과정 교류와 공동연구도 추진한다.",
+     "sents": [
+      {
+       "en": "Participating universities will strengthen AI major education and make basic AI education mandatory for all students.",
+       "ko": "참여 대학은 AI 전공 교육을 강화하고 전교생에게 AI 기초교육을 의무화한다."
+      },
+      {
+       "en": "They will also run AI convergence courses and linked majors, and expand industry-academia projects that reflect industry demand.",
+       "ko": "AI 융합 교과목과 연계전공을 운영하고, 산업계 수요를 반영한 산학협력 프로젝트도 늘린다."
+      },
+      {
+       "en": "Exchanges of curricula and joint research are also planned among the AI-centered universities, the AI hub universities and the four science and technology institutes.",
+       "ko": "AI 중심대학, AI 거점대학, 4대 과학기술원 사이에 교육과정 교류와 공동연구도 추진한다."
+      }
+     ]
+    },
+    {
+     "en": "The three AI hub universities are Pusan National University, Chonnam National University and Chungnam National University, and each receives 10 billion won this year, 30 billion won in total. The AI college, which exists only at KAIST this year, will expand to the four science and technology institutes next year. The two ministries plan to hold a meeting with the AI hub universities this month to firm up cooperation plans.",
+     "ko": "AI 거점대학은 부산대, 전남대, 충남대 3곳이며 올해 대학마다 100억 원씩 모두 300억 원을 지원받는다. AI 단과대학은 올해 KAIST에서 내년 4대 과학기술원으로 넓어진다. 교육부와 과기정통부는 이달 중 AI 거점대학과 간담회를 열어 협력 방안을 구체화할 계획이다.",
+     "sents": [
+      {
+       "en": "The three AI hub universities are Pusan National University, Chonnam National University and Chungnam National University, and each receives 10 billion won this year, 30 billion won in total.",
+       "ko": "AI 거점대학은 부산대, 전남대, 충남대 3곳이며 올해 대학마다 100억 원씩 모두 300억 원을 지원받는다."
+      },
+      {
+       "en": "The AI college, which exists only at KAIST this year, will expand to the four science and technology institutes next year.",
+       "ko": "AI 단과대학은 올해 KAIST에서 내년 4대 과학기술원으로 넓어진다."
+      },
+      {
+       "en": "The two ministries plan to hold a meeting with the AI hub universities this month to firm up cooperation plans.",
+       "ko": "교육부와 과기정통부는 이달 중 AI 거점대학과 간담회를 열어 협력 방안을 구체화할 계획이다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "budget",
+     "meaning": "예산, 사업비",
+     "level": 2
+    },
+    {
+     "text": "convert",
+     "meaning": "전환하다",
+     "level": 2
+    },
+    {
+     "text": "mandatory",
+     "meaning": "의무적인",
+     "level": 3
+    },
+    {
+     "text": "convergence",
+     "meaning": "융합",
+     "level": 3
+    },
+    {
+     "text": "curricula",
+     "meaning": "교육과정(curriculum의 복수)",
+     "level": 3
+    },
+    {
+     "text": "hub",
+     "meaning": "거점, 중심",
+     "level": 2
+    },
+    {
+     "text": "firm up",
+     "meaning": "구체화하다",
+     "level": 3
+    },
+    {
+     "text": "strengthen",
+     "meaning": "강화하다",
+     "level": 1
+    },
+    {
+     "text": "metropolitan area",
+     "meaning": "수도권",
+     "level": 3
+    },
+    {
+     "text": "industry demand",
+     "meaning": "산업계 수요",
+     "level": 3
+    },
+    {
+     "text": "joint research",
+     "meaning": "공동연구",
+     "level": 2
+    },
+    {
+     "text": "expand",
+     "meaning": "확대하다",
+     "level": 1
+    },
+    {
+     "text": "separately",
+     "meaning": "별도로",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "한국대학신문",
+     "title": "SW 중심대학 38개교, AI 중심대학 전환… 내년 사업비 1693억 원",
+     "url": "https://news.unn.net/news/articleView.html?idxno=602071",
+     "publishedAt": "2026-12-05T16:01:08+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-7",
+   "topic": "경제",
+   "title": "Fed Widely Expected to Raise Rates This Month, With Three Hikes Possible Through March",
+   "titleKo": "미 연준, 이달 금리 인상 유력…내년 3월까지 세 차례 인상 관측",
+   "summary": "Despite weak hiring and a stock market slump, forecasts say the Fed will keep tightening to bring inflation down. Some experts expect three hikes of 0.25 percentage point each, this month and in January and March.",
+   "why": "Higher U.S. interest rates can affect exchange rates and domestic rates, so college students planning loans or currency exchange may want to follow the trend.",
+   "paragraphs": [
+    {
+     "en": "Forecasts have emerged that the U.S. Federal Reserve will tighten policy further. The Fed will hold its last Federal Open Market Committee meeting of the year on Dec. 8-9 to set the benchmark interest rate.",
+     "ko": "미국 연방준비제도가 추가 긴축에 나설 것이라는 관측이 나왔다. 연준은 8~9일 올해 마지막 연방공개시장위원회 회의를 열어 기준금리를 정한다.",
+     "sents": [
+      {
+       "en": "Forecasts have emerged that the U.S. Federal Reserve will tighten policy further.",
+       "ko": "미국 연방준비제도가 추가 긴축에 나설 것이라는 관측이 나왔다."
+      },
+      {
+       "en": "The Fed will hold its last Federal Open Market Committee meeting of the year on Dec. 8-9 to set the benchmark interest rate.",
+       "ko": "연준은 8~9일 올해 마지막 연방공개시장위원회 회의를 열어 기준금리를 정한다."
+      }
+     ]
+    },
+    {
+     "en": "According to CME FedWatch, the interest rate futures market is pricing in a 100 percent chance of a rate hike at this meeting. The odds of a 0.25 percentage point hike stand at 95.6 percent, and the odds of a 0.50 percentage point hike at 4.4 percent.",
+     "ko": "CME 페드워치에 따르면 금리 선물시장은 이번 회의의 금리 인상 확률을 100%로 반영하고 있다. 0.25%포인트 인상 확률은 95.6%, 0.50%포인트 인상 확률은 4.4%다.",
+     "sents": [
+      {
+       "en": "According to CME FedWatch, the interest rate futures market is pricing in a 100 percent chance of a rate hike at this meeting.",
+       "ko": "CME 페드워치에 따르면 금리 선물시장은 이번 회의의 금리 인상 확률을 100%로 반영하고 있다."
+      },
+      {
+       "en": "The odds of a 0.25 percentage point hike stand at 95.6 percent, and the odds of a 0.50 percentage point hike at 4.4 percent.",
+       "ko": "0.25%포인트 인상 확률은 95.6%, 0.50%포인트 인상 확률은 4.4%다."
+      }
+     ]
+    },
+    {
+     "en": "Jeremy Schwartz, chief economist at Nomura, expects the Fed to raise rates by 0.25 percentage point this month and in January and March, then pause to assess the effects. Eric Rosengren, a former president of the Federal Reserve Bank of Boston, also expects two more hikes after one this month. In that case, the benchmark rate would rise from the current 3.75 to 4.00 percent to a range of 4.50 to 4.75 percent.",
+     "ko": "노무라의 제러미 슈워츠 수석 이코노미스트는 이달과 내년 1월, 3월에 0.25%포인트씩 올린 뒤 영향을 살피며 멈출 것으로 봤다. 에릭 로젠그렌 전 보스턴 연은 총재도 이달 인상 뒤 두 차례 더 오를 것으로 예상했다. 이 경우 기준금리는 현재 3.75~4.00%에서 4.50~4.75%가 된다.",
+     "sents": [
+      {
+       "en": "Jeremy Schwartz, chief economist at Nomura, expects the Fed to raise rates by 0.25 percentage point this month and in January and March, then pause to assess the effects.",
+       "ko": "노무라의 제러미 슈워츠 수석 이코노미스트는 이달과 내년 1월, 3월에 0.25%포인트씩 올린 뒤 영향을 살피며 멈출 것으로 봤다."
+      },
+      {
+       "en": "Eric Rosengren, a former president of the Federal Reserve Bank of Boston, also expects two more hikes after one this month.",
+       "ko": "에릭 로젠그렌 전 보스턴 연은 총재도 이달 인상 뒤 두 차례 더 오를 것으로 예상했다."
+      },
+      {
+       "en": "In that case, the benchmark rate would rise from the current 3.75 to 4.00 percent to a range of 4.50 to 4.75 percent.",
+       "ko": "이 경우 기준금리는 현재 3.75~4.00%에서 4.50~4.75%가 된다."
+      }
+     ]
+    },
+    {
+     "en": "Behind the tightening outlook is inflation that refuses to ease. The core PCE price index's rate of increase climbed from 3.0 percent in July to 3.3 percent in October, and the Federal Reserve Bank of Cleveland estimates November at about 3.4 percent. Nonfarm payrolls fell by 6,000 jobs in November, but Rosengren said the figure was not especially weak.",
+     "ko": "긴축 전망의 배경은 꺾이지 않는 물가다. 근원 PCE 가격지수 상승률은 7월 3.0%에서 10월 3.3%로 올랐고, 클리블랜드 연은은 11월을 약 3.4%로 추정한다. 11월 비농업 일자리가 6천 개 줄었지만 로젠그렌 전 총재는 특별히 부진한 수치는 아니라고 봤다.",
+     "sents": [
+      {
+       "en": "Behind the tightening outlook is inflation that refuses to ease.",
+       "ko": "긴축 전망의 배경은 꺾이지 않는 물가다."
+      },
+      {
+       "en": "The core PCE price index's rate of increase climbed from 3.0 percent in July to 3.3 percent in October, and the Federal Reserve Bank of Cleveland estimates November at about 3.4 percent.",
+       "ko": "근원 PCE 가격지수 상승률은 7월 3.0%에서 10월 3.3%로 올랐고, 클리블랜드 연은은 11월을 약 3.4%로 추정한다."
+      },
+      {
+       "en": "Nonfarm payrolls fell by 6,000 jobs in November, but Rosengren said the figure was not especially weak.",
+       "ko": "11월 비농업 일자리가 6천 개 줄었지만 로젠그렌 전 총재는 특별히 부진한 수치는 아니라고 봤다."
+      }
+     ]
+    },
+    {
+     "en": "There are dissenting voices as well. Michael Reid, an economist at RBC Capital Markets, expects only two hikes, this month and in March next year. President Trump pressed the Fed to cut rates, saying its way of thinking was wrong.",
+     "ko": "반대 목소리도 있다. RBC캐피털마켓의 마이클 리드 이코노미스트는 이달과 내년 3월 두 차례 인상에 그칠 것으로 봤다. 트럼프 대통령은 연준의 사고방식이 잘못됐다며 금리 인하를 압박했다.",
+     "sents": [
+      {
+       "en": "There are dissenting voices as well.",
+       "ko": "반대 목소리도 있다."
+      },
+      {
+       "en": "Michael Reid, an economist at RBC Capital Markets, expects only two hikes, this month and in March next year.",
+       "ko": "RBC캐피털마켓의 마이클 리드 이코노미스트는 이달과 내년 3월 두 차례 인상에 그칠 것으로 봤다."
+      },
+      {
+       "en": "President Trump pressed the Fed to cut rates, saying its way of thinking was wrong.",
+       "ko": "트럼프 대통령은 연준의 사고방식이 잘못됐다며 금리 인하를 압박했다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "tighten",
+     "meaning": "긴축하다",
+     "level": 3
+    },
+    {
+     "text": "benchmark interest rate",
+     "meaning": "기준금리",
+     "level": 3
+    },
+    {
+     "text": "futures market",
+     "meaning": "선물시장",
+     "level": 4
+    },
+    {
+     "text": "pricing in",
+     "meaning": "(시장이) 반영하다",
+     "level": 4
+    },
+    {
+     "text": "percentage point",
+     "meaning": "퍼센트포인트",
+     "level": 3
+    },
+    {
+     "text": "pause",
+     "meaning": "멈추다",
+     "level": 2
+    },
+    {
+     "text": "inflation",
+     "meaning": "물가 상승, 인플레이션",
+     "level": 2
+    },
+    {
+     "text": "core PCE price index",
+     "meaning": "근원 PCE 가격지수",
+     "level": 4
+    },
+    {
+     "text": "payrolls",
+     "meaning": "(비농업) 일자리, 고용",
+     "level": 4
+    },
+    {
+     "text": "dissenting",
+     "meaning": "반대하는",
+     "level": 4
+    },
+    {
+     "text": "pressed",
+     "meaning": "압박했다",
+     "level": 3
+    },
+    {
+     "text": "estimates",
+     "meaning": "추정하다",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
+     "url": "https://www.yna.co.kr/view/AKR20261206001000072",
+     "publishedAt": "2026-12-06T01:34:26+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "미 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879300",
+     "publishedAt": "2026-12-06T03:27:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-8",
+   "topic": "스포츠",
+   "title": "Daegu FC Returns to K League 1 One Year After Relegation With 2-0 Win Over Seoul E-Land",
+   "titleKo": "대구FC, 강등 1년 만에 K리그1 복귀…서울 이랜드에 2-0 완승",
+   "summary": "Daegu FC beat Seoul E-Land 2-0 in the K League 2 playoff on Dec. 5 to secure promotion to K League 1. Serafim and Ko Jae-hyeon each had a goal and an assist.",
+   "why": "Daegu is returning to the top-flight pro football league after just one season, which will change next year's match schedule for the many college students who follow it.",
+   "paragraphs": [
+    {
+     "en": "Daegu FC is heading back to the K League 1 one year after being relegated. On Dec. 5, Daegu beat Seoul E-Land 2-0 in the K League 2 playoff at Mokdong Stadium in Seoul.",
+     "ko": "대구FC가 강등 1년 만에 K리그1 무대로 돌아간다. 대구는 5일 서울 목동종합운동장에서 열린 K리그2 플레이오프에서 서울 이랜드를 2-0으로 물리쳤다.",
+     "sents": [
+      {
+       "en": "Daegu FC is heading back to the K League 1 one year after being relegated.",
+       "ko": "대구FC가 강등 1년 만에 K리그1 무대로 돌아간다."
+      },
+      {
+       "en": "On Dec. 5, Daegu beat Seoul E-Land 2-0 in the K League 2 playoff at Mokdong Stadium in Seoul.",
+       "ko": "대구는 5일 서울 목동종합운동장에서 열린 K리그2 플레이오프에서 서울 이랜드를 2-0으로 물리쳤다."
+      }
+     ]
+    },
+    {
+     "en": "Daegu took the lead in the 18th minute of the first half when Serafim finished off a cutback from Ko Jae-hyeon. In the 21st minute of the second half, Ko headed in a cross from Serafim to add a second goal.",
+     "ko": "대구는 전반 18분 고재현의 컷백을 세라핌이 마무리해 먼저 앞서갔다. 후반 21분에는 세라핌의 크로스를 고재현이 헤더로 연결해 추가 골을 넣었다.",
+     "sents": [
+      {
+       "en": "Daegu took the lead in the 18th minute of the first half when Serafim finished off a cutback from Ko Jae-hyeon.",
+       "ko": "대구는 전반 18분 고재현의 컷백을 세라핌이 마무리해 먼저 앞서갔다."
+      },
+      {
+       "en": "In the 21st minute of the second half, Ko headed in a cross from Serafim to add a second goal.",
+       "ko": "후반 21분에는 세라핌의 크로스를 고재현이 헤더로 연결해 추가 골을 넣었다."
+      }
+     ]
+    },
+    {
+     "en": "Daegu finished fourth in K League 2 and reached the playoff by drawing 1-1 with Hwaseong FC in the semi-playoff. In the playoff, the team with the higher regular-season ranking advances if the match is level after 90 minutes. That meant third-place E-Land needed only a draw for its first promotion since the club's founding, but it could not stop Daegu's attack.",
+     "ko": "대구는 K리그2를 4위로 마치고 준플레이오프에서 화성FC와 1-1로 비겨 플레이오프에 올랐다. 90분 무승부면 정규리그 순위가 높은 팀이 올라가는 방식이다. 3위 이랜드는 비기기만 해도 창단 첫 승격이었지만 대구 공격을 막지 못했다.",
+     "sents": [
+      {
+       "en": "Daegu finished fourth in K League 2 and reached the playoff by drawing 1-1 with Hwaseong FC in the semi-playoff.",
+       "ko": "대구는 K리그2를 4위로 마치고 준플레이오프에서 화성FC와 1-1로 비겨 플레이오프에 올랐다."
+      },
+      {
+       "en": "In the playoff, the team with the higher regular-season ranking advances if the match is level after 90 minutes.",
+       "ko": "90분 무승부면 정규리그 순위가 높은 팀이 올라가는 방식이다."
+      },
+      {
+       "en": "That meant third-place E-Land needed only a draw for its first promotion since the club's founding, but it could not stop Daegu's attack.",
+       "ko": "3위 이랜드는 비기기만 해도 창단 첫 승격이었지만 대구 공격을 막지 못했다."
+      }
+     ]
+    },
+    {
+     "en": "The losing E-Land drops into the promotion-relegation playoff to face Gwangju FC, the bottom team in K League 1. The first leg will be played at 7 p.m. on Dec. 9 at Mokdong Stadium, and the second leg at 2 p.m. on Dec. 12 at Gwangju World Cup Stadium.",
+     "ko": "패한 이랜드는 승강플레이오프로 밀려 K리그1 최하위 광주FC와 맞붙는다. 1차전은 9일 오후 7시 목동종합운동장, 2차전은 12일 오후 2시 광주월드컵경기장에서 열린다.",
+     "sents": [
+      {
+       "en": "The losing E-Land drops into the promotion-relegation playoff to face Gwangju FC, the bottom team in K League 1.",
+       "ko": "패한 이랜드는 승강플레이오프로 밀려 K리그1 최하위 광주FC와 맞붙는다."
+      },
+      {
+       "en": "The first leg will be played at 7 p.m. on Dec. 9 at Mokdong Stadium, and the second leg at 2 p.m. on Dec. 12 at Gwangju World Cup Stadium.",
+       "ko": "1차전은 9일 오후 7시 목동종합운동장, 2차전은 12일 오후 2시 광주월드컵경기장에서 열린다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "relegated",
+     "meaning": "강등된",
+     "level": 3
+    },
+    {
+     "text": "playoff",
+     "meaning": "플레이오프, 승부 결정전",
+     "level": 2
+    },
+    {
+     "text": "cutback",
+     "meaning": "컷백(골문 앞으로 되돌려 주는 패스)",
+     "level": 3
+    },
+    {
+     "text": "finished off",
+     "meaning": "마무리하다",
+     "level": 3
+    },
+    {
+     "text": "headed in",
+     "meaning": "헤더로 넣었다",
+     "level": 3
+    },
+    {
+     "text": "cross",
+     "meaning": "크로스(측면에서 올리는 패스)",
+     "level": 2
+    },
+    {
+     "text": "add a second goal",
+     "meaning": "추가 골을 넣다",
+     "level": 2
+    },
+    {
+     "text": "semi-playoff",
+     "meaning": "준플레이오프",
+     "level": 3
+    },
+    {
+     "text": "regular-season",
+     "meaning": "정규리그의",
+     "level": 3
+    },
+    {
+     "text": "level",
+     "meaning": "동점인",
+     "level": 2
+    },
+    {
+     "text": "promotion",
+     "meaning": "승격",
+     "level": 2
+    },
+    {
+     "text": "founding",
+     "meaning": "창단, 설립",
+     "level": 2
+    },
+    {
+     "text": "leg",
+     "meaning": "(두 경기 중) 한 경기",
+     "level": 3
+    },
+    {
+     "text": "bottom team",
+     "meaning": "최하위 팀",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "대구FC 강등 1년 만에 K리그1 승격 달성…이랜드 2-0 완파",
+     "url": "https://www.yna.co.kr/view/AKR20261205047600007",
+     "publishedAt": "2026-12-05T18:27:40+09:00"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "3명 합해 '30골 22도움'…대구 1부 복귀 중심엔 브라질 트리오",
+     "url": "https://www.yna.co.kr/view/AKR20261205047800007",
+     "publishedAt": "2026-12-05T18:36:23+09:00"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "[프로축구2부 PO 전적] 대구 2-0 이랜드",
+     "url": "https://www.yna.co.kr/view/AKR20261205044100007",
+     "publishedAt": "2026-12-05T18:24:14+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-9",
+   "topic": "사회",
+   "title": "Koreans' 'Sushi-zaro' Craze Raises Fears of Diabetes Drug Shortage in Japan",
+   "titleKo": "한국인 '스시자로' 열풍에 일본 당뇨 환자 약 부족 우려",
+   "summary": "As the 'Sushi-zaro' craze, in which Koreans buy Mounjaro in Japan, continues, its maker has warned of supply disruptions for Japanese diabetes patients. The backdrop is a price gap, with the wholesale price in South Korea about five times Japan's.",
+   "why": "The case shows how differences in drug prices and insurance systems between countries create demand for overseas purchases, and how drugs outside normal distribution raise safety concerns.",
+   "paragraphs": [
+    {
+     "en": "U.S. drugmaker Eli Lilly told Britain's Financial Times on Dec. 4 (local time) that the stable supply of medicine to type 2 diabetes patients in Japan could be disrupted. The background is a craze dubbed 'Sushi-zaro,' in which Koreans buy Mounjaro in Japan. The company said it is hard to predict how much supply is flowing out overseas.",
+     "ko": "미국 제약사 일라이 릴리가 4일(현지시간) 영국 파이낸셜타임스에 일본 내 제2형 당뇨병 환자의 안정적인 약 공급에 차질이 생길 수 있다고 밝혔다. 한국인들이 일본에서 마운자로를 구매하는 이른바 '스시자로' 열풍이 배경이다. 회사는 해외로 빠져나가는 물량을 예측하기 어렵다고 했다.",
+     "sents": [
+      {
+       "en": "U.S. drugmaker Eli Lilly told Britain's Financial Times on Dec. 4 (local time) that the stable supply of medicine to type 2 diabetes patients in Japan could be disrupted.",
+       "ko": "미국 제약사 일라이 릴리가 4일(현지시간) 영국 파이낸셜타임스에 일본 내 제2형 당뇨병 환자의 안정적인 약 공급에 차질이 생길 수 있다고 밝혔다."
+      },
+      {
+       "en": "The background is a craze dubbed 'Sushi-zaro,' in which Koreans buy Mounjaro in Japan.",
+       "ko": "한국인들이 일본에서 마운자로를 구매하는 이른바 '스시자로' 열풍이 배경이다."
+      },
+      {
+       "en": "The company said it is hard to predict how much supply is flowing out overseas.",
+       "ko": "회사는 해외로 빠져나가는 물량을 예측하기 어렵다고 했다."
+      }
+     ]
+    },
+    {
+     "en": "Eli Lilly said it sees this not as a simple distribution problem. Instead, it called it a matter of stable supply for Japanese patients and of safety for people using products from outside normal distribution channels. It also cited the price gap as a main reason the drug is being taken abroad.",
+     "ko": "일라이 릴리는 이 일을 단순한 유통 문제로 보지 않는다고 했다. 일본 환자의 안정적 공급과, 정상 유통 경로를 벗어난 제품을 쓰는 사람들의 안전 문제로 본다는 것이다. 가격 차이도 해외 반출의 주요 원인으로 꼽았다.",
+     "sents": [
+      {
+       "en": "Eli Lilly said it sees this not as a simple distribution problem.",
+       "ko": "일라이 릴리는 이 일을 단순한 유통 문제로 보지 않는다고 했다."
+      },
+      {
+       "en": "Instead, it called it a matter of stable supply for Japanese patients and of safety for people using products from outside normal distribution channels.",
+       "ko": "일본 환자의 안정적 공급과, 정상 유통 경로를 벗어난 제품을 쓰는 사람들의 안전 문제로 본다는 것이다."
+      },
+      {
+       "en": "It also cited the price gap as a main reason the drug is being taken abroad.",
+       "ko": "가격 차이도 해외 반출의 주요 원인으로 꼽았다."
+      }
+     ]
+    },
+    {
+     "en": "By wholesale price, Mounjaro in South Korea costs about five times as much as in Japan. In South Korea, national health insurance does not cover it, so the manufacturer and pharmacies set the price. In Japan, it is covered by insurance as a diabetes treatment, and the government sets the drug price. The Japanese government cut insurance drug prices by 25 percent in August, and, according to reports, a weak yen added to the gap.",
+     "ko": "도매가 기준 한국의 마운자로 가격은 일본의 약 5배다. 한국에서는 건강보험이 적용되지 않아 제조사와 약국이 값을 정한다. 일본에서는 당뇨병 치료제로 보험이 적용돼 정부가 약값을 정한다. 일본 정부는 8월 보험 약가를 25% 내렸고, 보도에 따르면 엔화 약세도 겹쳤다.",
+     "sents": [
+      {
+       "en": "By wholesale price, Mounjaro in South Korea costs about five times as much as in Japan.",
+       "ko": "도매가 기준 한국의 마운자로 가격은 일본의 약 5배다."
+      },
+      {
+       "en": "In South Korea, national health insurance does not cover it, so the manufacturer and pharmacies set the price.",
+       "ko": "한국에서는 건강보험이 적용되지 않아 제조사와 약국이 값을 정한다."
+      },
+      {
+       "en": "In Japan, it is covered by insurance as a diabetes treatment, and the government sets the drug price.",
+       "ko": "일본에서는 당뇨병 치료제로 보험이 적용돼 정부가 약값을 정한다."
+      },
+      {
+       "en": "The Japanese government cut insurance drug prices by 25 percent in August, and, according to reports, a weak yen added to the gap.",
+       "ko": "일본 정부는 8월 보험 약가를 25% 내렸고, 보도에 따르면 엔화 약세도 겹쳤다."
+      }
+     ]
+    },
+    {
+     "en": "On Tsushima Island, which is close to Busan, Korean visitors have been increasing since the middle of last month, and similar scenes are appearing in Fukuoka and Tokyo. Mounjaro is a refrigerated medicine that must be stored at 2 to 8 degrees Celsius. As demand for cold-chain delivery surged, Japan Post and Yamato Transport stopped accepting new refrigerated delivery orders in the Hitakatsu area.",
+     "ko": "부산과 가까운 대마도에는 지난달 중순부터 한국인 방문객이 늘었고, 후쿠오카와 도쿄에서도 비슷한 현상이 나타나고 있다. 마운자로는 섭씨 2~8도로 보관해야 하는 냉장 의약품이다. 냉장 배송 수요가 급증하자 일본우편과 야마토운수는 히타카츠 지역의 냉장 배송 신규 접수를 중단했다.",
+     "sents": [
+      {
+       "en": "On Tsushima Island, which is close to Busan, Korean visitors have been increasing since the middle of last month, and similar scenes are appearing in Fukuoka and Tokyo.",
+       "ko": "부산과 가까운 대마도에는 지난달 중순부터 한국인 방문객이 늘었고, 후쿠오카와 도쿄에서도 비슷한 현상이 나타나고 있다."
+      },
+      {
+       "en": "Mounjaro is a refrigerated medicine that must be stored at 2 to 8 degrees Celsius.",
+       "ko": "마운자로는 섭씨 2~8도로 보관해야 하는 냉장 의약품이다."
+      },
+      {
+       "en": "As demand for cold-chain delivery surged, Japan Post and Yamato Transport stopped accepting new refrigerated delivery orders in the Hitakatsu area.",
+       "ko": "냉장 배송 수요가 급증하자 일본우편과 야마토운수는 히타카츠 지역의 냉장 배송 신규 접수를 중단했다."
+      }
+     ]
+    },
+    {
+     "en": "Kenichiro Ueno, Japan's health, labor and welfare minister, said he would work with drugmakers to end the practice of prescribing foreign tourists more than they need for their stay. South Korea's Ministry of Food and Drug Safety is also tracking and cracking down on illegal distribution of obesity drugs.",
+     "ko": "우에노 겐이치로 일본 후생노동상은 외국인 관광객에게 체류 기간을 넘는 분량을 처방하는 관행을 없애기 위해 제약회사들과 협력하겠다고 밝혔다. 한국의 식품의약품안전처도 비만치료제 불법 유통을 추적하고 단속하고 있다.",
+     "sents": [
+      {
+       "en": "Kenichiro Ueno, Japan's health, labor and welfare minister, said he would work with drugmakers to end the practice of prescribing foreign tourists more than they need for their stay.",
+       "ko": "우에노 겐이치로 일본 후생노동상은 외국인 관광객에게 체류 기간을 넘는 분량을 처방하는 관행을 없애기 위해 제약회사들과 협력하겠다고 밝혔다."
+      },
+      {
+       "en": "South Korea's Ministry of Food and Drug Safety is also tracking and cracking down on illegal distribution of obesity drugs.",
+       "ko": "한국의 식품의약품안전처도 비만치료제 불법 유통을 추적하고 단속하고 있다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "craze",
+     "meaning": "열풍, 대유행",
+     "level": 3
+    },
+    {
+     "text": "disrupted",
+     "meaning": "차질이 생긴, 방해받은",
+     "level": 3
+    },
+    {
+     "text": "distribution channels",
+     "meaning": "유통 경로",
+     "level": 3
+    },
+    {
+     "text": "wholesale",
+     "meaning": "도매의",
+     "level": 3
+    },
+    {
+     "text": "insurance",
+     "meaning": "보험",
+     "level": 2
+    },
+    {
+     "text": "weak yen",
+     "meaning": "엔화 약세",
+     "level": 3
+    },
+    {
+     "text": "refrigerated",
+     "meaning": "냉장된",
+     "level": 3
+    },
+    {
+     "text": "surged",
+     "meaning": "급증했다",
+     "level": 3
+    },
+    {
+     "text": "prescribing",
+     "meaning": "처방하는",
+     "level": 3
+    },
+    {
+     "text": "cracking down",
+     "meaning": "단속하는",
+     "level": 3
+    },
+    {
+     "text": "price gap",
+     "meaning": "가격 차이",
+     "level": 2
+    },
+    {
+     "text": "drugmaker",
+     "meaning": "제약사",
+     "level": 2
+    },
+    {
+     "text": "type 2 diabetes",
+     "meaning": "제2형 당뇨병",
+     "level": 3
+    },
+    {
+     "text": "predict",
+     "meaning": "예측하다",
+     "level": 1
+    }
+   ],
+   "sources": [
+    {
+     "name": "경향신문",
+     "title": "마운자로 제조사도 ‘경고’···한국인들 ‘스시자로’ 싹쓸이에 일본 당뇨환자 발동동",
+     "url": "https://www.khan.co.kr/article/202612052010001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-05T20:10:00+09:00"
+    },
+    {
+     "name": "전자신문",
+     "title": "韓日 마운자로 가격 5배 차이…일라이 릴리 “日 당뇨 환자 공급 차질 우려”",
+     "url": "https://www.etnews.com/20261205000050",
+     "publishedAt": "2026-12-05T10:48:16+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "대마도 몰린 한국인 원정대에…마운자로 제조사도 경고",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879132",
+     "publishedAt": "2026-12-05T22:07:00+09:00"
+    },
+    {
+     "name": "한겨레",
+     "title": "‘스시자로’ 원정 열풍에…일본 당뇨 환자들 ‘약 부족’ 우려",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1290669.html"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-10",
+   "topic": "일자리",
+   "title": "Part-Timer's Toast-Making Video Hits 10 Million Views as Isaac Toast Rewards Worker With 5 Million Won",
+   "titleKo": "토스트 만드는 알바 영상 조회수 1000만 회, 이삭토스트 본사가 500만 원 포상",
+   "summary": "A video of a part-time worker making toast from a first-person view, posted by a worker with four years at the same store, has passed 10 million views. Isaac Toast headquarters gave the worker 5 million won in take-home cash and a gift.",
+   "why": "It is a story that may catch the eye of college students who work part-time, since an ordinary day at work drew attention as a video and led to a reward from the company.",
+   "paragraphs": [
+    {
+     "en": "A video shot and posted by a part-time worker at a toast shop has become a big hit online. After views passed 10 million, Isaac Toast headquarters gave the worker 5 million won in cash as a reward.",
+     "ko": "한 토스트 가게에서 일하는 아르바이트생이 찍어 올린 영상이 큰 화제가 됐다. 조회수가 1000만 회를 넘자 이삭토스트 본사가 현금 500만 원을 포상으로 줬다.",
+     "sents": [
+      {
+       "en": "A video shot and posted by a part-time worker at a toast shop has become a big hit online.",
+       "ko": "한 토스트 가게에서 일하는 아르바이트생이 찍어 올린 영상이 큰 화제가 됐다."
+      },
+      {
+       "en": "After views passed 10 million, Isaac Toast headquarters gave the worker 5 million won in cash as a reward.",
+       "ko": "조회수가 1000만 회를 넘자 이삭토스트 본사가 현금 500만 원을 포상으로 줬다."
+      }
+     ]
+    },
+    {
+     "en": "According to reports, the employee has worked at the same store for four years. On Nov. 25, the worker posted a video titled 'Isaac Toast First-Person Part-Timer's View' on a personal YouTube channel. The video, about 15 minutes long, shows the worker grilling bread and eggs, preparing ingredients and wrapping orders while they pile up. As of 3 p.m. on Dec. 5, it had passed 11.83 million views, 100,000 likes and 14,000 comments.",
+     "ko": "보도에 따르면 이 직원은 같은 매장에서 4년째 일하고 있다. 지난달 25일 개인 유튜브 채널에 '이삭토스트 1인칭 알바생 시점' 영상을 올렸다. 약 15분 분량으로, 주문이 몰리는 가운데 빵과 달걀을 굽고 재료를 챙겨 포장해 건네는 과정을 담았다. 5일 오후 3시 기준 조회수는 1183만 회, 좋아요는 10만 개, 댓글은 1만 4000개를 넘었다.",
+     "sents": [
+      {
+       "en": "According to reports, the employee has worked at the same store for four years.",
+       "ko": "보도에 따르면 이 직원은 같은 매장에서 4년째 일하고 있다."
+      },
+      {
+       "en": "On Nov. 25, the worker posted a video titled 'Isaac Toast First-Person Part-Timer's View' on a personal YouTube channel.",
+       "ko": "지난달 25일 개인 유튜브 채널에 '이삭토스트 1인칭 알바생 시점' 영상을 올렸다."
+      },
+      {
+       "en": "The video, about 15 minutes long, shows the worker grilling bread and eggs, preparing ingredients and wrapping orders while they pile up.",
+       "ko": "약 15분 분량으로, 주문이 몰리는 가운데 빵과 달걀을 굽고 재료를 챙겨 포장해 건네는 과정을 담았다."
+      },
+      {
+       "en": "As of 3 p.m. on Dec. 5, it had passed 11.83 million views, 100,000 likes and 14,000 comments.",
+       "ko": "5일 오후 3시 기준 조회수는 1183만 회, 좋아요는 10만 개, 댓글은 1만 4000개를 넘었다."
+      }
+     ]
+    },
+    {
+     "en": "On Dec. 4, Isaac Toast said on its official social media account that it had given the worker 5 million won in cash after taxes, a special gift and an 'Ildangbaek Award.' Headquarters also left a comment on the video, writing that it had pondered how to show up in the view count.",
+     "ko": "이삭토스트는 지난 4일 공식 SNS에서 실수령액 기준 현금 500만 원과 특별한 선물, '일당백상'을 전했다고 밝혔다. 본사는 영상에 댓글을 달아 조회수에 어떻게 등장할지 고민했다고 적기도 했다.",
+     "sents": [
+      {
+       "en": "On Dec. 4, Isaac Toast said on its official social media account that it had given the worker 5 million won in cash after taxes, a special gift and an 'Ildangbaek Award.'",
+       "ko": "이삭토스트는 지난 4일 공식 SNS에서 실수령액 기준 현금 500만 원과 특별한 선물, '일당백상'을 전했다고 밝혔다."
+      },
+      {
+       "en": "Headquarters also left a comment on the video, writing that it had pondered how to show up in the view count.",
+       "ko": "본사는 영상에 댓글을 달아 조회수에 어떻게 등장할지 고민했다고 적기도 했다."
+      }
+     ]
+    },
+    {
+     "en": "In an interview released by headquarters, the employee said the video was shot while keeping open the dream of becoming a creator, so the worker had not expected this much attention. The worker said that when orders pile up, making them in order starting from the first item on the receipt helps reduce mistakes. The worker also credited the store owner for being able to work there for so long. Some viewers even said they bought toast after watching the video.",
+     "ko": "직원은 본사가 공개한 인터뷰에서 크리에이터의 꿈을 열어두고 찍은 영상이라 이 정도 관심은 예상하지 못했다고 말했다. 주문이 몰릴 때는 영수증의 첫 메뉴부터 차례대로 만들면 실수를 줄일 수 있다고 했다. 오래 일할 수 있었던 건 점주 덕이 크다고도 했다. 영상을 보고 토스트를 사 먹었다는 반응도 이어졌다.",
+     "sents": [
+      {
+       "en": "In an interview released by headquarters, the employee said the video was shot while keeping open the dream of becoming a creator, so the worker had not expected this much attention.",
+       "ko": "직원은 본사가 공개한 인터뷰에서 크리에이터의 꿈을 열어두고 찍은 영상이라 이 정도 관심은 예상하지 못했다고 말했다."
+      },
+      {
+       "en": "The worker said that when orders pile up, making them in order starting from the first item on the receipt helps reduce mistakes.",
+       "ko": "주문이 몰릴 때는 영수증의 첫 메뉴부터 차례대로 만들면 실수를 줄일 수 있다고 했다."
+      },
+      {
+       "en": "The worker also credited the store owner for being able to work there for so long.",
+       "ko": "오래 일할 수 있었던 건 점주 덕이 크다고도 했다."
+      },
+      {
+       "en": "Some viewers even said they bought toast after watching the video.",
+       "ko": "영상을 보고 토스트를 사 먹었다는 반응도 이어졌다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "part-time worker",
+     "meaning": "아르바이트생",
+     "level": 1
+    },
+    {
+     "text": "headquarters",
+     "meaning": "본사",
+     "level": 2
+    },
+    {
+     "text": "reward",
+     "meaning": "포상, 보상",
+     "level": 2
+    },
+    {
+     "text": "first-person",
+     "meaning": "1인칭의",
+     "level": 2
+    },
+    {
+     "text": "pile up",
+     "meaning": "쌓이다, 몰리다",
+     "level": 2
+    },
+    {
+     "text": "wrapping",
+     "meaning": "포장하는",
+     "level": 2
+    },
+    {
+     "text": "after taxes",
+     "meaning": "세금을 뗀 뒤(실수령 기준)",
+     "level": 3
+    },
+    {
+     "text": "official",
+     "meaning": "공식적인",
+     "level": 1
+    },
+    {
+     "text": "view count",
+     "meaning": "조회수",
+     "level": 2
+    },
+    {
+     "text": "attention",
+     "meaning": "관심, 주목",
+     "level": 1
+    },
+    {
+     "text": "credited",
+     "meaning": "~의 덕으로 돌렸다",
+     "level": 3
+    },
+    {
+     "text": "store owner",
+     "meaning": "점주",
+     "level": 2
+    },
+    {
+     "text": "hit",
+     "meaning": "히트, 대성공",
+     "level": 1
+    }
+   ],
+   "sources": [
+    {
+     "name": "한겨레",
+     "title": "토스트 굽는 영상 하나로 1000만뷰…본사, 알바생에 500만원 쐈다",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1290665.html"
+    },
+    {
+     "name": "경향신문",
+     "title": "“다 쳐내줄게 얼마든지ㅋ”…이삭토스트 그 알바생, ‘500만원’ 포상",
+     "url": "https://www.khan.co.kr/article/202612051427001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-05T14:27:00+09:00"
+    },
+    {
+     "name": "조선일보",
+     "title": "토스트 굽는 영상이 ‘천만뷰’… 알바생에게 500만원 쐈다",
+     "url": "https://www.chosun.com/national/national_general/2026/12/05/W4JQFSDZRBHADBFYKC3CNF7MNU/",
+     "publishedAt": "2026-12-05T14:33:10+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "토스트 얼마나 잘 굽길래…1000만뷰 터진 알바생에 500만원 포상",
+     "url": "https://www.mk.co.kr/news/society/12226878",
+     "publishedAt": "2026-12-05T15:51:55+09:00"
+    },
+    {
+     "name": "전자신문",
+     "title": "토스트 얼마나 잘구우면…조회수 1000만 찍은 알바생에 500만원 쐈다",
+     "url": "https://www.etnews.com/20261205000104",
+     "publishedAt": "2026-12-05T17:46:35+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-11",
+   "topic": "경제",
+   "title": "Samsung Electronics Reportedly in Final Talks to Acquire U.S. Cooling Specialist Modexus, Bloomberg Says",
+   "titleKo": "블룸버그 \"삼성전자, 미국 냉각 전문업체 모덱서스 인수 막바지 협상\"",
+   "summary": "Bloomberg reported that Samsung Electronics is in the final stages of negotiations to acquire Modexus, a U.S. data center cooling company. No final decision has been made, and the timing could change or the talks could collapse.",
+   "why": "Cooling equipment is emerging as a new growth area as AI data center investment rises, so the report offers a clue to Samsung's business direction that students preparing for the job market can use as a reference.",
+   "paragraphs": [
+    {
+     "en": "Samsung Electronics is reportedly in the final stages of talks to acquire Modexus, a U.S. company formerly known as Modine Manufacturing. The report has not been confirmed by Samsung and remains at the stage of media coverage.",
+     "ko": "삼성전자가 옛 모딘 매뉴팩처링인 미국 모덱서스를 인수하기 위한 협상의 막바지 단계에 있다는 보도가 나왔다. 삼성전자가 확인한 내용은 아니며 아직 언론 보도 단계다.",
+     "sents": [
+      {
+       "en": "Samsung Electronics is reportedly in the final stages of talks to acquire Modexus, a U.S. company formerly known as Modine Manufacturing.",
+       "ko": "삼성전자가 옛 모딘 매뉴팩처링인 미국 모덱서스를 인수하기 위한 협상의 막바지 단계에 있다는 보도가 나왔다."
+      },
+      {
+       "en": "The report has not been confirmed by Samsung and remains at the stage of media coverage.",
+       "ko": "삼성전자가 확인한 내용은 아니며 아직 언론 보도 단계다."
+      }
+     ]
+    },
+    {
+     "en": "According to a Bloomberg report carried by Electronic Times and ZDNet Korea, several people familiar with the matter said the cash deal was being finalized and could be announced as early as next week. However, the sources added that no final decision had been made and that the timing could change or the talks could fall apart. A Samsung official did not respond to a request for comment. The price was not disclosed, and estimates of the deal's size differ from outlet to outlet.",
+     "ko": "전자신문과 지디넷코리아가 전한 블룸버그 보도에 따르면, 복수의 소식통은 현금 인수 거래를 마무리하는 중이며 이르면 다음 주 발표될 수 있다고 말했다. 하지만 소식통들은 최종 결정이 내려지지 않았고 시기가 바뀌거나 협상이 결렬될 가능성도 있다고 덧붙였다. 삼성전자 관계자는 논평 요청에 응하지 않았다. 인수 금액은 공개되지 않았고, 매체별로 전하는 규모 추정도 다르다.",
+     "sents": [
+      {
+       "en": "According to a Bloomberg report carried by Electronic Times and ZDNet Korea, several people familiar with the matter said the cash deal was being finalized and could be announced as early as next week.",
+       "ko": "전자신문과 지디넷코리아가 전한 블룸버그 보도에 따르면, 복수의 소식통은 현금 인수 거래를 마무리하는 중이며 이르면 다음 주 발표될 수 있다고 말했다."
+      },
+      {
+       "en": "However, the sources added that no final decision had been made and that the timing could change or the talks could fall apart.",
+       "ko": "하지만 소식통들은 최종 결정이 내려지지 않았고 시기가 바뀌거나 협상이 결렬될 가능성도 있다고 덧붙였다."
+      },
+      {
+       "en": "A Samsung official did not respond to a request for comment.",
+       "ko": "삼성전자 관계자는 논평 요청에 응하지 않았다."
+      },
+      {
+       "en": "The price was not disclosed, and estimates of the deal's size differ from outlet to outlet.",
+       "ko": "인수 금액은 공개되지 않았고, 매체별로 전하는 규모 추정도 다르다."
+      }
+     ]
+    },
+    {
+     "en": "Modexus is a thermal management company headquartered in the state of Wisconsin. It changed its name last month, and its shares closed at $142.59 in New York trading on Dec. 4, giving it a market value of about $7.6 billion. After the report came out, its shares rose about 65 percent in after-hours trading. Revenue from its data center segment in the July-September quarter was up 95 percent from a year earlier.",
+     "ko": "모덱서스는 미국 위스콘신주에 본사를 둔 열관리 전문 기업이다. 지난달 사명을 바꿨고, 4일 뉴욕 증시 종가는 142.59달러, 시가총액은 약 76억 달러였다. 보도가 나온 뒤 시간외 거래에서는 주가가 약 65% 올랐다. 7~9월 분기 데이터센터 부문 매출은 1년 전보다 95% 늘었다.",
+     "sents": [
+      {
+       "en": "Modexus is a thermal management company headquartered in the state of Wisconsin.",
+       "ko": "모덱서스는 미국 위스콘신주에 본사를 둔 열관리 전문 기업이다."
+      },
+      {
+       "en": "It changed its name last month, and its shares closed at $142.59 in New York trading on Dec. 4, giving it a market value of about $7.6 billion.",
+       "ko": "지난달 사명을 바꿨고, 4일 뉴욕 증시 종가는 142.59달러, 시가총액은 약 76억 달러였다."
+      },
+      {
+       "en": "After the report came out, its shares rose about 65 percent in after-hours trading.",
+       "ko": "보도가 나온 뒤 시간외 거래에서는 주가가 약 65% 올랐다."
+      },
+      {
+       "en": "Revenue from its data center segment in the July-September quarter was up 95 percent from a year earlier.",
+       "ko": "7~9월 분기 데이터센터 부문 매출은 1년 전보다 95% 늘었다."
+      }
+     ]
+    },
+    {
+     "en": "Samsung acquired the German air-conditioning company Flakt Group for 1.5 billion euros last year. It has also expanded its air-conditioning business, including by setting up a joint venture with the U.S. company Lennox in 2024. If the deal goes through, the report said, it could become the largest acquisition in the company's history, surpassing the 2017 purchase of Harman for $8 billion.",
+     "ko": "삼성전자는 지난해 독일 공조 기업 플랙트그룹을 15억 유로에 인수했다. 2024년에는 미국 레녹스와 합작법인을 세우는 등 공조 사업을 넓혀 왔다. 거래가 성사되면 2017년 하만 인수(80억 달러)를 넘는 역대 최대 규모 인수합병이 될 수 있다고 보도는 전했다.",
+     "sents": [
+      {
+       "en": "Samsung acquired the German air-conditioning company Flakt Group for 1.5 billion euros last year.",
+       "ko": "삼성전자는 지난해 독일 공조 기업 플랙트그룹을 15억 유로에 인수했다."
+      },
+      {
+       "en": "It has also expanded its air-conditioning business, including by setting up a joint venture with the U.S. company Lennox in 2024.",
+       "ko": "2024년에는 미국 레녹스와 합작법인을 세우는 등 공조 사업을 넓혀 왔다."
+      },
+      {
+       "en": "If the deal goes through, the report said, it could become the largest acquisition in the company's history, surpassing the 2017 purchase of Harman for $8 billion.",
+       "ko": "거래가 성사되면 2017년 하만 인수(80억 달러)를 넘는 역대 최대 규모 인수합병이 될 수 있다고 보도는 전했다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "acquire",
+     "meaning": "인수하다",
+     "level": 2
+    },
+    {
+     "text": "people familiar with the matter",
+     "meaning": "사정에 정통한 소식통",
+     "level": 3
+    },
+    {
+     "text": "finalized",
+     "meaning": "마무리되는",
+     "level": 2
+    },
+    {
+     "text": "fall apart",
+     "meaning": "결렬되다",
+     "level": 2
+    },
+    {
+     "text": "comment",
+     "meaning": "논평",
+     "level": 2
+    },
+    {
+     "text": "disclosed",
+     "meaning": "공개된",
+     "level": 2
+    },
+    {
+     "text": "thermal management",
+     "meaning": "열관리",
+     "level": 4
+    },
+    {
+     "text": "headquartered",
+     "meaning": "본사를 둔",
+     "level": 3
+    },
+    {
+     "text": "market value",
+     "meaning": "시가총액",
+     "level": 3
+    },
+    {
+     "text": "after-hours trading",
+     "meaning": "시간외 거래",
+     "level": 4
+    },
+    {
+     "text": "joint venture",
+     "meaning": "합작법인",
+     "level": 3
+    },
+    {
+     "text": "goes through",
+     "meaning": "성사되다",
+     "level": 3
+    },
+    {
+     "text": "surpassing",
+     "meaning": "넘어서는",
+     "level": 3
+    },
+    {
+     "text": "segment",
+     "meaning": "(사업) 부문",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "전자신문",
+     "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
+     "url": "https://www.etnews.com/20261205000074",
+     "publishedAt": "2026-12-05T14:34:22+09:00"
+    },
+    {
+     "name": "지디넷코리아",
+     "title": "\"삼성전자, 美냉각업체 모덱서스 20조 인수 임박\"…역대 최대 M&A",
+     "url": "https://zdnet.co.kr/view/?no=20261205163358",
+     "publishedAt": "2026-12-05T21:25:48+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-12",
+   "topic": "국제",
+   "title": "New COVID-19 Variant Nicknamed Perijove Spreads in North America, Highly Transmissible but Severity Unclear",
+   "titleKo": "북미에서 퍼지는 코로나19 새 변이 '페리조브', 전염력은 높지만 중증도는 불분명",
+   "summary": "The COVID-19 variant PJ.2.1, nicknamed Perijove, is spreading quickly in the United States and Canada. The World Health Organization rates the additional public health risk posed by the variant as low.",
+   "why": "Overseas disease trends are useful for college students planning to study or travel abroad, and when reading variant news it helps to distinguish the figures from the assessments of health agencies.",
+   "paragraphs": [
+    {
+     "en": "The COVID-19 variant PJ.2.1 is spreading rapidly, mainly in the United States and Canada. Its nickname, Perijove, comes from an astronomical term for the point in an orbit around Jupiter where an object is closest to the planet. The Washington Post and CNN reported the news on Dec. 4 (U.S. time).",
+     "ko": "코로나19 변이 PJ.2.1이 미국과 캐나다를 중심으로 빠르게 퍼지고 있다. 별칭인 '페리조브'는 목성 궤도에서 행성과 가장 가까워지는 지점을 뜻하는 천문학 용어에서 따왔다. 미국 워싱턴포스트와 CNN이 4일(현지시간) 이 소식을 전했다.",
+     "sents": [
+      {
+       "en": "The COVID-19 variant PJ.2.1 is spreading rapidly, mainly in the United States and Canada.",
+       "ko": "코로나19 변이 PJ.2.1이 미국과 캐나다를 중심으로 빠르게 퍼지고 있다."
+      },
+      {
+       "en": "Its nickname, Perijove, comes from an astronomical term for the point in an orbit around Jupiter where an object is closest to the planet.",
+       "ko": "별칭인 '페리조브'는 목성 궤도에서 행성과 가장 가까워지는 지점을 뜻하는 천문학 용어에서 따왔다."
+      },
+      {
+       "en": "The Washington Post and CNN reported the news on Dec. 4 (U.S. time).",
+       "ko": "미국 워싱턴포스트와 CNN이 4일(현지시간) 이 소식을 전했다."
+      }
+     ]
+    },
+    {
+     "en": "According to the World Health Organization, the variant's share of U.S. samples rose from 1.4 percent in August to 13.8 percent in October. The U.S. Centers for Disease Control and Prevention counted the variant in about 20 percent of samples as of Oct. 24. Reports said wastewater surveillance data also showed high coronavirus levels across the country, with some states at the \"very high\" level.",
+     "ko": "세계보건기구에 따르면 미국 검체 가운데 이 변이의 비중은 8월 1.4%에서 10월 13.8%로 늘었다. 미국 질병통제예방센터는 10월 24일 기준 검체의 약 20%가 이 변이였다고 집계했다. 보도에 따르면 하수 감시 자료에서도 코로나바이러스 수치가 미국 전역에서 높게 나타났고, 일부 주는 '매우 높음' 단계다.",
+     "sents": [
+      {
+       "en": "According to the World Health Organization, the variant's share of U.S. samples rose from 1.4 percent in August to 13.8 percent in October.",
+       "ko": "세계보건기구에 따르면 미국 검체 가운데 이 변이의 비중은 8월 1.4%에서 10월 13.8%로 늘었다."
+      },
+      {
+       "en": "The U.S. Centers for Disease Control and Prevention counted the variant in about 20 percent of samples as of Oct. 24.",
+       "ko": "미국 질병통제예방센터는 10월 24일 기준 검체의 약 20%가 이 변이였다고 집계했다."
+      },
+      {
+       "en": "Reports said wastewater surveillance data also showed high coronavirus levels across the country, with some states at the \"very high\" level.",
+       "ko": "보도에 따르면 하수 감시 자료에서도 코로나바이러스 수치가 미국 전역에서 높게 나타났고, 일부 주는 '매우 높음' 단계다."
+      }
+     ]
+    },
+    {
+     "en": "The variant was observed to bind well to the ACE2 receptor, which the virus uses to enter human cells. A researcher at the Johns Hopkins Center for Health Security explained that there are about 24 changes in its spike protein. However, the same researcher said that spreading well does not mean making people sicker.",
+     "ko": "이 변이는 바이러스가 사람 세포에 들어갈 때 쓰는 ACE2 수용체에 잘 붙는 것으로 관찰됐다. 존스홉킨스 보건안보센터 연구원은 스파이크 단백질에 24개가량의 변화가 있다고 설명했다. 다만 잘 퍼진다는 사실이 더 심하게 아프다는 뜻은 아니라고 같은 연구원이 말했다.",
+     "sents": [
+      {
+       "en": "The variant was observed to bind well to the ACE2 receptor, which the virus uses to enter human cells.",
+       "ko": "이 변이는 바이러스가 사람 세포에 들어갈 때 쓰는 ACE2 수용체에 잘 붙는 것으로 관찰됐다."
+      },
+      {
+       "en": "A researcher at the Johns Hopkins Center for Health Security explained that there are about 24 changes in its spike protein.",
+       "ko": "존스홉킨스 보건안보센터 연구원은 스파이크 단백질에 24개가량의 변화가 있다고 설명했다."
+      },
+      {
+       "en": "However, the same researcher said that spreading well does not mean making people sicker.",
+       "ko": "다만 잘 퍼진다는 사실이 더 심하게 아프다는 뜻은 아니라고 같은 연구원이 말했다."
+      }
+     ]
+    },
+    {
+     "en": "On Nov. 19, the World Health Organization classified the variant as a \"variant under monitoring\" and rated the additional public health risk as low. Symptoms were reported to be similar to earlier COVID-19 and may include fever, chills, cough, sore throat, shortness of breath and loss of taste or smell.",
+     "ko": "세계보건기구는 지난달 19일 이 변이를 '모니터링 대상 변이'로 분류했고, 추가적인 공중보건 위험은 낮은 수준으로 평가했다. 증상은 기존 코로나19와 비슷해 발열, 오한, 기침, 인후통, 호흡곤란, 미각·후각 상실 등이 나타날 수 있다고 보도됐다.",
+     "sents": [
+      {
+       "en": "On Nov. 19, the World Health Organization classified the variant as a \"variant under monitoring\" and rated the additional public health risk as low.",
+       "ko": "세계보건기구는 지난달 19일 이 변이를 '모니터링 대상 변이'로 분류했고, 추가적인 공중보건 위험은 낮은 수준으로 평가했다."
+      },
+      {
+       "en": "Symptoms were reported to be similar to earlier COVID-19 and may include fever, chills, cough, sore throat, shortness of breath and loss of taste or smell.",
+       "ko": "증상은 기존 코로나19와 비슷해 발열, 오한, 기침, 인후통, 호흡곤란, 미각·후각 상실 등이 나타날 수 있다고 보도됐다."
+      }
+     ]
+    },
+    {
+     "en": "Researchers are still studying whether existing vaccines work against the variant. According to reports, researchers at Columbia University in the United States plan to begin experiments within weeks using blood from people who received the latest vaccine. Experts said that the number of hospitalized patients deserves more attention than the share of detected cases.",
+     "ko": "기존 백신이 효과가 있는지는 아직 연구 중이다. 보도에 따르면 미국 컬럼비아대 연구진이 몇 주 안에 최신 백신 접종자의 혈액으로 실험을 시작할 예정이다. 전문가들은 검출 비율보다 입원 환자 규모를 눈여겨봐야 한다고 말했다.",
+     "sents": [
+      {
+       "en": "Researchers are still studying whether existing vaccines work against the variant.",
+       "ko": "기존 백신이 효과가 있는지는 아직 연구 중이다."
+      },
+      {
+       "en": "According to reports, researchers at Columbia University in the United States plan to begin experiments within weeks using blood from people who received the latest vaccine.",
+       "ko": "보도에 따르면 미국 컬럼비아대 연구진이 몇 주 안에 최신 백신 접종자의 혈액으로 실험을 시작할 예정이다."
+      },
+      {
+       "en": "Experts said that the number of hospitalized patients deserves more attention than the share of detected cases.",
+       "ko": "전문가들은 검출 비율보다 입원 환자 규모를 눈여겨봐야 한다고 말했다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "variant",
+     "meaning": "변이",
+     "level": 2
+    },
+    {
+     "text": "spreading",
+     "meaning": "퍼지는",
+     "level": 1
+    },
+    {
+     "text": "bind",
+     "meaning": "결합하다, 붙다",
+     "level": 3
+    },
+    {
+     "text": "samples",
+     "meaning": "검체",
+     "level": 2
+    },
+    {
+     "text": "wastewater",
+     "meaning": "하수",
+     "level": 3
+    },
+    {
+     "text": "surveillance",
+     "meaning": "감시",
+     "level": 3
+    },
+    {
+     "text": "receptor",
+     "meaning": "수용체",
+     "level": 4
+    },
+    {
+     "text": "spike protein",
+     "meaning": "스파이크 단백질",
+     "level": 4
+    },
+    {
+     "text": "public health",
+     "meaning": "공중보건",
+     "level": 3
+    },
+    {
+     "text": "classified",
+     "meaning": "분류했다",
+     "level": 2
+    },
+    {
+     "text": "chills",
+     "meaning": "오한",
+     "level": 2
+    },
+    {
+     "text": "shortness of breath",
+     "meaning": "호흡곤란",
+     "level": 3
+    },
+    {
+     "text": "vaccines",
+     "meaning": "백신",
+     "level": 1
+    },
+    {
+     "text": "hospitalized",
+     "meaning": "입원한",
+     "level": 3
+    },
+    {
+     "text": "detected",
+     "meaning": "검출된",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "경향신문",
+     "title": "북미서 새 코로나 변이 ‘페리조브’ 확산···전염력은 높은데 중증도는 확인 안돼",
+     "url": "https://www.khan.co.kr/article/202612051018001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-05T10:18:00+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "코로나19 새 변이 '페리조브' 확산…\"美 검출 비율 두 달 새 10배\"",
+     "url": "https://www.hankyung.com/article/2026120513457",
+     "publishedAt": "2026-12-05T16:42:17+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-13",
+   "topic": "문화",
+   "title": "Veteran Stage Actor Lee Ho-jae, Who Spent More Than 60 Years in Theater, Dies at 85",
+   "titleKo": "60여 년 무대를 지킨 원로 연극배우 이호재, 85세로 별세",
+   "summary": "Veteran stage actor Lee Ho-jae died at about 7:39 p.m. on Dec. 5 at the age of 85. The remaining performances of his final play, staged by the National Theater Company of Korea, have been tentatively suspended.",
+   "why": "With the final run of an actor who spent his whole life on stage now halted, there is a story here for college students who enjoy the performing arts.",
+   "paragraphs": [
+    {
+     "en": "Veteran stage actor Lee Ho-jae died at about 7:39 p.m. on Dec. 5. He was 85. The National Theater Company of Korea announced the news.",
+     "ko": "원로 연극배우 이호재 씨가 5일 오후 7시 39분께 세상을 떠났다. 향년 85세다. 국립극단이 이 소식을 전했다.",
+     "sents": [
+      {
+       "en": "Veteran stage actor Lee Ho-jae died at about 7:39 p.m. on Dec. 5.",
+       "ko": "원로 연극배우 이호재 씨가 5일 오후 7시 39분께 세상을 떠났다."
+      },
+      {
+       "en": "He was 85.",
+       "ko": "향년 85세다."
+      },
+      {
+       "en": "The National Theater Company of Korea announced the news.",
+       "ko": "국립극단이 이 소식을 전했다."
+      }
+     ]
+    },
+    {
+     "en": "According to the company, Lee's condition worsened sharply on the morning of Dec. 5, and he went to a hospital, where he died that evening. The company canceled the afternoon performance on Dec. 5 of \"Anthropolis V: Antigone/Epilogue,\" in which he was appearing, and said the remaining shows would be tentatively suspended. Lee played Tiresias in the production, and the evening performance on Dec. 4 was his final stage appearance.",
+     "ko": "국립극단에 따르면 고인은 5일 오전 몸 상태가 급격히 나빠져 병원을 찾았고, 그날 저녁 숨을 거뒀다. 극단은 출연 중이던 '안트로폴리스V 안티고네/에필로그'의 5일 낮 공연을 취소하고, 남은 회차를 잠정 중단한다고 밝혔다. 고인은 이 작품에서 테이레시아스 역을 맡았고, 4일 저녁 공연이 마지막 무대가 됐다.",
+     "sents": [
+      {
+       "en": "According to the company, Lee's condition worsened sharply on the morning of Dec. 5, and he went to a hospital, where he died that evening.",
+       "ko": "국립극단에 따르면 고인은 5일 오전 몸 상태가 급격히 나빠져 병원을 찾았고, 그날 저녁 숨을 거뒀다."
+      },
+      {
+       "en": "The company canceled the afternoon performance on Dec. 5 of \"Anthropolis V: Antigone/Epilogue,\" in which he was appearing, and said the remaining shows would be tentatively suspended.",
+       "ko": "극단은 출연 중이던 '안트로폴리스V 안티고네/에필로그'의 5일 낮 공연을 취소하고, 남은 회차를 잠정 중단한다고 밝혔다."
+      },
+      {
+       "en": "Lee played Tiresias in the production, and the evening performance on Dec. 4 was his final stage appearance.",
+       "ko": "고인은 이 작품에서 테이레시아스 역을 맡았고, 4일 저녁 공연이 마지막 무대가 됐다."
+      }
+     ]
+    },
+    {
+     "en": "Born in Seoul in 1941, Lee began his theater career as a member of the first class of the Korea Theater Academy and made his debut in 1963 in \"Of Mice and Men.\" His breakout work was the one-man play \"Medicine Seller\" by the playwright Oh Tae-suk in 1973, which was staged more than 1,000 times. From 1975 to 1980, he was a member of the National Theater Company and played lead roles in works including \"Waiting for Godot.\"",
+     "ko": "고인은 1941년 서울에서 태어나 한국연극아카데미 1기생으로 연극을 시작했고, 1963년 '생쥐와 인간'으로 데뷔했다. 1973년 오태석 작가의 1인극 '약장수'는 출세작으로 꼽히며 1천 회 넘게 공연됐다. 1975년부터 1980년까지 국립극단 단원으로 '고도를 기다리며' 등에서 주연을 맡았다.",
+     "sents": [
+      {
+       "en": "Born in Seoul in 1941, Lee began his theater career as a member of the first class of the Korea Theater Academy and made his debut in 1963 in \"Of Mice and Men.\"",
+       "ko": "고인은 1941년 서울에서 태어나 한국연극아카데미 1기생으로 연극을 시작했고, 1963년 '생쥐와 인간'으로 데뷔했다."
+      },
+      {
+       "en": "His breakout work was the one-man play \"Medicine Seller\" by the playwright Oh Tae-suk in 1973, which was staged more than 1,000 times.",
+       "ko": "1973년 오태석 작가의 1인극 '약장수'는 출세작으로 꼽히며 1천 회 넘게 공연됐다."
+      },
+      {
+       "en": "From 1975 to 1980, he was a member of the National Theater Company and played lead roles in works including \"Waiting for Godot.\"",
+       "ko": "1975년부터 1980년까지 국립극단 단원으로 '고도를 기다리며' 등에서 주연을 맡았다."
+      }
+     ]
+    },
+    {
+     "en": "He also worked in film and television, appearing in \"The Priests,\" \"Default,\" \"Stranger\" and \"Mr. Sunshine,\" among others. He was elected a member of the National Academy of Arts in 2018 and received the Bogwan Order of Cultural Merit in 2011. He also won the Baeksang Arts Awards, the Lee Hae-rang Theater Award and the Dong-A Theater Award, among others.",
+     "ko": "영화와 드라마에서도 활동해 '검은 사제들', '국가부도의 날', '비밀의 숲', '미스터 션샤인' 등에 출연했다. 2018년 대한민국예술원 회원으로 뽑혔고 2011년 보관문화훈장을 받았다. 백상예술대상과 이해랑연극상, 동아연극상 등도 받았다.",
+     "sents": [
+      {
+       "en": "He also worked in film and television, appearing in \"The Priests,\" \"Default,\" \"Stranger\" and \"Mr. Sunshine,\" among others.",
+       "ko": "영화와 드라마에서도 활동해 '검은 사제들', '국가부도의 날', '비밀의 숲', '미스터 션샤인' 등에 출연했다."
+      },
+      {
+       "en": "He was elected a member of the National Academy of Arts in 2018 and received the Bogwan Order of Cultural Merit in 2011.",
+       "ko": "2018년 대한민국예술원 회원으로 뽑혔고 2011년 보관문화훈장을 받았다."
+      },
+      {
+       "en": "He also won the Baeksang Arts Awards, the Lee Hae-rang Theater Award and the Dong-A Theater Award, among others.",
+       "ko": "백상예술대상과 이해랑연극상, 동아연극상 등도 받았다."
+      }
+     ]
+    },
+    {
+     "en": "A memorial altar is to be set up at Seoul National University Hospital, and the funeral procession will be held on Dec. 8. The National Theater Company said it would announce its future performance schedule and follow-up measures through its official website and social media.",
+     "ko": "빈소는 서울대병원에 마련될 예정이고 발인은 8일이다. 국립극단은 앞으로의 공연 일정과 후속 조치를 공식 홈페이지와 SNS로 안내하겠다고 했다.",
+     "sents": [
+      {
+       "en": "A memorial altar is to be set up at Seoul National University Hospital, and the funeral procession will be held on Dec. 8.",
+       "ko": "빈소는 서울대병원에 마련될 예정이고 발인은 8일이다."
+      },
+      {
+       "en": "The National Theater Company said it would announce its future performance schedule and follow-up measures through its official website and social media.",
+       "ko": "국립극단은 앞으로의 공연 일정과 후속 조치를 공식 홈페이지와 SNS로 안내하겠다고 했다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "veteran",
+     "meaning": "원로의, 베테랑",
+     "level": 2
+    },
+    {
+     "text": "stage",
+     "meaning": "무대",
+     "level": 1
+    },
+    {
+     "text": "tentatively",
+     "meaning": "잠정적으로",
+     "level": 3
+    },
+    {
+     "text": "suspended",
+     "meaning": "중단된",
+     "level": 2
+    },
+    {
+     "text": "worsened",
+     "meaning": "나빠졌다",
+     "level": 2
+    },
+    {
+     "text": "sharply",
+     "meaning": "급격히",
+     "level": 2
+    },
+    {
+     "text": "breakout",
+     "meaning": "출세(성공의 계기)",
+     "level": 3
+    },
+    {
+     "text": "one-man play",
+     "meaning": "1인극",
+     "level": 2
+    },
+    {
+     "text": "lead roles",
+     "meaning": "주연",
+     "level": 2
+    },
+    {
+     "text": "elected",
+     "meaning": "뽑혔다",
+     "level": 1
+    },
+    {
+     "text": "Order of Cultural Merit",
+     "meaning": "문화훈장",
+     "level": 3
+    },
+    {
+     "text": "funeral procession",
+     "meaning": "발인",
+     "level": 3
+    },
+    {
+     "text": "follow-up measures",
+     "meaning": "후속 조치",
+     "level": 3
+    },
+    {
+     "text": "debut",
+     "meaning": "데뷔",
+     "level": 1
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261205054452005",
+     "publishedAt": "2026-12-06T01:33:42+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "생의 마지막까지 무대에 …원로배우 이호재 별세",
+     "url": "https://www.khan.co.kr/article/202612060317001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-06T03:17:00+09:00"
+    },
+    {
+     "name": "연합뉴스 속보",
+     "title": "원로 연극배우 이호재 별세…'햄릿'·'에쿠우스' 출연",
+     "url": "https://www.yna.co.kr/view/AKR20261205054400005",
+     "publishedAt": "2026-12-05T23:35:01+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-06-am-14",
+   "topic": "교육·대학",
+   "title": "Korean IB Education Society Urges Essay-Type Questions and Absolute Grading on the CSAT in New Statement",
+   "titleKo": "한국IB교육학회, 수능에 서·논술형과 절대평가 도입 촉구하는 성명 발표",
+   "summary": "The Korean Society for IB Education will release a statement on reforming the CSAT assessment system at a conference at Kyungpook National University on Dec. 5. It asks that the draft of the National Education Development Plan, due within the year, include essay-type questions and a move to absolute grading.",
+   "why": "If the CSAT changes, exam preparation and classroom teaching could change along with it, so the debate is of interest to students who will take the test in the future.",
+   "paragraphs": [
+    {
+     "en": "The Korean Society for International Baccalaureate (IB) Education is issuing a statement on reforming the College Scholastic Ability Test (CSAT) assessment system. It plans to announce the statement officially in the name of its expanded council of current and former presidents at its 2026 fall conference at Kyungpook National University on Dec. 5.",
+     "ko": "한국국제바칼로레아(IB)교육학회가 수능 평가체제 개편에 관한 성명서를 낸다. 5일 경북대에서 열리는 2026년 추계학술대회에서 전·현직 확대 회장단 이름으로 공식 발표할 예정이다.",
+     "sents": [
+      {
+       "en": "The Korean Society for International Baccalaureate (IB) Education is issuing a statement on reforming the College Scholastic Ability Test (CSAT) assessment system.",
+       "ko": "한국국제바칼로레아(IB)교육학회가 수능 평가체제 개편에 관한 성명서를 낸다."
+      },
+      {
+       "en": "It plans to announce the statement officially in the name of its expanded council of current and former presidents at its 2026 fall conference at Kyungpook National University on Dec. 5.",
+       "ko": "5일 경북대에서 열리는 2026년 추계학술대회에서 전·현직 확대 회장단 이름으로 공식 발표할 예정이다."
+      }
+     ]
+    },
+    {
+     "en": "As a follow-up to a proposal it submitted in August, the society asks that the draft of the National Education Development Plan, due within the year, include a plan for CSAT reform. The statement contains five demands. The first two are to change the CSAT into a test that assesses the target competencies of the national curriculum and to state clearly in the draft the shift to essay-type questions.",
+     "ko": "학회는 지난 8월 낸 건의문의 후속 조치로, 연내 발표 예정인 국가교육발전계획 시안에 수능 개편 방안을 담아 달라고 요청한다. 성명에는 5대 요구사항이 들어 있다. 국가교육과정의 목표 역량을 평가하는 수능으로 바꾸고, 서·논술형 도입 전환을 시안에 분명히 적으라는 게 앞의 두 가지다.",
+     "sents": [
+      {
+       "en": "As a follow-up to a proposal it submitted in August, the society asks that the draft of the National Education Development Plan, due within the year, include a plan for CSAT reform.",
+       "ko": "학회는 지난 8월 낸 건의문의 후속 조치로, 연내 발표 예정인 국가교육발전계획 시안에 수능 개편 방안을 담아 달라고 요청한다."
+      },
+      {
+       "en": "The statement contains five demands.",
+       "ko": "성명에는 5대 요구사항이 들어 있다."
+      },
+      {
+       "en": "The first two are to change the CSAT into a test that assesses the target competencies of the national curriculum and to state clearly in the draft the shift to essay-type questions.",
+       "ko": "국가교육과정의 목표 역량을 평가하는 수능으로 바꾸고, 서·논술형 도입 전환을 시안에 분명히 적으라는 게 앞의 두 가지다."
+      }
+     ]
+    },
+    {
+     "en": "The remaining demands are for the CSAT and school grades to check the same target competencies together through essay-type questions, oral exams and performance assessments. They also call for a national scoring system so that grading results are reproducible within an acceptable margin of error, and for laying the groundwork for a shift to criterion-referenced absolute grading. The society cited as grounds the finding that, in deliberations by the National Education Commission's citizen participation committee, 55.5 percent favored essay-type questions, higher than the 41.7 percent who opposed them.",
+     "ko": "나머지는 수능과 내신이 같은 목표 역량을 서·논술형, 구술, 수행평가 등으로 함께 확인하게 하자는 것이다. 채점 결과가 허용 오차 범위 안에서 되풀이되도록 국가 차원의 채점 체계를 만들고, 준거 기반 절대평가로 전환할 기반을 마련하자는 것이다. 학회는 국가교육위원회 국민참여위원회 숙의에서 서·논술형 도입 찬성이 55.5%로 반대 41.7%보다 높았다는 점을 근거로 들었다.",
+     "sents": [
+      {
+       "en": "The remaining demands are for the CSAT and school grades to check the same target competencies together through essay-type questions, oral exams and performance assessments.",
+       "ko": "나머지는 수능과 내신이 같은 목표 역량을 서·논술형, 구술, 수행평가 등으로 함께 확인하게 하자는 것이다."
+      },
+      {
+       "en": "They also call for a national scoring system so that grading results are reproducible within an acceptable margin of error, and for laying the groundwork for a shift to criterion-referenced absolute grading.",
+       "ko": "채점 결과가 허용 오차 범위 안에서 되풀이되도록 국가 차원의 채점 체계를 만들고, 준거 기반 절대평가로 전환할 기반을 마련하자는 것이다."
+      },
+      {
+       "en": "The society cited as grounds the finding that, in deliberations by the National Education Commission's citizen participation committee, 55.5 percent favored essay-type questions, higher than the 41.7 percent who opposed them.",
+       "ko": "학회는 국가교육위원회 국민참여위원회 숙의에서 서·논술형 도입 찬성이 55.5%로 반대 41.7%보다 높았다는 점을 근거로 들었다."
+      }
+     ]
+    },
+    {
+     "en": "Eleven current and former leaders took part in the statement, including Song Jin-woong, a distinguished professor at Seoul National University, and Kang Hyun-seok, a professor at Kyungpook National University. The conference on the same day is being held under the theme \"Directions for Future National Curriculum and Assessment: Challenges and Plans for IB Application.\"",
+     "ko": "성명에는 송진웅 서울대 특임교수, 강현석 경북대 교수 등 전·현직 회장단 11명이 참여했다. 같은 날 학술대회는 '미래 국가교육과정과 평가의 방향: IB 적용의 과제와 방안'을 주제로 열린다.",
+     "sents": [
+      {
+       "en": "Eleven current and former leaders took part in the statement, including Song Jin-woong, a distinguished professor at Seoul National University, and Kang Hyun-seok, a professor at Kyungpook National University.",
+       "ko": "성명에는 송진웅 서울대 특임교수, 강현석 경북대 교수 등 전·현직 회장단 11명이 참여했다."
+      },
+      {
+       "en": "The conference on the same day is being held under the theme \"Directions for Future National Curriculum and Assessment: Challenges and Plans for IB Application.\"",
+       "ko": "같은 날 학술대회는 '미래 국가교육과정과 평가의 방향: IB 적용의 과제와 방안'을 주제로 열린다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "reforming",
+     "meaning": "개편하는",
+     "level": 2
+    },
+    {
+     "text": "assessment",
+     "meaning": "평가",
+     "level": 2
+    },
+    {
+     "text": "expanded",
+     "meaning": "확대된",
+     "level": 2
+    },
+    {
+     "text": "follow-up",
+     "meaning": "후속 조치",
+     "level": 3
+    },
+    {
+     "text": "proposal",
+     "meaning": "건의, 제안",
+     "level": 2
+    },
+    {
+     "text": "draft",
+     "meaning": "시안, 초안",
+     "level": 2
+    },
+    {
+     "text": "demands",
+     "meaning": "요구사항",
+     "level": 2
+    },
+    {
+     "text": "curriculum",
+     "meaning": "교육과정",
+     "level": 2
+    },
+    {
+     "text": "essay-type",
+     "meaning": "논술형의",
+     "level": 2
+    },
+    {
+     "text": "oral exams",
+     "meaning": "구술시험",
+     "level": 2
+    },
+    {
+     "text": "performance assessments",
+     "meaning": "수행평가",
+     "level": 3
+    },
+    {
+     "text": "margin of error",
+     "meaning": "허용 오차",
+     "level": 3
+    },
+    {
+     "text": "criterion-referenced",
+     "meaning": "준거 기반의",
+     "level": 4
+    },
+    {
+     "text": "absolute grading",
+     "meaning": "절대평가",
+     "level": 3
+    },
+    {
+     "text": "deliberations",
+     "meaning": "숙의",
+     "level": 4
+    },
+    {
+     "text": "opposed",
+     "meaning": "반대했다",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "한국대학신문",
+     "title": "한국IB교육학회, 수능 개편 성명 발표…서·논술형 도입 촉구",
+     "url": "https://news.unn.net/news/articleView.html?idxno=602062",
+     "publishedAt": "2026-12-04T17:57:00+09:00"
+    }
+   ]
+  }
+ ]
+}
