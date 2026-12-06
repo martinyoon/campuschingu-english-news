@@ -75468,5 +75468,1095 @@
     "meaning": "응, 그래",
     "level": 0,
     "added": "2026-12-06-pm"
+  },
+  "rac": {
+    "meaning": "영국왕립자동차클럽(RAC)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "pearce": {
+    "meaning": "사이먼 피어스(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "sponsorship": {
+    "meaning": "후원, 스폰서십",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "vc": {
+    "meaning": "벤처캐피털(VC)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "four-dimensional": {
+    "meaning": "4차원의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "ksoc": {
+    "meaning": "대한체육회(KSOC)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "radan": {
+    "meaning": "라단(이란 경찰청장)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "overspend": {
+    "meaning": "초과 지출(하다)",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "soriano": {
+    "meaning": "페란 소리아노(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "unleaded": {
+    "meaning": "무연 휘발유",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "akram": {
+    "meaning": "아크람(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "break-even": {
+    "meaning": "손익분기(점)의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "chumillas": {
+    "meaning": "추미야스(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "disprove": {
+    "meaning": "반증하다",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "etzioni": {
+    "meaning": "오렌 에치오니(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "foreign-player": {
+    "meaning": "외국인 선수",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "half-point": {
+    "meaning": "0.5포인트",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "iflscience": {
+    "meaning": "IFLScience(과학 매체)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "khovanov": {
+    "meaning": "미하일 호바노프(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "kink": {
+    "meaning": "꼬임, 문제점",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "matilda": {
+    "meaning": "마틸다(인명, 호주 민요)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "mid-december": {
+    "meaning": "12월 중순",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "newsquawk": {
+    "meaning": "뉴스쿼크(금융 뉴스 매체)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "non-consensual": {
+    "meaning": "동의 없는",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "sahlmann": {
+    "meaning": "요하네스 잘만(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "sankei": {
+    "meaning": "산케이(일본 신문)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "scooter": {
+    "meaning": "스쿠터",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "slok": {
+    "meaning": "슬록(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "ticketlink": {
+    "meaning": "티켓링크(예매 플랫폼)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "tiffany": {
+    "meaning": "티파니(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "unarmed": {
+    "meaning": "비무장의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "age-inappropriate": {
+    "meaning": "연령에 부적절한",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "ai-attributed": {
+    "meaning": "AI 탓으로 돌려진",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "ai-blamed": {
+    "meaning": "AI 탓으로 지목된",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "all-sky": {
+    "meaning": "전천(하늘 전체)의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "anti-government": {
+    "meaning": "반정부의",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "appendix": {
+    "meaning": "부록",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "archdiocese": {
+    "meaning": "대교구",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "asda": {
+    "meaning": "아스다(영국 슈퍼마켓)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "australian-born": {
+    "meaning": "호주 태생의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "axa": {
+    "meaning": "악사(보험사)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "barbaric": {
+    "meaning": "야만적인",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "barchart": {
+    "meaning": "바차트(금융 정보 업체)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "belem": {
+    "meaning": "벨렝(브라질 도시)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "birth-year": {
+    "meaning": "출생 연도",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "blameworthy": {
+    "meaning": "비난받아 마땅한",
+    "level": 4,
+    "added": "2026-12-07-am"
+  },
+  "bls": {
+    "meaning": "미국 노동통계국(BLS)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "brinker": {
+    "meaning": "닐 브링커(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "broglio": {
+    "meaning": "브로글리오(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "burgundy": {
+    "meaning": "적갈색, 부르고뉴",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "bustamante": {
+    "meaning": "부스타만테(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "camera-and-voice": {
+    "meaning": "카메라와 음성의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "capability-based": {
+    "meaning": "능력 기반의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "child-focused": {
+    "meaning": "아동 중심의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "climate-finance": {
+    "meaning": "기후 금융",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "coinpaper": {
+    "meaning": "코인페이퍼(암호화폐 매체)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "colby": {
+    "meaning": "콜비(미국 국방차관, 인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "command-line": {
+    "meaning": "명령줄",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "commence": {
+    "meaning": "시작하다",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "consumer-products": {
+    "meaning": "소비재",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "court-martial": {
+    "meaning": "군법회의, 군사재판",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "crash-land": {
+    "meaning": "불시착하다",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "cross-agency": {
+    "meaning": "기관 간의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "daikin": {
+    "meaning": "다이킨(일본 기업)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "data-entry": {
+    "meaning": "데이터 입력",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "democratic-led": {
+    "meaning": "민주당 주도의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "deseret": {
+    "meaning": "데저렛(미국 매체)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "differential": {
+    "meaning": "미분의, 차등의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "dishonesty": {
+    "meaning": "부정직",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "disproof": {
+    "meaning": "반증",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "draftee": {
+    "meaning": "징집병",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "dream-come-true": {
+    "meaning": "꿈이 이루어진",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "dweller": {
+    "meaning": "거주자",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "earth-like": {
+    "meaning": "지구와 비슷한",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "elvis": {
+    "meaning": "엘비스 프레슬리(미국 가수)",
+    "level": 0,
+    "added": "2026-12-07-am"
+  },
+  "emitter": {
+    "meaning": "배출국, 배출원",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "end-of-december": {
+    "meaning": "12월 말",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "engine-capacity": {
+    "meaning": "엔진 배기량",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "eviscerate": {
+    "meaning": "무력화하다, 내장을 꺼내다",
+    "level": 4,
+    "added": "2026-12-07-am"
+  },
+  "exchange-traded": {
+    "meaning": "거래소에서 거래되는",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "fastest-rising": {
+    "meaning": "가장 빠르게 상승하는",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "fill-up": {
+    "meaning": "가득 채우기, 주유",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "five-alarm": {
+    "meaning": "대형 화재 수준의, 매우 심각한",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "forecourt": {
+    "meaning": "주유소, 앞뜰",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "foresee": {
+    "meaning": "예견하다, 내다보다",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "glanceable": {
+    "meaning": "한눈에 볼 수 있는",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "government-formed": {
+    "meaning": "정부가 구성한",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "government-ordered": {
+    "meaning": "정부가 명령한",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "gracious": {
+    "meaning": "품위 있는, 너그러운",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "grok-linked": {
+    "meaning": "그록(xAI 챗봇)과 관련된",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "grok-related": {
+    "meaning": "그록(xAI 챗봇)과 관련된",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "gun-background-check": {
+    "meaning": "총기 구매자 신원조회",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "gun-law": {
+    "meaning": "총기법",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "hateful": {
+    "meaning": "증오에 찬, 혐오스러운",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "headwind": {
+    "meaning": "역풍, 맞바람",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "heat-management": {
+    "meaning": "열 관리",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "high-impact": {
+    "meaning": "영향력이 큰",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "highest-ranking": {
+    "meaning": "최고위의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "homology": {
+    "meaning": "호몰로지(위상수학), 상동성",
+    "level": 4,
+    "added": "2026-12-07-am"
+  },
+  "hotly": {
+    "meaning": "격렬하게, 뜨겁게",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "jihadist": {
+    "meaning": "지하드주의자, 이슬람 무장 세력의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "job-seeker": {
+    "meaning": "구직자",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "lean-verified": {
+    "meaning": "린(Lean) 증명 도구로 검증된",
+    "level": 4,
+    "added": "2026-12-07-am"
+  },
+  "lifer": {
+    "meaning": "평생 그 일을 한 사람, 종신형 수감자",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "light-touch": {
+    "meaning": "가벼운 규제의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "llp": {
+    "meaning": "유한책임 파트너십",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "local-accent": {
+    "meaning": "현지 억양의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "localize": {
+    "meaning": "국지화하다, 현지화하다",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "long-arm": {
+    "meaning": "장총(긴 소총)류의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "make-believe": {
+    "meaning": "가상의 것, 상상 놀이",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "mankind": {
+    "meaning": "인류",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "menorah": {
+    "meaning": "메노라(유대교 촛대)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "miami-based": {
+    "meaning": "마이애미에 본사를 둔",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "modestly": {
+    "meaning": "소폭으로, 적당히",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "motorway": {
+    "meaning": "고속도로(영국)",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "muddy": {
+    "meaning": "흐리게 하다, 진흙투성이의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "multi-file": {
+    "meaning": "여러 파일의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "negotiable": {
+    "meaning": "협상 가능한",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "non-cuda": {
+    "meaning": "CUDA(엔비디아 GPU 기술)가 아닌",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "mazda": {
+    "meaning": "마쓰다(일본 자동차 회사)",
+    "level": 0,
+    "added": "2026-12-07-am"
+  },
+  "lbc": {
+    "meaning": "LBC(영국 라디오 방송)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "natixis": {
+    "meaning": "나티시스(프랑스 투자은행)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "lennox": {
+    "meaning": "레녹스(미국 냉난방 기업)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "harman": {
+    "meaning": "하만(미국 오디오·전장 기업)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "leavenworth": {
+    "meaning": "리븐워스(미국 캔자스주 군기지)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "mexicali": {
+    "meaning": "멕시칼리(멕시코 도시)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "gimenez": {
+    "meaning": "카를로스 히메네스(미국 정치인)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "non-executive": {
+    "meaning": "비상임의, 비집행의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "non-repeating": {
+    "meaning": "반복되지 않는",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "nonconsenting": {
+    "meaning": "동의하지 않은",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "nonfarm": {
+    "meaning": "비농업의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "notorious": {
+    "meaning": "악명 높은",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "nudity": {
+    "meaning": "누드, 알몸",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "olive-green": {
+    "meaning": "올리브색의",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "one-million-token": {
+    "meaning": "100만 토큰 규모의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "one-month": {
+    "meaning": "한 달간의",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "one-of-a-kind": {
+    "meaning": "하나뿐인, 독특한",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "oren": {
+    "meaning": "오렌(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "organise": {
+    "meaning": "조직하다, 준비하다",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "over-the-counter": {
+    "meaning": "처방전 없이 파는, 장외의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "overhiring": {
+    "meaning": "과잉 채용",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "panmure": {
+    "meaning": "판뮤어(Panmure Liberum, 금융사)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "perelman": {
+    "meaning": "그리고리 페렐만(러시아 수학자)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "patchier": {
+    "meaning": "더 고르지 못한",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "peles": {
+    "meaning": "펠레스(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "politicized": {
+    "meaning": "정치화된",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "polluters": {
+    "meaning": "오염 유발자",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "posebiec": {
+    "meaning": "잭 포지비에크(미국 인플루언서)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "post-ipo": {
+    "meaning": "기업공개 이후의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "preselects": {
+    "meaning": "미리 선정하다",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "procter": {
+    "meaning": "프록터(P&G, 미국 기업)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "product-supply": {
+    "meaning": "제품 공급",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "psychiatrist": {
+    "meaning": "정신과 의사",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "public-facing": {
+    "meaning": "대외 공개용의, 대민의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "pure-play": {
+    "meaning": "전문 사업만 하는",
+    "level": 4,
+    "added": "2026-12-07-am"
+  },
+  "puri": {
+    "meaning": "아자이 푸리(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "rabbi": {
+    "meaning": "랍비(유대교 율법학자)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "racine": {
+    "meaning": "라신(미국 위스콘신주 도시)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "razor": {
+    "meaning": "면도기, 면도날",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "re-evaluating": {
+    "meaning": "재평가하다",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "re-signed": {
+    "meaning": "재계약했다",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "re-translate": {
+    "meaning": "다시 번역하다",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "recalculation": {
+    "meaning": "재계산",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "regretfully": {
+    "meaning": "유감스럽게도",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "reisch": {
+    "meaning": "니키 라이시(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "research-level": {
+    "meaning": "연구 수준의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "reskilled": {
+    "meaning": "재교육하다",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "responsive": {
+    "meaning": "반응하는, 즉각 대응하는",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "restated": {
+    "meaning": "다시 말하다, 수정 발표하다",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "retested": {
+    "meaning": "재시험하다",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "reuters-sourced": {
+    "meaning": "로이터 출처의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "rials": {
+    "meaning": "리알(이란 통화)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "rightfully": {
+    "meaning": "정당하게",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "roach": {
+    "meaning": "제프리 로치(인물), 바퀴벌레",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "rolf": {
+    "meaning": "롤프(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "rosier": {
+    "meaning": "더 낙관적인",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "ruth": {
+    "meaning": "베이브 루스(미국 야구 선수)",
+    "level": 0,
+    "added": "2026-12-07-am"
+  },
+  "sajid": {
+    "meaning": "사지드(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "sanchit": {
+    "meaning": "산치트(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "scouted": {
+    "meaning": "물색하다, 정찰하다",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "secret-ballot": {
+    "meaning": "비밀투표",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "security-related": {
+    "meaning": "보안 관련의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "senator-elect": {
+    "meaning": "상원의원 당선인",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "sergeant": {
+    "meaning": "병장, 하사관",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "sernau": {
+    "meaning": "루크 서나우(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "shashank": {
+    "meaning": "샤샹크(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "shinjiro": {
+    "meaning": "신지로(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "six-point": {
+    "meaning": "6점의, 6개 항목의",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "skype": {
+    "meaning": "스카이프(화상통화 서비스)",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "slovik": {
+    "meaning": "에디 슬로빅(미군 병사)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "smale": {
+    "meaning": "스티븐 스메일(미국 수학자)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "smaller-scale": {
+    "meaning": "소규모의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "soviet-era": {
+    "meaning": "소련 시대의",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "sparsely": {
+    "meaning": "드물게, 희박하게",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "spherical": {
+    "meaning": "구형의",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "sriram": {
+    "meaning": "스리람(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "staff-only": {
+    "meaning": "직원 전용의",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "static": {
+    "meaning": "정적인, 정전기",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "stock-keeping": {
+    "meaning": "재고 관리",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "strapped": {
+    "meaning": "돈이 부족한, 묶인",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "subfield": {
+    "meaning": "하위 분야",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "sufganiyah": {
+    "meaning": "수프가니야(하누카 도넛)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "tanner": {
+    "meaning": "태너(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "tasnim": {
+    "meaning": "타스님(이란 통신사)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "tatooine-like": {
+    "meaning": "타투인 같은(스타워즈 행성)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "terabytes": {
+    "meaning": "테라바이트",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "three-hour": {
+    "meaning": "3시간의",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "timothewos": {
+    "meaning": "게디온 티모테워스(에티오피아 외무장관)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "topological": {
+    "meaning": "위상수학의",
+    "level": 4,
+    "added": "2026-12-07-am"
+  },
+  "torch": {
+    "meaning": "횃불, 손전등",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "torsten": {
+    "meaning": "토르스텐(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "toure": {
+    "meaning": "야야 투레(전 축구선수)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "trash-carrying": {
+    "meaning": "쓰레기를 나르는",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "triangulum": {
+    "meaning": "삼각형자리",
+    "level": 4,
+    "added": "2026-12-07-am"
+  },
+  "tried-and-tested": {
+    "meaning": "검증된",
+    "level": 2,
+    "added": "2026-12-07-am"
+  },
+  "tripathi": {
+    "meaning": "트리파티(인물)",
+    "level": 3,
+    "added": "2026-12-07-am"
+  },
+  "trump-era": {
+    "meaning": "트럼프 시대의",
+    "level": 1,
+    "added": "2026-12-07-am"
+  },
+  "truthful": {
+    "meaning": "진실한, 정직한",
+    "level": 2,
+    "added": "2026-12-07-am"
   }
 }
