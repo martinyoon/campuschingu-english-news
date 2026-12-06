@@ -620,6 +620,431 @@
      "text": "auditor",
      "meaning": "감사인",
      "level": 3
+    },
+    {
+     "text": "researchers",
+     "meaning": "연구원들",
+     "level": 1
+    },
+    {
+     "text": "independently",
+     "meaning": "독자적으로, 각자 따로",
+     "level": 2
+    },
+    {
+     "text": "artificial",
+     "meaning": "인공의",
+     "level": 1
+    },
+    {
+     "text": "intelligence",
+     "meaning": "지능",
+     "level": 1
+    },
+    {
+     "text": "uncover",
+     "meaning": "밝혀내다, 발견하다",
+     "level": 2
+    },
+    {
+     "text": "mathematical",
+     "meaning": "수학적인",
+     "level": 1
+    },
+    {
+     "text": "coverage",
+     "meaning": "보도",
+     "level": 2
+    },
+    {
+     "text": "identify",
+     "meaning": "(구체적으로) 밝히다, 특정하다",
+     "level": 2
+    },
+    {
+     "text": "algorithms",
+     "meaning": "알고리즘(연산 절차)",
+     "level": 2
+    },
+    {
+     "text": "flaws",
+     "meaning": "결함, 허점",
+     "level": 2
+    },
+    {
+     "text": "underlying",
+     "meaning": "근본적인, 기저에 있는",
+     "level": 2
+    },
+    {
+     "text": "mathematics",
+     "meaning": "수학",
+     "level": 1
+    },
+    {
+     "text": "disclose",
+     "meaning": "공개하다",
+     "level": 2
+    },
+    {
+     "text": "identified",
+     "meaning": "발견한, 확인한",
+     "level": 2
+    },
+    {
+     "text": "restricted",
+     "meaning": "제한한",
+     "level": 2
+    },
+    {
+     "text": "findings",
+     "meaning": "연구 결과, 발견 내용",
+     "level": 2
+    },
+    {
+     "text": "tightened",
+     "meaning": "강화했다",
+     "level": 2
+    },
+    {
+     "text": "warning",
+     "meaning": "경고",
+     "level": 1
+    },
+    {
+     "text": "discoveries",
+     "meaning": "발견(된 사실)",
+     "level": 2
+    },
+    {
+     "text": "pose",
+     "meaning": "(위협을) 제기하다",
+     "level": 3
+    },
+    {
+     "text": "significant",
+     "meaning": "상당한, 중대한",
+     "level": 2
+    },
+    {
+     "text": "sensitive",
+     "meaning": "민감한, 기밀의",
+     "level": 2
+    },
+    {
+     "text": "Infrastructure",
+     "meaning": "기반 시설",
+     "level": 2
+    },
+    {
+     "text": "demonstrated",
+     "meaning": "입증한, 보여준",
+     "level": 2
+    },
+    {
+     "text": "capability",
+     "meaning": "능력",
+     "level": 2
+    },
+    {
+     "text": "previously",
+     "meaning": "이전에",
+     "level": 2
+    },
+    {
+     "text": "unsolved",
+     "meaning": "미해결의",
+     "level": 2
+    },
+    {
+     "text": "consulting",
+     "meaning": "협의하다",
+     "level": 2
+    },
+    {
+     "text": "assessed",
+     "meaning": "평가했다",
+     "level": 2
+    },
+    {
+     "text": "widespread",
+     "meaning": "광범위한",
+     "level": 2
+    },
+    {
+     "text": "urged",
+     "meaning": "촉구했다",
+     "level": 2
+    },
+    {
+     "text": "upgrade",
+     "meaning": "업그레이드하다, 개선하다",
+     "level": 1
+    },
+    {
+     "text": "withstand",
+     "meaning": "견뎌내다",
+     "level": 3
+    },
+    {
+     "text": "guidance",
+     "meaning": "(정부의) 지침",
+     "level": 2
+    },
+    {
+     "text": "organizations",
+     "meaning": "기관, 조직",
+     "level": 1
+    },
+    {
+     "text": "accelerate",
+     "meaning": "가속화하다",
+     "level": 2
+    },
+    {
+     "text": "critical",
+     "meaning": "핵심적인, 중요한",
+     "level": 2
+    },
+    {
+     "text": "advised",
+     "meaning": "권고해 왔다",
+     "level": 2
+    },
+    {
+     "text": "adopt",
+     "meaning": "도입하다, 채택하다",
+     "level": 2
+    },
+    {
+     "text": "Financial",
+     "meaning": "금융의",
+     "level": 2
+    },
+    {
+     "text": "reacted",
+     "meaning": "반응했다",
+     "level": 1
+    },
+    {
+     "text": "sharply",
+     "meaning": "급격히",
+     "level": 2
+    },
+    {
+     "text": "fell",
+     "meaning": "하락했다",
+     "level": 1
+    },
+    {
+     "text": "cryptocurrency",
+     "meaning": "암호화폐",
+     "level": 2
+    },
+    {
+     "text": "recovered",
+     "meaning": "회복했다",
+     "level": 2
+    },
+    {
+     "text": "considerable",
+     "meaning": "상당한",
+     "level": 2
+    },
+    {
+     "text": "noon",
+     "meaning": "정오",
+     "level": 1
+    },
+    {
+     "text": "professionals",
+     "meaning": "전문가들",
+     "level": 2
+    },
+    {
+     "text": "crypto",
+     "meaning": "암호화폐",
+     "level": 2
+    },
+    {
+     "text": "over-reacting",
+     "meaning": "과잉 반응하는",
+     "level": 3
+    },
+    {
+     "text": "alert",
+     "meaning": "경보, 경고",
+     "level": 2
+    },
+    {
+     "text": "coders",
+     "meaning": "코드 개발자들",
+     "level": 2
+    },
+    {
+     "text": "promptly",
+     "meaning": "신속히",
+     "level": 2
+    },
+    {
+     "text": "quantum-resistant",
+     "meaning": "양자 컴퓨터에 견디는",
+     "level": 3
+    },
+    {
+     "text": "timeline",
+     "meaning": "(예상) 시간표, 시기",
+     "level": 2
+    },
+    {
+     "text": "insisted",
+     "meaning": "강력히 주장했다",
+     "level": 2
+    },
+    {
+     "text": "defences",
+     "meaning": "방어 체계",
+     "level": 2
+    },
+    {
+     "text": "development",
+     "meaning": "개발",
+     "level": 1
+    },
+    {
+     "text": "alarmed",
+     "meaning": "불안해하는",
+     "level": 2
+    },
+    {
+     "text": "confirmation",
+     "meaning": "(사실) 확인",
+     "level": 2
+    },
+    {
+     "text": "influential",
+     "meaning": "영향력 있는",
+     "level": 2
+    },
+    {
+     "text": "virtually",
+     "meaning": "사실상",
+     "level": 2
+    },
+    {
+     "text": "rumor",
+     "meaning": "소문",
+     "level": 2
+    },
+    {
+     "text": "underpins",
+     "meaning": "뒷받침하다, 근간을 이루다",
+     "level": 3
+    },
+    {
+     "text": "rely",
+     "meaning": "의존하다",
+     "level": 2
+    },
+    {
+     "text": "depend",
+     "meaning": "의존하다",
+     "level": 1
+    },
+    {
+     "text": "longstanding",
+     "meaning": "오래된",
+     "level": 2
+    },
+    {
+     "text": "hackers",
+     "meaning": "해커들",
+     "level": 1
+    },
+    {
+     "text": "encrypted",
+     "meaning": "암호화된",
+     "level": 2
+    },
+    {
+     "text": "published",
+     "meaning": "발표된, 게재된",
+     "level": 2
+    },
+    {
+     "text": "theoretical",
+     "meaning": "이론상의",
+     "level": 2
+    },
+    {
+     "text": "quantum",
+     "meaning": "양자(의)",
+     "level": 2
+    },
+    {
+     "text": "involve",
+     "meaning": "수반하다, 필요로 하다",
+     "level": 2
+    },
+    {
+     "text": "atoms",
+     "meaning": "원자",
+     "level": 1
+    },
+    {
+     "text": "estimated",
+     "meaning": "추정되는",
+     "level": 2
+    },
+    {
+     "text": "practically",
+     "meaning": "사실상, 현실적으로",
+     "level": 2
+    },
+    {
+     "text": "discourage",
+     "meaning": "단념시키다, 막다",
+     "level": 2
+    },
+    {
+     "text": "widely",
+     "meaning": "널리",
+     "level": 1
+    },
+    {
+     "text": "officials",
+     "meaning": "당국자들",
+     "level": 2
+    },
+    {
+     "text": "milestones",
+     "meaning": "이정표, 주요 단계",
+     "level": 2
+    },
+    {
+     "text": "announced",
+     "meaning": "발표한",
+     "level": 1
+    },
+    {
+     "text": "publication",
+     "meaning": "발표, 출간",
+     "level": 2
+    },
+    {
+     "text": "cryptographers",
+     "meaning": "암호학자들",
+     "level": 3
+    },
+    {
+     "text": "reviews",
+     "meaning": "검토, 평가",
+     "level": 2
+    },
+    {
+     "text": "emerge",
+     "meaning": "드러나다",
+     "level": 2
     }
    ],
    "views": [
@@ -1480,6 +1905,196 @@
      "text": "wireless communications",
      "meaning": "무선통신",
      "level": 2
+    },
+    {
+     "text": "overseas",
+     "meaning": "해외의",
+     "level": 1
+    },
+    {
+     "text": "widen",
+     "meaning": "(격차 등을) 확대하다",
+     "level": 2
+    },
+    {
+     "text": "association",
+     "meaning": "협회",
+     "level": 1
+    },
+    {
+     "text": "estimates",
+     "meaning": "추정하다",
+     "level": 2
+    },
+    {
+     "text": "predicts",
+     "meaning": "예측하다",
+     "level": 2
+    },
+    {
+     "text": "shortage",
+     "meaning": "부족",
+     "level": 2
+    },
+    {
+     "text": "eases",
+     "meaning": "(부족이) 완화되다",
+     "level": 2
+    },
+    {
+     "text": "Persistent",
+     "meaning": "지속적인",
+     "level": 2
+    },
+    {
+     "text": "imbalances",
+     "meaning": "불균형",
+     "level": 3
+    },
+    {
+     "text": "Excluding",
+     "meaning": "~을 제외하면",
+     "level": 2
+    },
+    {
+     "text": "boom",
+     "meaning": "호황",
+     "level": 2
+    },
+    {
+     "text": "chipmaker",
+     "meaning": "반도체 제조업체",
+     "level": 2
+    },
+    {
+     "text": "servers",
+     "meaning": "서버(컴퓨터)",
+     "level": 1
+    },
+    {
+     "text": "tripled",
+     "meaning": "3배로 늘었다",
+     "level": 2
+    },
+    {
+     "text": "carriers",
+     "meaning": "운반선",
+     "level": 2
+    },
+    {
+     "text": "equipment",
+     "meaning": "장비",
+     "level": 1
+    },
+    {
+     "text": "adoption",
+     "meaning": "도입, 채택",
+     "level": 2
+    },
+    {
+     "text": "Automobile",
+     "meaning": "자동차",
+     "level": 1
+    },
+    {
+     "text": "expand",
+     "meaning": "확대하다",
+     "level": 2
+    },
+    {
+     "text": "production",
+     "meaning": "생산",
+     "level": 1
+    },
+    {
+     "text": "United States",
+     "meaning": "미국",
+     "level": 0
+    },
+    {
+     "text": "amid",
+     "meaning": "~가운데, ~속에서",
+     "level": 2
+    },
+    {
+     "text": "tighter",
+     "meaning": "더 엄격한",
+     "level": 2
+    },
+    {
+     "text": "restrictions",
+     "meaning": "제한",
+     "level": 2
+    },
+    {
+     "text": "global",
+     "meaning": "세계적인",
+     "level": 1
+    },
+    {
+     "text": "Petroleum",
+     "meaning": "석유",
+     "level": 2
+    },
+    {
+     "text": "uncertainty",
+     "meaning": "불확실성",
+     "level": 2
+    },
+    {
+     "text": "Hong Ji-sang",
+     "meaning": "홍지상(한국무역협회 무역동향분석실장)",
+     "level": 3
+    },
+    {
+     "text": "sustain",
+     "meaning": "유지하다, 지속시키다",
+     "level": 3
+    },
+    {
+     "text": "warned",
+     "meaning": "경고했다",
+     "level": 2
+    },
+    {
+     "text": "considerable",
+     "meaning": "상당한",
+     "level": 3
+    },
+    {
+     "text": "urged",
+     "meaning": "촉구했다",
+     "level": 2
+    },
+    {
+     "text": "exporters",
+     "meaning": "수출업체",
+     "level": 2
+    },
+    {
+     "text": "broaden",
+     "meaning": "넓히다, 확대하다",
+     "level": 2
+    },
+    {
+     "text": "robotics",
+     "meaning": "로봇공학",
+     "level": 2
+    },
+    {
+     "text": "biotechnology",
+     "meaning": "생명공학",
+     "level": 3
+    },
+    {
+     "text": "destination",
+     "meaning": "(수출) 대상지, 목적지",
+     "level": 2
+    },
+    {
+     "text": "exceeded",
+     "meaning": "넘어섰다",
+     "level": 2
     }
    ]
   },
@@ -2115,6 +2730,306 @@
      "text": "overloaded",
      "meaning": "과부하가 걸린",
      "level": 3
+    },
+    {
+     "text": "investigation",
+     "meaning": "조사, 수사",
+     "level": 1
+    },
+    {
+     "text": "span",
+     "meaning": "기간",
+     "level": 1
+    },
+    {
+     "text": "drones",
+     "meaning": "드론, 무인기",
+     "level": 1
+    },
+    {
+     "text": "fighter",
+     "meaning": "전투(용)의",
+     "level": 1
+    },
+    {
+     "text": "jets",
+     "meaning": "제트기",
+     "level": 1
+    },
+    {
+     "text": "Officials",
+     "meaning": "당국자들",
+     "level": 1
+    },
+    {
+     "text": "anonymously",
+     "meaning": "익명으로",
+     "level": 2
+    },
+    {
+     "text": "investigating",
+     "meaning": "조사하고 있는",
+     "level": 2
+    },
+    {
+     "text": "withdrew",
+     "meaning": "철회했다",
+     "level": 2
+    },
+    {
+     "text": "spokesperson",
+     "meaning": "대변인",
+     "level": 2
+    },
+    {
+     "text": "headquarters",
+     "meaning": "사령부, 본부",
+     "level": 2
+    },
+    {
+     "text": "missile",
+     "meaning": "미사일",
+     "level": 1
+    },
+    {
+     "text": "Guardian",
+     "meaning": "가디언(영국 신문)",
+     "level": 1
+    },
+    {
+     "text": "correspondent",
+     "meaning": "특파원, 담당 기자",
+     "level": 2
+    },
+    {
+     "text": "Barbara Starr",
+     "meaning": "바버라 스타(전 CNN 국방부 출입기자)",
+     "level": 3
+    },
+    {
+     "text": "indication",
+     "meaning": "징후, 조짐",
+     "level": 2
+    },
+    {
+     "text": "significantly",
+     "meaning": "크게, 상당히",
+     "level": 2
+    },
+    {
+     "text": "Separately",
+     "meaning": "별도로",
+     "level": 2
+    },
+    {
+     "text": "violations",
+     "meaning": "위반 행위",
+     "level": 2
+    },
+    {
+     "text": "unauthorized",
+     "meaning": "허가받지 않은",
+     "level": 3
+    },
+    {
+     "text": "cargo",
+     "meaning": "화물",
+     "level": 1
+    },
+    {
+     "text": "vessels",
+     "meaning": "선박들",
+     "level": 2
+    },
+    {
+     "text": "slip",
+     "meaning": "몰래 빠져나가다",
+     "level": 3
+    },
+    {
+     "text": "independently",
+     "meaning": "독립적으로",
+     "level": 2
+    },
+    {
+     "text": "verified",
+     "meaning": "사실로 검증된",
+     "level": 3
+    },
+    {
+     "text": "anchored",
+     "meaning": "정박해 있는",
+     "level": 3
+    },
+    {
+     "text": "extinguished",
+     "meaning": "진화된, 꺼진",
+     "level": 3
+    },
+    {
+     "text": "naval",
+     "meaning": "해군의",
+     "level": 2
+    },
+    {
+     "text": "ease",
+     "meaning": "완화하다",
+     "level": 2
+    },
+    {
+     "text": "pressure",
+     "meaning": "압박, 부담",
+     "level": 1
+    },
+    {
+     "text": "global",
+     "meaning": "세계적인",
+     "level": 1
+    },
+    {
+     "text": "waterway",
+     "meaning": "수로, 해협",
+     "level": 2
+    },
+    {
+     "text": "heavily",
+     "meaning": "심하게, 대규모로",
+     "level": 2
+    },
+    {
+     "text": "United States",
+     "meaning": "미국",
+     "level": 0
+    },
+    {
+     "text": "reopen",
+     "meaning": "다시 열다, 재개방하다",
+     "level": 2
+    },
+    {
+     "text": "Negotiators",
+     "meaning": "협상 대표들",
+     "level": 2
+    },
+    {
+     "text": "proposal",
+     "meaning": "제안",
+     "level": 2
+    },
+    {
+     "text": "reportedly",
+     "meaning": "보도에 따르면",
+     "level": 2
+    },
+    {
+     "text": "official",
+     "meaning": "고위 당국자",
+     "level": 2
+    },
+    {
+     "text": "commercial",
+     "meaning": "상업용의, 민간의",
+     "level": 2
+    },
+    {
+     "text": "uranium",
+     "meaning": "우라늄(핵물질)",
+     "level": 3
+    },
+    {
+     "text": "domestically",
+     "meaning": "국내에서, 자체적으로",
+     "level": 3
+    },
+    {
+     "text": "civilian",
+     "meaning": "민간의, 비군사적인",
+     "level": 2
+    },
+    {
+     "text": "enrichment",
+     "meaning": "(우라늄) 농축",
+     "level": 3
+    },
+    {
+     "text": "inspection",
+     "meaning": "사찰, 검증",
+     "level": 2
+    },
+    {
+     "text": "resisted",
+     "meaning": "반대해 왔다",
+     "level": 3
+    },
+    {
+     "text": "stockpile",
+     "meaning": "비축량, 보유량",
+     "level": 3
+    },
+    {
+     "text": "participants",
+     "meaning": "참가자들",
+     "level": 2
+    },
+    {
+     "text": "Majed al-Ansari",
+     "meaning": "마지드 알안사리(카타르 외무부 대변인)",
+     "level": 3
+    },
+    {
+     "text": "Gulf",
+     "meaning": "걸프(페르시아만 연안)",
+     "level": 2
+    },
+    {
+     "text": "economic",
+     "meaning": "경제적인",
+     "level": 1
+    },
+    {
+     "text": "threatened",
+     "meaning": "위협받는",
+     "level": 2
+    },
+    {
+     "text": "assess",
+     "meaning": "평가하다",
+     "level": 2
+    },
+    {
+     "text": "Al Jazeera",
+     "meaning": "알자지라(카타르 방송사)",
+     "level": 1
+    },
+    {
+     "text": "resolve",
+     "meaning": "해결하다",
+     "level": 2
+    },
+    {
+     "text": "rockets",
+     "meaning": "로켓탄",
+     "level": 1
+    },
+    {
+     "text": "cited",
+     "meaning": "언급했다",
+     "level": 2
+    },
+    {
+     "text": "absence",
+     "meaning": "부재, 결여",
+     "level": 2
+    },
+    {
+     "text": "meantime",
+     "meaning": "그사이, 한편",
+     "level": 2
+    },
+    {
+     "text": "diplomacy",
+     "meaning": "외교",
+     "level": 2
     }
    ]
   },
@@ -2709,6 +3624,156 @@
      "text": "Chinese",
      "meaning": "중국의",
      "level": 0
+    },
+    {
+     "text": "whom",
+     "meaning": "누구를 (he meant의 목적어)",
+     "level": 2
+    },
+    {
+     "text": "remarks",
+     "meaning": "발언, 언급",
+     "level": 1
+    },
+    {
+     "text": "signals",
+     "meaning": "(대화 의향 등의) 신호",
+     "level": 2
+    },
+    {
+     "text": "willingness",
+     "meaning": "기꺼이 하려는 의향",
+     "level": 2
+    },
+    {
+     "text": "restart",
+     "meaning": "(회담을) 재개하다",
+     "level": 1
+    },
+    {
+     "text": "arises",
+     "meaning": "(기회가) 생기다, 발생하다",
+     "level": 2
+    },
+    {
+     "text": "agreement",
+     "meaning": "(비핵화) 합의",
+     "level": 1
+    },
+    {
+     "text": "United States",
+     "meaning": "미국",
+     "level": 0
+    },
+    {
+     "text": "prospect",
+     "meaning": "(회담의) 가능성, 전망",
+     "level": 2
+    },
+    {
+     "text": "conference",
+     "meaning": "(공관장) 회의",
+     "level": 1
+    },
+    {
+     "text": "openness",
+     "meaning": "(대화에 대한) 열린 자세",
+     "level": 2
+    },
+    {
+     "text": "stance",
+     "meaning": "(적대적) 입장, 태도",
+     "level": 2
+    },
+    {
+     "text": "peninsula",
+     "meaning": "한반도",
+     "level": 1
+    },
+    {
+     "text": "self-described",
+     "meaning": "스스로 ~라 칭하는",
+     "level": 3
+    },
+    {
+     "text": "foster",
+     "meaning": "(여건을) 조성하다, 촉진하다",
+     "level": 3
+    },
+    {
+     "text": "constructive",
+     "meaning": "건설적인",
+     "level": 2
+    },
+    {
+     "text": "dialogue",
+     "meaning": "대화",
+     "level": 1
+    },
+    {
+     "text": "trust-building",
+     "meaning": "신뢰 구축",
+     "level": 2
+    },
+    {
+     "text": "allies",
+     "meaning": "동맹국들 (한국과 미국)",
+     "level": 1
+    },
+    {
+     "text": "assessments",
+     "meaning": "(회담에 대한) 평가, 분석",
+     "level": 2
+    },
+    {
+     "text": "renewed",
+     "meaning": "재개된, 새로워진 (협력)",
+     "level": 2
+    },
+    {
+     "text": "officials",
+     "meaning": "관리들, 당국자들",
+     "level": 1
+    },
+    {
+     "text": "official",
+     "meaning": "(외교부) 당국자, 관리",
+     "level": 1
+    },
+    {
+     "text": "separately",
+     "meaning": "별도로",
+     "level": 1
+    },
+    {
+     "text": "consultations",
+     "meaning": "협의, 협상",
+     "level": 3
+    },
+    {
+     "text": "investigation",
+     "meaning": "(무역법 301조) 조사",
+     "level": 2
+    },
+    {
+     "text": "impose",
+     "meaning": "(관세를) 부과하다",
+     "level": 2
+    },
+    {
+     "text": "response",
+     "meaning": "대응, 보복 조치로서의 대응",
+     "level": 1
+    },
+    {
+     "text": "unreasonable",
+     "meaning": "불합리한",
+     "level": 2
+    },
+    {
+     "text": "investment",
+     "meaning": "(반도체 분야) 투자",
+     "level": 1
     }
    ]
   },
@@ -3155,6 +4220,151 @@
      "text": "KBS World",
      "meaning": "KBS 월드(한국 공영방송 영어 서비스)",
      "level": 0
+    },
+    {
+     "text": "rattled",
+     "meaning": "동요시켰다, 불안하게 만들었다",
+     "level": 3
+    },
+    {
+     "text": "slipping",
+     "meaning": "(지수가) 밀려 내려가는",
+     "level": 2
+    },
+    {
+     "text": "climbed",
+     "meaning": "상승했다",
+     "level": 1
+    },
+    {
+     "text": "consecutive",
+     "meaning": "연속적인",
+     "level": 2
+    },
+    {
+     "text": "global",
+     "meaning": "세계적인",
+     "level": 1
+    },
+    {
+     "text": "artificial",
+     "meaning": "인공의",
+     "level": 1
+    },
+    {
+     "text": "intelligence",
+     "meaning": "지능",
+     "level": 1
+    },
+    {
+     "text": "extended",
+     "meaning": "(손실을) 이어갔다, 확대했다",
+     "level": 2
+    },
+    {
+     "text": "deepening",
+     "meaning": "(하락폭이) 깊어지는",
+     "level": 2
+    },
+    {
+     "text": "KRX",
+     "meaning": "한국거래소",
+     "level": 3
+    },
+    {
+     "text": "activated",
+     "meaning": "(제도를) 발동했다",
+     "level": 2
+    },
+    {
+     "text": "suspending",
+     "meaning": "일시 중단하는",
+     "level": 2
+    },
+    {
+     "text": "triggered",
+     "meaning": "발동되는",
+     "level": 2
+    },
+    {
+     "text": "Sidecars",
+     "meaning": "사이드카(프로그램 매매 일시 정지 제도)",
+     "level": 3
+    },
+    {
+     "text": "Analysts",
+     "meaning": "분석가들",
+     "level": 2
+    },
+    {
+     "text": "renewed",
+     "meaning": "다시 불러일으켰다",
+     "level": 2
+    },
+    {
+     "text": "lingering",
+     "meaning": "계속 남아 있는",
+     "level": 3
+    },
+    {
+     "text": "massive",
+     "meaning": "막대한",
+     "level": 2
+    },
+    {
+     "text": "generate",
+     "meaning": "창출하다",
+     "level": 2
+    },
+    {
+     "text": "sufficient",
+     "meaning": "충분한",
+     "level": 2
+    },
+    {
+     "text": "analyst",
+     "meaning": "애널리스트, 분석가",
+     "level": 2
+    },
+    {
+     "text": "investment",
+     "meaning": "투자",
+     "level": 1
+    },
+    {
+     "text": "moderate",
+     "meaning": "보통 수준의, 완만한",
+     "level": 2
+    },
+    {
+     "text": "outnumbered",
+     "meaning": "수적으로 앞섰다",
+     "level": 3
+    },
+    {
+     "text": "sharply",
+     "meaning": "급격히",
+     "level": 2
+    },
+    {
+     "text": "sinking",
+     "meaning": "급락하는",
+     "level": 2
+    },
+    {
+     "text": "weakened",
+     "meaning": "(원화가치가) 약세를 보였다",
+     "level": 2
+    },
+    {
+     "text": "inversely",
+     "meaning": "반비례하여",
+     "level": 3
+    },
+    {
+     "text": "Seo Sang-young",
+     "meaning": "서상영(미래에셋증권 애널리스트)",
+     "level": 3
     }
    ],
    "views": [
@@ -3856,6 +5066,226 @@
      "text": "House",
      "meaning": "(미국) 하원",
      "level": 1
+    },
+    {
+     "text": "announced",
+     "meaning": "발표했다",
+     "level": 0
+    },
+    {
+     "text": "Waltz",
+     "meaning": "마이크 왈츠(미국 유엔 대사)",
+     "level": 2
+    },
+    {
+     "text": "ambassador",
+     "meaning": "대사",
+     "level": 2
+    },
+    {
+     "text": "aboard",
+     "meaning": "~에 탑승하여",
+     "level": 2
+    },
+    {
+     "text": "spokesman",
+     "meaning": "대변인",
+     "level": 2
+    },
+    {
+     "text": "administration",
+     "meaning": "행정부, 정부",
+     "level": 2
+    },
+    {
+     "text": "conservative",
+     "meaning": "보수 성향의",
+     "level": 2
+    },
+    {
+     "text": "commentator",
+     "meaning": "해설가, 평론가",
+     "level": 2
+    },
+    {
+     "text": "criticism",
+     "meaning": "비판",
+     "level": 2
+    },
+    {
+     "text": "performance",
+     "meaning": "(업무) 수행, 성과",
+     "level": 2
+    },
+    {
+     "text": "organizing",
+     "meaning": "(브리핑 등을) 조직해 여는 것, 개최",
+     "level": 2
+    },
+    {
+     "text": "retired",
+     "meaning": "퇴역한",
+     "level": 2
+    },
+    {
+     "text": "colonel",
+     "meaning": "대령",
+     "level": 3
+    },
+    {
+     "text": "congressman",
+     "meaning": "(미국) 하원의원",
+     "level": 3
+    },
+    {
+     "text": "elected",
+     "meaning": "(선거로) 당선된",
+     "level": 2
+    },
+    {
+     "text": "mistakenly",
+     "meaning": "실수로",
+     "level": 2
+    },
+    {
+     "text": "officials",
+     "meaning": "고위 관리들",
+     "level": 2
+    },
+    {
+     "text": "militia",
+     "meaning": "민병대 (예멘 후티 반군 등 무장 조직)",
+     "level": 4
+    },
+    {
+     "text": "responsibility",
+     "meaning": "책임",
+     "level": 2
+    },
+    {
+     "text": "embarrassing",
+     "meaning": "창피한, 난처한",
+     "level": 2
+    },
+    {
+     "text": "affair",
+     "meaning": "사건, 스캔들",
+     "level": 2
+    },
+    {
+     "text": "nicknamed",
+     "meaning": "~라는 별명이 붙은",
+     "level": 2
+    },
+    {
+     "text": "turmoil",
+     "meaning": "혼란, 소란",
+     "level": 3
+    },
+    {
+     "text": "sparked",
+     "meaning": "촉발했다",
+     "level": 2
+    },
+    {
+     "text": "cybersecurity",
+     "meaning": "사이버 보안",
+     "level": 3
+    },
+    {
+     "text": "scandal",
+     "meaning": "추문, 스캔들",
+     "level": 2
+    },
+    {
+     "text": "Munga",
+     "meaning": "뭉가(유엔을 다시 위대하게 캠페인의 줄임말)",
+     "level": 4
+    },
+    {
+     "text": "organization's",
+     "meaning": "(유엔) 기구의",
+     "level": 2
+    },
+    {
+     "text": "Los Angeles",
+     "meaning": "로스앤젤레스(미국 캘리포니아주 도시)",
+     "level": 0
+    },
+    {
+     "text": "position",
+     "meaning": "직책, 자리(역할)",
+     "level": 2
+    },
+    {
+     "text": "Allies",
+     "meaning": "(트럼프의) 우군, 지지 세력",
+     "level": 2
+    },
+    {
+     "text": "inspired",
+     "meaning": "영감 있는, 탁월한",
+     "level": 3
+    },
+    {
+     "text": "seriousness",
+     "meaning": "진중함, 진지함",
+     "level": 3
+    },
+    {
+     "text": "congratulated",
+     "meaning": "축하했다",
+     "level": 1
+    },
+    {
+     "text": "unusual",
+     "meaning": "이례적인",
+     "level": 2
+    },
+    {
+     "text": "communications",
+     "meaning": "홍보, 소통 (분야)",
+     "level": 2
+    },
+    {
+     "text": "rarely",
+     "meaning": "좀처럼 ~하지 않는",
+     "level": 2
+    },
+    {
+     "text": "appointment",
+     "meaning": "임명, 지명",
+     "level": 2
+    },
+    {
+     "text": "tougher",
+     "meaning": "더 엄격한, 강경한",
+     "level": 2
+    },
+    {
+     "text": "unclear",
+     "meaning": "불분명한",
+     "level": 2
+    },
+    {
+     "text": "succeed",
+     "meaning": "후임이 되다",
+     "level": 3
+    },
+    {
+     "text": "relied",
+     "meaning": "의존해 왔다",
+     "level": 2
+    },
+    {
+     "text": "heavily",
+     "meaning": "크게, 많이",
+     "level": 2
+    },
+    {
+     "text": "reshape",
+     "meaning": "재구성하다, 다시 짜다",
+     "level": 3
     }
    ]
   },
@@ -4192,6 +5622,311 @@
     {
      "text": "removed from office",
      "meaning": "직에서 물러나게 된",
+     "level": 2
+    },
+    {
+     "text": "official",
+     "meaning": "공식의, 관저의",
+     "level": 1
+    },
+    {
+     "text": "presidential",
+     "meaning": "대통령의",
+     "level": 2
+    },
+    {
+     "text": "historic",
+     "meaning": "역사적인",
+     "level": 2
+    },
+    {
+     "text": "operations",
+     "meaning": "(기관의) 운영, 업무",
+     "level": 2
+    },
+    {
+     "text": "abandoned",
+     "meaning": "포기했다",
+     "level": 2
+    },
+    {
+     "text": "successor",
+     "meaning": "후임자",
+     "level": 2
+    },
+    {
+     "text": "election",
+     "meaning": "선거",
+     "level": 1
+    },
+    {
+     "text": "announced",
+     "meaning": "발표했다",
+     "level": 1
+    },
+    {
+     "text": "relocate",
+     "meaning": "이전하다",
+     "level": 2
+    },
+    {
+     "text": "headquarters",
+     "meaning": "본부, 청사",
+     "level": 2
+    },
+    {
+     "text": "departure",
+     "meaning": "탈피, 벗어남",
+     "level": 3
+    },
+    {
+     "text": "regarded",
+     "meaning": "~로 여겼다",
+     "level": 2
+    },
+    {
+     "text": "criticism",
+     "meaning": "비판",
+     "level": 2
+    },
+    {
+     "text": "displacement",
+     "meaning": "(기관 등의) 이전으로 인한 밀려남",
+     "level": 3
+    },
+    {
+     "text": "disruption",
+     "meaning": "혼란, 지장",
+     "level": 3
+    },
+    {
+     "text": "declaration",
+     "meaning": "선포",
+     "level": 2
+    },
+    {
+     "text": "occupied",
+     "meaning": "(건물을) 사용 중인",
+     "level": 3
+    },
+    {
+     "text": "disrupted",
+     "meaning": "차질을 빚게 했을",
+     "level": 3
+    },
+    {
+     "text": "commuted",
+     "meaning": "출퇴근했다",
+     "level": 2
+    },
+    {
+     "text": "elsewhere",
+     "meaning": "다른 곳에서",
+     "level": 2
+    },
+    {
+     "text": "affairs",
+     "meaning": "(정무 등) 업무, 사안",
+     "level": 2
+    },
+    {
+     "text": "lawmakers",
+     "meaning": "국회의원들",
+     "level": 2
+    },
+    {
+     "text": "administration",
+     "meaning": "행정부, 정부",
+     "level": 2
+    },
+    {
+     "text": "sustained",
+     "meaning": "(피해를) 입었다",
+     "level": 3
+    },
+    {
+     "text": "deteriorated",
+     "meaning": "낡고 훼손되었다",
+     "level": 3
+    },
+    {
+     "text": "controversy",
+     "meaning": "논란",
+     "level": 2
+    },
+    {
+     "text": "luxury",
+     "meaning": "호화로운",
+     "level": 2
+    },
+    {
+     "text": "amenities",
+     "meaning": "편의시설",
+     "level": 3
+    },
+    {
+     "text": "indoor",
+     "meaning": "실내의",
+     "level": 1
+    },
+    {
+     "text": "sauna",
+     "meaning": "사우나",
+     "level": 1
+    },
+    {
+     "text": "install",
+     "meaning": "설치하다",
+     "level": 2
+    },
+    {
+     "text": "approvals",
+     "meaning": "승인, 허가",
+     "level": 3
+    },
+    {
+     "text": "Auditors",
+     "meaning": "감사관들",
+     "level": 3
+    },
+    {
+     "text": "officials",
+     "meaning": "관계자들",
+     "level": 2
+    },
+    {
+     "text": "misleading",
+     "meaning": "오해를 부르는, 허위의",
+     "level": 3
+    },
+    {
+     "text": "paperwork",
+     "meaning": "서류 작업, 문서",
+     "level": 3
+    },
+    {
+     "text": "conceal",
+     "meaning": "숨기다",
+     "level": 3
+    },
+    {
+     "text": "construction",
+     "meaning": "건설, 공사",
+     "level": 2
+    },
+    {
+     "text": "consult",
+     "meaning": "협의하다",
+     "level": 2
+    },
+    {
+     "text": "timetable",
+     "meaning": "일정표",
+     "level": 2
+    },
+    {
+     "text": "inspections",
+     "meaning": "점검, 검사",
+     "level": 2
+    },
+    {
+     "text": "refurbishment",
+     "meaning": "보수, 재단장",
+     "level": 3
+    },
+    {
+     "text": "arrangements",
+     "meaning": "(업무) 배치, 구성",
+     "level": 3
+    },
+    {
+     "text": "setup",
+     "meaning": "구성, 배치",
+     "level": 2
+    },
+    {
+     "text": "layout",
+     "meaning": "(건물) 배치 구조",
+     "level": 3
+    },
+    {
+     "text": "communication",
+     "meaning": "소통",
+     "level": 2
+    },
+    {
+     "text": "destination",
+     "meaning": "최종 목적지",
+     "level": 2
+    },
+    {
+     "text": "proposed",
+     "meaning": "제안했다",
+     "level": 2
+    },
+    {
+     "text": "broader",
+     "meaning": "더 폭넓은",
+     "level": 2
+    },
+    {
+     "text": "regional",
+     "meaning": "지역의",
+     "level": 2
+    },
+    {
+     "text": "development",
+     "meaning": "발전, 개발",
+     "level": 2
+    },
+    {
+     "text": "significance",
+     "meaning": "의의, 중요성",
+     "level": 3
+    },
+    {
+     "text": "legitimacy",
+     "meaning": "정통성, 정당성",
+     "level": 4
+    },
+    {
+     "text": "ensure",
+     "meaning": "보장하다",
+     "level": 2
+    },
+    {
+     "text": "stability",
+     "meaning": "안정",
+     "level": 2
+    },
+    {
+     "text": "management",
+     "meaning": "관리",
+     "level": 1
+    },
+    {
+     "text": "Kim Hea Kyung",
+     "meaning": "김혜경(대통령 부인)",
+     "level": 1
+    },
+    {
+     "text": "Moon Jae-in",
+     "meaning": "문재인(전 대통령)",
+     "level": 0
+    },
+    {
+     "text": "Kim Sung-wan",
+     "meaning": "김성완(대통령실 대변인)",
+     "level": 3
+    },
+    {
+     "text": "Hong Ihk-pyo",
+     "meaning": "홍익표(대통령실 정무수석)",
+     "level": 3
+    },
+    {
+     "text": "Kang Hoon-sik",
+     "meaning": "강훈식(대통령실 비서실장)",
      "level": 2
     }
    ],
@@ -4894,6 +6629,181 @@
      "text": "hovered",
      "meaning": "맴돌았다",
      "level": 3
+    },
+    {
+     "text": "nd",
+     "meaning": "~번째 (서수 접미사, 32nd)",
+     "level": 0
+    },
+    {
+     "text": "firmly",
+     "meaning": "확고히 (시상식 후보 반열에 자리잡다)",
+     "level": 2
+    },
+    {
+     "text": "observers",
+     "meaning": "(영화계) 관측통, 관찰자들",
+     "level": 2
+    },
+    {
+     "text": "Critics",
+     "meaning": "비평가들 (크리틱스 초이스 시상식)",
+     "level": 1
+    },
+    {
+     "text": "Marie-Clementine Dusabejambo",
+     "meaning": "마리클레망틴 뒤자베잠보(르완다 영화감독)",
+     "level": 3
+    },
+    {
+     "text": "Clementine",
+     "meaning": "클레망틴 (감독 이름 일부)",
+     "level": 3
+    },
+    {
+     "text": "screenplay",
+     "meaning": "각본, 시나리오",
+     "level": 2
+    },
+    {
+     "text": "international",
+     "meaning": "(국제영화상) 국제의",
+     "level": 1
+    },
+    {
+     "text": "critically",
+     "meaning": "비평적으로 (평단에서)",
+     "level": 2
+    },
+    {
+     "text": "collaboration",
+     "meaning": "협업, 합작",
+     "level": 2
+    },
+    {
+     "text": "traces",
+     "meaning": "(이야기를) 따라가며 그리다",
+     "level": 2
+    },
+    {
+     "text": "Ho-seok",
+     "meaning": "호석(영화 속 해고된 공장 노동자)",
+     "level": 3
+    },
+    {
+     "text": "Mi-ok",
+     "meaning": "미옥(영화 속 호석의 아내)",
+     "level": 3
+    },
+    {
+     "text": "documentary",
+     "meaning": "다큐멘터리의",
+     "level": 1
+    },
+    {
+     "text": "producer",
+     "meaning": "프로듀서, 제작자",
+     "level": 1
+    },
+    {
+     "text": "Ye-ji",
+     "meaning": "예지(영화 속 다큐 프로듀서)",
+     "level": 3
+    },
+    {
+     "text": "wealthy",
+     "meaning": "부유한",
+     "level": 1
+    },
+    {
+     "text": "Sang-woo",
+     "meaning": "상우(영화 속 예지의 남편)",
+     "level": 3
+    },
+    {
+     "text": "premiered",
+     "meaning": "(영화가) 처음 공개되다",
+     "level": 2
+    },
+    {
+     "text": "praised",
+     "meaning": "극찬했다, 칭찬했다",
+     "level": 1
+    },
+    {
+     "text": "movements",
+     "meaning": "(카메라) 움직임, 무빙",
+     "level": 1
+    },
+    {
+     "text": "voluntarily",
+     "meaning": "자발적으로",
+     "level": 2
+    },
+    {
+     "text": "intimate",
+     "meaning": "내밀한, 사적인 (이야기)",
+     "level": 3
+    },
+    {
+     "text": "meaningful",
+     "meaning": "의미 있는",
+     "level": 1
+    },
+    {
+     "text": "cautioned",
+     "meaning": "경고했다, 주의를 환기했다",
+     "level": 2
+    },
+    {
+     "text": "traditionally",
+     "meaning": "전통적으로",
+     "level": 2
+    },
+    {
+     "text": "obstacle",
+     "meaning": "걸림돌, 장애물",
+     "level": 2
+    },
+    {
+     "text": "queer",
+     "meaning": "퀴어(성소수자) 소재의",
+     "level": 3
+    },
+    {
+     "text": "director",
+     "meaning": "(감독상) 감독",
+     "level": 1
+    },
+    {
+     "text": "non-English-language",
+     "meaning": "영어 이외의 언어로 된",
+     "level": 3
+    },
+    {
+     "text": "Forecasters",
+     "meaning": "예측가들",
+     "level": 2
+    },
+    {
+     "text": "predicted",
+     "meaning": "예측했다",
+     "level": 1
+    },
+    {
+     "text": "combined",
+     "meaning": "종합한, 합산한",
+     "level": 2
+    },
+    {
+     "text": "eager",
+     "meaning": "간절히 바라는",
+     "level": 2
+    },
+    {
+     "text": "announce",
+     "meaning": "(후보를) 발표하다",
+     "level": 1
     }
    ],
    "views": [
@@ -5427,6 +7337,216 @@
      "text": "Baloch",
      "meaning": "발루치족",
      "level": 0
+    },
+    {
+     "text": "formally",
+     "meaning": "공식적으로",
+     "level": 2
+    },
+    {
+     "text": "identified",
+     "meaning": "신원이 확인된",
+     "level": 2
+    },
+    {
+     "text": "wounded",
+     "meaning": "부상자",
+     "level": 2
+    },
+    {
+     "text": "Officials",
+     "meaning": "당국자들",
+     "level": 2
+    },
+    {
+     "text": "attackers",
+     "meaning": "공격범들",
+     "level": 2
+    },
+    {
+     "text": "employees",
+     "meaning": "직원들",
+     "level": 1
+    },
+    {
+     "text": "notified",
+     "meaning": "통보받았다",
+     "level": 2
+    },
+    {
+     "text": "spokesman",
+     "meaning": "대변인",
+     "level": 2
+    },
+    {
+     "text": "fighters",
+     "meaning": "무장대원들",
+     "level": 3
+    },
+    {
+     "text": "explosives",
+     "meaning": "폭발물",
+     "level": 2
+    },
+    {
+     "text": "entrance",
+     "meaning": "입구",
+     "level": 1
+    },
+    {
+     "text": "footage",
+     "meaning": "영상 자료",
+     "level": 3
+    },
+    {
+     "text": "official",
+     "meaning": "고위 관리, 수장",
+     "level": 2
+    },
+    {
+     "text": "operation",
+     "meaning": "작전",
+     "level": 2
+    },
+    {
+     "text": "underway",
+     "meaning": "진행 중인",
+     "level": 3
+    },
+    {
+     "text": "whom",
+     "meaning": "(관계대명사) 그중",
+     "level": 3
+    },
+    {
+     "text": "dozen",
+     "meaning": "십여 명의",
+     "level": 2
+    },
+    {
+     "text": "haste",
+     "meaning": "서두름, 성급함",
+     "level": 3
+    },
+    {
+     "text": "tirelessly",
+     "meaning": "지칠 줄 모르고",
+     "level": 3
+    },
+    {
+     "text": "personnel",
+     "meaning": "인력, 직원",
+     "level": 3
+    },
+    {
+     "text": "operations",
+     "meaning": "가동, 운영",
+     "level": 2
+    },
+    {
+     "text": "initially",
+     "meaning": "처음에는",
+     "level": 2
+    },
+    {
+     "text": "United States",
+     "meaning": "미국",
+     "level": 0
+    },
+    {
+     "text": "rebel",
+     "meaning": "반군",
+     "level": 2
+    },
+    {
+     "text": "coordinate",
+     "meaning": "공조하다, 조율하다",
+     "level": 3
+    },
+    {
+     "text": "indication",
+     "meaning": "징후, 암시",
+     "level": 3
+    },
+    {
+     "text": "accused",
+     "meaning": "비난했다",
+     "level": 2
+    },
+    {
+     "text": "longtime",
+     "meaning": "오랜, 해묵은",
+     "level": 2
+    },
+    {
+     "text": "allegation",
+     "meaning": "(근거 없는) 주장",
+     "level": 3
+    },
+    {
+     "text": "rejected",
+     "meaning": "일축했다, 거부했다",
+     "level": 2
+    },
+    {
+     "text": "kilometers",
+     "meaning": "킬로미터",
+     "level": 1
+    },
+    {
+     "text": "provincial",
+     "meaning": "주(州)의",
+     "level": 3
+    },
+    {
+     "text": "exploitation",
+     "meaning": "(자원) 착취",
+     "level": 3
+    },
+    {
+     "text": "unrest",
+     "meaning": "불안, 소요",
+     "level": 3
+    },
+    {
+     "text": "development",
+     "meaning": "개발",
+     "level": 2
+    },
+    {
+     "text": "contradiction",
+     "meaning": "모순, 정면 배치",
+     "level": 4
+    },
+    {
+     "text": "investment",
+     "meaning": "투자",
+     "level": 2
+    },
+    {
+     "text": "advises",
+     "meaning": "권고하다",
+     "level": 2
+    },
+    {
+     "text": "confusion",
+     "meaning": "혼란",
+     "level": 2
+    },
+    {
+     "text": "headlining",
+     "meaning": "(기사) 제목으로 내걸다",
+     "level": 3
+    },
+    {
+     "text": "resume",
+     "meaning": "재개하다",
+     "level": 3
+    },
+    {
+     "text": "accusation",
+     "meaning": "비난, 의혹 제기",
+     "level": 3
     }
    ],
    "views": [
@@ -5840,6 +7960,66 @@
      "text": "Park Jeong-seong",
      "meaning": "박정성(한국 수석 통상 협상가)",
      "level": 0
+    },
+    {
+     "text": "consists",
+     "meaning": "~로 구성되다",
+     "level": 2
+    },
+    {
+     "text": "bloc",
+     "meaning": "(경제) 블록, 연합체",
+     "level": 3
+    },
+    {
+     "text": "formal",
+     "meaning": "공식적인",
+     "level": 2
+    },
+    {
+     "text": "resumption",
+     "meaning": "(협상) 재개",
+     "level": 3
+    },
+    {
+     "text": "upcoming",
+     "meaning": "다가오는, 곧 있을",
+     "level": 2
+    },
+    {
+     "text": "partially",
+     "meaning": "부분적으로",
+     "level": 2
+    },
+    {
+     "text": "agreement",
+     "meaning": "협정, 합의",
+     "level": 2
+    },
+    {
+     "text": "combined",
+     "meaning": "합산한",
+     "level": 2
+    },
+    {
+     "text": "published",
+     "meaning": "발표된, 공개된",
+     "level": 2
+    },
+    {
+     "text": "principle",
+     "meaning": "원칙(적 결정)",
+     "level": 2
+    },
+    {
+     "text": "formally",
+     "meaning": "공식적으로",
+     "level": 2
+    },
+    {
+     "text": "reopen",
+     "meaning": "재개되다",
+     "level": 2
     }
    ],
    "views": [
@@ -6309,6 +8489,126 @@
      "text": "Microsoft",
      "meaning": "마이크로소프트",
      "level": 0
+    },
+    {
+     "text": "noon",
+     "meaning": "정오",
+     "level": 1
+    },
+    {
+     "text": "compiled",
+     "meaning": "집계한, 작성한",
+     "level": 3
+    },
+    {
+     "text": "analytics",
+     "meaning": "분석 (전문)",
+     "level": 3
+    },
+    {
+     "text": "signals",
+     "meaning": "나타낸다, 시사한다",
+     "level": 2
+    },
+    {
+     "text": "urged",
+     "meaning": "촉구했다",
+     "level": 2
+    },
+    {
+     "text": "adopt",
+     "meaning": "도입하다, 채택하다",
+     "level": 2
+    },
+    {
+     "text": "warning",
+     "meaning": "경고",
+     "level": 1
+    },
+    {
+     "text": "discoveries",
+     "meaning": "발견들",
+     "level": 2
+    },
+    {
+     "text": "pose",
+     "meaning": "(위협을) 제기하다",
+     "level": 3
+    },
+    {
+     "text": "significant",
+     "meaning": "상당한, 중대한",
+     "level": 2
+    },
+    {
+     "text": "widespread",
+     "meaning": "광범위한",
+     "level": 3
+    },
+    {
+     "text": "organisations",
+     "meaning": "기관, 조직(영국식 표기)",
+     "level": 2
+    },
+    {
+     "text": "upgrade",
+     "meaning": "업그레이드하다, 개선하다",
+     "level": 2
+    },
+    {
+     "text": "deleted",
+     "meaning": "삭제된",
+     "level": 2
+    },
+    {
+     "text": "researchers",
+     "meaning": "연구원들",
+     "level": 2
+    },
+    {
+     "text": "separately",
+     "meaning": "각각 따로",
+     "level": 2
+    },
+    {
+     "text": "cryptography",
+     "meaning": "암호학, 암호 기술",
+     "level": 4
+    },
+    {
+     "text": "restricted",
+     "meaning": "제한했다",
+     "level": 2
+    },
+    {
+     "text": "findings",
+     "meaning": "(연구) 결과, 발견 내용",
+     "level": 3
+    },
+    {
+     "text": "publishing",
+     "meaning": "공개하는 것, 발표하는",
+     "level": 2
+    },
+    {
+     "text": "undermined",
+     "meaning": "약화시킬 수 있다, 훼손했다",
+     "level": 3
+    },
+    {
+     "text": "divided",
+     "meaning": "의견이 갈린",
+     "level": 2
+    },
+    {
+     "text": "accountability",
+     "meaning": "책임성, 책무",
+     "level": 4
+    },
+    {
+     "text": "development",
+     "meaning": "개발, 발전",
+     "level": 2
     }
    ],
    "views": [
@@ -6965,6 +9265,146 @@
      "text": "neighborhood",
      "meaning": "동네",
      "level": 1
+    },
+    {
+     "text": "Nafez Sabih",
+     "meaning": "나페즈 사비흐(하마스 군사 지도자)",
+     "level": 3
+    },
+    {
+     "text": "operation",
+     "meaning": "작전",
+     "level": 2
+    },
+    {
+     "text": "jointly",
+     "meaning": "공동으로",
+     "level": 2
+    },
+    {
+     "text": "posed",
+     "meaning": "(위협을) 제기했다",
+     "level": 3
+    },
+    {
+     "text": "relative",
+     "meaning": "친척",
+     "level": 2
+    },
+    {
+     "text": "Mohammed Odeh",
+     "meaning": "무함마드 오데(전 하마스 군사 지도자)",
+     "level": 3
+    },
+    {
+     "text": "Izz ad-Din al-Haddad",
+     "meaning": "이즈 앗딘 알하다드(전 하마스 무장조직 수장)",
+     "level": 3
+    },
+    {
+     "text": "varied",
+     "meaning": "엇갈렸다, 달랐다",
+     "level": 2
+    },
+    {
+     "text": "cited",
+     "meaning": "인용해 전했다",
+     "level": 2
+    },
+    {
+     "text": "correspondent",
+     "meaning": "특파원",
+     "level": 2
+    },
+    {
+     "text": "al-Quds",
+     "meaning": "알쿠드스(가자시티 건물명)",
+     "level": 3
+    },
+    {
+     "text": "al-Sahaba",
+     "meaning": "알사하바(가자시티 지역명)",
+     "level": 3
+    },
+    {
+     "text": "footage",
+     "meaning": "영상, 촬영 화면",
+     "level": 2
+    },
+    {
+     "text": "reportedly",
+     "meaning": "보도에 따르면",
+     "level": 2
+    },
+    {
+     "text": "entirely",
+     "meaning": "완전히",
+     "level": 2
+    },
+    {
+     "text": "civilians",
+     "meaning": "민간인",
+     "level": 2
+    },
+    {
+     "text": "beforehand",
+     "meaning": "사전에",
+     "level": 2
+    },
+    {
+     "text": "triggered",
+     "meaning": "촉발되었다",
+     "level": 2
+    },
+    {
+     "text": "slightly",
+     "meaning": "약간",
+     "level": 2
+    },
+    {
+     "text": "separately",
+     "meaning": "별도로",
+     "level": 2
+    },
+    {
+     "text": "worsening",
+     "meaning": "악화시키며",
+     "level": 2
+    },
+    {
+     "text": "sheltering",
+     "meaning": "피난해 지내는",
+     "level": 2
+    },
+    {
+     "text": "tents",
+     "meaning": "천막",
+     "level": 1
+    },
+    {
+     "text": "floods",
+     "meaning": "홍수",
+     "level": 1
+    },
+    {
+     "text": "announce",
+     "meaning": "발표하다",
+     "level": 2
+    },
+    {
+     "text": "published",
+     "meaning": "보도된, 공개된",
+     "level": 2
+    },
+    {
+     "text": "response",
+     "meaning": "대응, 반응",
+     "level": 2
+    },
+    {
+     "text": "unclear",
+     "meaning": "불분명한",
+     "level": 2
     }
    ]
   },
@@ -7376,6 +9816,361 @@
      "text": "profitability",
      "meaning": "수익성",
      "level": 3
+    },
+    {
+     "text": "renewed",
+     "meaning": "재차 꺼내 든, 다시 강조했다",
+     "level": 2
+    },
+    {
+     "text": "United States",
+     "meaning": "미국",
+     "level": 0
+    },
+    {
+     "text": "pressure",
+     "meaning": "압박",
+     "level": 1
+    },
+    {
+     "text": "accused",
+     "meaning": "~를 비난했다",
+     "level": 2
+    },
+    {
+     "text": "exploited",
+     "meaning": "(미국을) 이용해 먹었다",
+     "level": 3
+    },
+    {
+     "text": "depending",
+     "meaning": "~에 따라",
+     "level": 2
+    },
+    {
+     "text": "boasted",
+     "meaning": "자랑했다, 떠벌렸다",
+     "level": 3
+    },
+    {
+     "text": "decisive",
+     "meaning": "결정적인",
+     "level": 2
+    },
+    {
+     "text": "negotiations",
+     "meaning": "협상",
+     "level": 2
+    },
+    {
+     "text": "unrelated",
+     "meaning": "무관한",
+     "level": 2
+    },
+    {
+     "text": "warning",
+     "meaning": "경고",
+     "level": 1
+    },
+    {
+     "text": "investment",
+     "meaning": "(대미) 투자",
+     "level": 1
+    },
+    {
+     "text": "published",
+     "meaning": "(보고서를) 발표했다",
+     "level": 2
+    },
+    {
+     "text": "findings",
+     "meaning": "(조사) 결과",
+     "level": 2
+    },
+    {
+     "text": "artificially",
+     "meaning": "인위적으로",
+     "level": 3
+    },
+    {
+     "text": "expanding",
+     "meaning": "확대하는",
+     "level": 2
+    },
+    {
+     "text": "manufacturing",
+     "meaning": "제조(업)",
+     "level": 2
+    },
+    {
+     "text": "capacity",
+     "meaning": "(생산) 능력, 설비",
+     "level": 2
+    },
+    {
+     "text": "global",
+     "meaning": "세계의, 글로벌",
+     "level": 1
+    },
+    {
+     "text": "incentives",
+     "meaning": "(세제) 인센티브, 혜택",
+     "level": 3
+    },
+    {
+     "text": "infrastructure",
+     "meaning": "기반 시설, 인프라",
+     "level": 2
+    },
+    {
+     "text": "competition",
+     "meaning": "경쟁",
+     "level": 2
+    },
+    {
+     "text": "cited",
+     "meaning": "(사례로) 거론했다",
+     "level": 3
+    },
+    {
+     "text": "disparities",
+     "meaning": "격차, 불균형",
+     "level": 3
+    },
+    {
+     "text": "treatment",
+     "meaning": "(근로자) 처우",
+     "level": 2
+    },
+    {
+     "text": "unionized",
+     "meaning": "노조에 가입한, 노조가 있는",
+     "level": 3
+    },
+    {
+     "text": "Semiconductors",
+     "meaning": "반도체",
+     "level": 2
+    },
+    {
+     "text": "excluded",
+     "meaning": "제외되었다",
+     "level": 2
+    },
+    {
+     "text": "proposed",
+     "meaning": "(관세) 제안된, 부과가 제안된",
+     "level": 2
+    },
+    {
+     "text": "invest",
+     "meaning": "투자하다",
+     "level": 1
+    },
+    {
+     "text": "proposals",
+     "meaning": "(관세 부과) 제안들",
+     "level": 2
+    },
+    {
+     "text": "disputed",
+     "meaning": "반박했다, 이의를 제기했다",
+     "level": 3
+    },
+    {
+     "text": "integration",
+     "meaning": "(제조업) 통합, 긴밀한 연계",
+     "level": 3
+    },
+    {
+     "text": "chips",
+     "meaning": "(메모리) 반도체 칩",
+     "level": 1
+    },
+    {
+     "text": "Sanjay Mehrotra",
+     "meaning": "산자이 메로트라(마이크론 CEO)",
+     "level": 3
+    },
+    {
+     "text": "shortages",
+     "meaning": "공급 부족",
+     "level": 2
+    },
+    {
+     "text": "worsen",
+     "meaning": "악화되다",
+     "level": 2
+    },
+    {
+     "text": "officials",
+     "meaning": "(업계) 관계자들",
+     "level": 1
+    },
+    {
+     "text": "counter",
+     "meaning": "반박하다",
+     "level": 3
+    },
+    {
+     "text": "expansion",
+     "meaning": "(설비) 확대",
+     "level": 2
+    },
+    {
+     "text": "abandoned",
+     "meaning": "(계획을) 포기했다",
+     "level": 2
+    },
+    {
+     "text": "proposal",
+     "meaning": "(건설) 계획안, 제안",
+     "level": 2
+    },
+    {
+     "text": "amid",
+     "meaning": "~가 이어지는 가운데",
+     "level": 3
+    },
+    {
+     "text": "chipmaking",
+     "meaning": "반도체 제조",
+     "level": 3
+    },
+    {
+     "text": "equipment",
+     "meaning": "(제조) 장비",
+     "level": 2
+    },
+    {
+     "text": "fabrication",
+     "meaning": "(반도체) 제조, 공정",
+     "level": 3
+    },
+    {
+     "text": "Marcy",
+     "meaning": "마시(미국 뉴욕주의 지역)",
+     "level": 3
+    },
+    {
+     "text": "potentially",
+     "meaning": "잠재적으로, 최대",
+     "level": 3
+    },
+    {
+     "text": "lease",
+     "meaning": "(부지) 임대 계약",
+     "level": 3
+    },
+    {
+     "text": "production",
+     "meaning": "생산",
+     "level": 1
+    },
+    {
+     "text": "generate",
+     "meaning": "(수익을) 창출하다",
+     "level": 2
+    },
+    {
+     "text": "revenue",
+     "meaning": "매출, 수익",
+     "level": 2
+    },
+    {
+     "text": "official",
+     "meaning": "(SK하이닉스) 관계자",
+     "level": 1
+    },
+    {
+     "text": "exploring",
+     "meaning": "모색하고 있는",
+     "level": 2
+    },
+    {
+     "text": "strengthen",
+     "meaning": "강화하다",
+     "level": 2
+    },
+    {
+     "text": "competitiveness",
+     "meaning": "경쟁력",
+     "level": 3
+    },
+    {
+     "text": "spokesperson",
+     "meaning": "대변인",
+     "level": 2
+    },
+    {
+     "text": "disappointment",
+     "meaning": "실망",
+     "level": 2
+    },
+    {
+     "text": "administration",
+     "meaning": "(트럼프) 행정부",
+     "level": 2
+    },
+    {
+     "text": "failing",
+     "meaning": "~하지 못한",
+     "level": 2
+    },
+    {
+     "text": "Weakening",
+     "meaning": "약화되는, 하락하는",
+     "level": 2
+    },
+    {
+     "text": "respectively",
+     "meaning": "각각",
+     "level": 2
+    },
+    {
+     "text": "involves",
+     "meaning": "수반하다, 포함하다",
+     "level": 2
+    },
+    {
+     "text": "significantly",
+     "meaning": "상당히, 크게",
+     "level": 2
+    },
+    {
+     "text": "Kang",
+     "meaning": "강 (애널리스트의 성)",
+     "level": 1
+    },
+    {
+     "text": "Kang Jae-gu",
+     "meaning": "강재구(하나증권 애널리스트)",
+     "level": 3
+    },
+    {
+     "text": "analyst",
+     "meaning": "애널리스트, 분석가",
+     "level": 2
+    },
+    {
+     "text": "predicted",
+     "meaning": "전망했다",
+     "level": 2
+    },
+    {
+     "text": "intensify",
+     "meaning": "(압박이) 강화되다",
+     "level": 3
+    },
+    {
+     "text": "presidential",
+     "meaning": "대통령(선거)의",
+     "level": 2
+    },
+    {
+     "text": "election",
+     "meaning": "선거",
+     "level": 1
     }
    ],
    "views": [
@@ -7860,6 +10655,236 @@
     {
      "text": "capital investment",
      "meaning": "설비 투자",
+     "level": 2
+    },
+    {
+     "text": "invest",
+     "meaning": "투자하다",
+     "level": 2
+    },
+    {
+     "text": "announcing",
+     "meaning": "발표하며",
+     "level": 2
+    },
+    {
+     "text": "pledge",
+     "meaning": "약속, 공약(투자 약속)",
+     "level": 3
+    },
+    {
+     "text": "C.C. Wei",
+     "meaning": "C.C. 웨이(TSMC 최고경영자)",
+     "level": 3
+    },
+    {
+     "text": "cheers",
+     "meaning": "환호",
+     "level": 2
+    },
+    {
+     "text": "supporters",
+     "meaning": "지지자들",
+     "level": 2
+    },
+    {
+     "text": "vowing",
+     "meaning": "다짐하며, 맹세하며",
+     "level": 3
+    },
+    {
+     "text": "construction",
+     "meaning": "건설",
+     "level": 2
+    },
+    {
+     "text": "directly",
+     "meaning": "직접적으로",
+     "level": 2
+    },
+    {
+     "text": "buyers",
+     "meaning": "구매자, 고객사",
+     "level": 1
+    },
+    {
+     "text": "chips",
+     "meaning": "반도체 칩",
+     "level": 1
+    },
+    {
+     "text": "Hock Tan",
+     "meaning": "혹 탄(브로드컴 CEO)",
+     "level": 3
+    },
+    {
+     "text": "Cristiano Amon",
+     "meaning": "크리스티아누 아몬(퀄컴 CEO)",
+     "level": 3
+    },
+    {
+     "text": "remarks",
+     "meaning": "발언, 연설",
+     "level": 3
+    },
+    {
+     "text": "notably",
+     "meaning": "특히, 눈에 띄게",
+     "level": 3
+    },
+    {
+     "text": "absent",
+     "meaning": "불참한",
+     "level": 2
+    },
+    {
+     "text": "spokesperson",
+     "meaning": "대변인",
+     "level": 2
+    },
+    {
+     "text": "investigations",
+     "meaning": "조사, 수사",
+     "level": 3
+    },
+    {
+     "text": "acres",
+     "meaning": "에이커(면적 단위)",
+     "level": 2
+    },
+    {
+     "text": "investment",
+     "meaning": "투자(액)",
+     "level": 2
+    },
+    {
+     "text": "citing",
+     "meaning": "~을 인용하여",
+     "level": 3
+    },
+    {
+     "text": "sum",
+     "meaning": "금액, 총액",
+     "level": 2
+    },
+    {
+     "text": "ceremony",
+     "meaning": "기념식, 행사",
+     "level": 2
+    },
+    {
+     "text": "equipment",
+     "meaning": "장비",
+     "level": 2
+    },
+    {
+     "text": "expansion",
+     "meaning": "확장, 증설",
+     "level": 2
+    },
+    {
+     "text": "amid",
+     "meaning": "~가 이어지는 가운데",
+     "level": 3
+    },
+    {
+     "text": "artificial",
+     "meaning": "인공의",
+     "level": 1
+    },
+    {
+     "text": "intelligence",
+     "meaning": "지능",
+     "level": 1
+    },
+    {
+     "text": "infrastructure",
+     "meaning": "기반 시설, 인프라",
+     "level": 3
+    },
+    {
+     "text": "proposed",
+     "meaning": "제안했다, 계획했다",
+     "level": 2
+    },
+    {
+     "text": "officials",
+     "meaning": "관계자들",
+     "level": 2
+    },
+    {
+     "text": "significant",
+     "meaning": "상당한, 큰",
+     "level": 2
+    },
+    {
+     "text": "Rounds Consulting Group",
+     "meaning": "라운즈 컨설팅 그룹(미국 컨설팅 업체)",
+     "level": 4
+    },
+    {
+     "text": "warned",
+     "meaning": "경고했다",
+     "level": 2
+    },
+    {
+     "text": "unfilled",
+     "meaning": "채워지지 않은",
+     "level": 3
+    },
+    {
+     "text": "partnerships",
+     "meaning": "제휴, 협력 관계",
+     "level": 3
+    },
+    {
+     "text": "regional",
+     "meaning": "지역의",
+     "level": 2
+    },
+    {
+     "text": "outlet",
+     "meaning": "(언론) 매체",
+     "level": 3
+    },
+    {
+     "text": "gallons",
+     "meaning": "갤런(부피 단위)",
+     "level": 2
+    },
+    {
+     "text": "consume",
+     "meaning": "소비하다, 사용하다",
+     "level": 3
+    },
+    {
+     "text": "annually",
+     "meaning": "매년",
+     "level": 2
+    },
+    {
+     "text": "escalate",
+     "meaning": "강화하다, 확대하다",
+     "level": 3
+    },
+    {
+     "text": "pressure",
+     "meaning": "압박, 하락 압력",
+     "level": 2
+    },
+    {
+     "text": "chipmakers",
+     "meaning": "반도체 제조업체들",
+     "level": 2
+    },
+    {
+     "text": "slipped",
+     "meaning": "소폭 하락했다",
+     "level": 2
+    },
+    {
+     "text": "broader",
+     "meaning": "더 광범위한",
      "level": 2
     }
    ],
@@ -8466,6 +11491,341 @@
      "text": "Reuters",
      "meaning": "로이터",
      "level": 0
+    },
+    {
+     "text": "unchanged",
+     "meaning": "변함없는",
+     "level": 2
+    },
+    {
+     "text": "citing",
+     "meaning": "인용하며",
+     "level": 3
+    },
+    {
+     "text": "relayed",
+     "meaning": "전해진, 전달된",
+     "level": 3
+    },
+    {
+     "text": "notable",
+     "meaning": "주목할 만한",
+     "level": 2
+    },
+    {
+     "text": "Complicating",
+     "meaning": "상황을 더 복잡하게 만든 것은",
+     "level": 3
+    },
+    {
+     "text": "Tibo Sottiaux",
+     "meaning": "티보 소티오(오픈AI 직원)",
+     "level": 3
+    },
+    {
+     "text": "incorrectly",
+     "meaning": "잘못, 부정확하게",
+     "level": 2
+    },
+    {
+     "text": "usage",
+     "meaning": "사용량",
+     "level": 2
+    },
+    {
+     "text": "observed",
+     "meaning": "지적했다",
+     "level": 3
+    },
+    {
+     "text": "upgrade",
+     "meaning": "업그레이드하다",
+     "level": 2
+    },
+    {
+     "text": "revenue",
+     "meaning": "매출",
+     "level": 2
+    },
+    {
+     "text": "financial",
+     "meaning": "재무의",
+     "level": 2
+    },
+    {
+     "text": "Summit",
+     "meaning": "정상회의",
+     "level": 2
+    },
+    {
+     "text": "advertising",
+     "meaning": "광고",
+     "level": 2
+    },
+    {
+     "text": "cautioned",
+     "meaning": "주의를 주었다",
+     "level": 3
+    },
+    {
+     "text": "steady",
+     "meaning": "꾸준한",
+     "level": 2
+    },
+    {
+     "text": "filings",
+     "meaning": "공시 서류",
+     "level": 3
+    },
+    {
+     "text": "substantial",
+     "meaning": "상당한",
+     "level": 3
+    },
+    {
+     "text": "commitments",
+     "meaning": "약정, 의무",
+     "level": 3
+    },
+    {
+     "text": "reportedly",
+     "meaning": "알려진 바로는",
+     "level": 3
+    },
+    {
+     "text": "benchmark",
+     "meaning": "기준이 되는, 대표",
+     "level": 3
+    },
+    {
+     "text": "chip",
+     "meaning": "반도체",
+     "level": 1
+    },
+    {
+     "text": "slowdown",
+     "meaning": "둔화",
+     "level": 2
+    },
+    {
+     "text": "traders",
+     "meaning": "거래자들",
+     "level": 2
+    },
+    {
+     "text": "triggered",
+     "meaning": "발동했다",
+     "level": 3
+    },
+    {
+     "text": "combined",
+     "meaning": "합산한",
+     "level": 2
+    },
+    {
+     "text": "fell",
+     "meaning": "하락했다",
+     "level": 1
+    },
+    {
+     "text": "weighed",
+     "meaning": "저울질했다, 가늠했다",
+     "level": 3
+    },
+    {
+     "text": "plunged",
+     "meaning": "급락했다",
+     "level": 2
+    },
+    {
+     "text": "streak",
+     "meaning": "연속 기록",
+     "level": 3
+    },
+    {
+     "text": "surge",
+     "meaning": "급등",
+     "level": 3
+    },
+    {
+     "text": "magnified",
+     "meaning": "확대시켰다",
+     "level": 3
+    },
+    {
+     "text": "prone",
+     "meaning": "~하기 쉬운",
+     "level": 3
+    },
+    {
+     "text": "corrections",
+     "meaning": "조정(하락)",
+     "level": 3
+    },
+    {
+     "text": "profitability",
+     "meaning": "수익성",
+     "level": 3
+    },
+    {
+     "text": "global",
+     "meaning": "세계적인",
+     "level": 1
+    },
+    {
+     "text": "earnings",
+     "meaning": "실적",
+     "level": 3
+    },
+    {
+     "text": "investments",
+     "meaning": "투자",
+     "level": 2
+    },
+    {
+     "text": "adoption",
+     "meaning": "도입, 채택",
+     "level": 2
+    },
+    {
+     "text": "semiconductor",
+     "meaning": "반도체",
+     "level": 2
+    },
+    {
+     "text": "Separately",
+     "meaning": "이와 별도로",
+     "level": 2
+    },
+    {
+     "text": "criticism",
+     "meaning": "비판",
+     "level": 2
+    },
+    {
+     "text": "testers",
+     "meaning": "시험 담당자",
+     "level": 3
+    },
+    {
+     "text": "interpreted",
+     "meaning": "해석했다",
+     "level": 3
+    },
+    {
+     "text": "scope",
+     "meaning": "범위",
+     "level": 3
+    },
+    {
+     "text": "assessment",
+     "meaning": "평가",
+     "level": 3
+    },
+    {
+     "text": "credibly",
+     "meaning": "믿을 만하게",
+     "level": 4
+    },
+    {
+     "text": "developers",
+     "meaning": "개발자들",
+     "level": 2
+    },
+    {
+     "text": "disappointed",
+     "meaning": "실망한",
+     "level": 2
+    },
+    {
+     "text": "ongoing",
+     "meaning": "진행 중인",
+     "level": 3
+    },
+    {
+     "text": "highest-compute",
+     "meaning": "연산량이 가장 많은",
+     "level": 4
+    },
+    {
+     "text": "documentation",
+     "meaning": "문서화 자료",
+     "level": 3
+    },
+    {
+     "text": "checkpoint",
+     "meaning": "체크포인트(중간 저장)",
+     "level": 4
+    },
+    {
+     "text": "transcripts",
+     "meaning": "기록(대화 내용)",
+     "level": 3
+    },
+    {
+     "text": "leaned",
+     "meaning": "~에 힘을 쏟았다",
+     "level": 3
+    },
+    {
+     "text": "nonprofit",
+     "meaning": "비영리의",
+     "level": 3
+    },
+    {
+     "text": "memo",
+     "meaning": "메모, 비망록",
+     "level": 3
+    },
+    {
+     "text": "conclusion",
+     "meaning": "결론",
+     "level": 2
+    },
+    {
+     "text": "insufficient",
+     "meaning": "불충분한",
+     "level": 3
+    },
+    {
+     "text": "principles",
+     "meaning": "원칙",
+     "level": 3
+    },
+    {
+     "text": "confidential",
+     "meaning": "기밀의",
+     "level": 3
+    },
+    {
+     "text": "comparable",
+     "meaning": "비교할 만한",
+     "level": 3
+    },
+    {
+     "text": "ensure",
+     "meaning": "보장하다",
+     "level": 2
+    },
+    {
+     "text": "failing",
+     "meaning": "~하지 못함",
+     "level": 2
+    },
+    {
+     "text": "confidence",
+     "meaning": "신뢰",
+     "level": 2
+    },
+    {
+     "text": "invite",
+     "meaning": "초래하다",
+     "level": 3
+    },
+    {
+     "text": "lawmakers",
+     "meaning": "의원들",
+     "level": 2
     }
    ],
    "views": [
@@ -9057,6 +12417,221 @@
      "text": "exports",
      "meaning": "수출",
      "level": 1
+    },
+    {
+     "text": "Global",
+     "meaning": "세계적인, 글로벌",
+     "level": 1
+    },
+    {
+     "text": "sharply",
+     "meaning": "크게, 확연히",
+     "level": 2
+    },
+    {
+     "text": "divided",
+     "meaning": "의견이 갈린",
+     "level": 2
+    },
+    {
+     "text": "economic",
+     "meaning": "경제의",
+     "level": 1
+    },
+    {
+     "text": "forecasts",
+     "meaning": "전망치",
+     "level": 2
+    },
+    {
+     "text": "persists",
+     "meaning": "계속되다",
+     "level": 2
+    },
+    {
+     "text": "projection",
+     "meaning": "전망(치)",
+     "level": 2
+    },
+    {
+     "text": "distributed",
+     "meaning": "배포한",
+     "level": 2
+    },
+    {
+     "text": "headline",
+     "meaning": "(기사) 제목",
+     "level": 1
+    },
+    {
+     "text": "highlighting",
+     "meaning": "부각하는",
+     "level": 2
+    },
+    {
+     "text": "cautious",
+     "meaning": "신중한, 보수적인",
+     "level": 2
+    },
+    {
+     "text": "cited",
+     "meaning": "이유로 들었다",
+     "level": 2
+    },
+    {
+     "text": "artificial",
+     "meaning": "인공의",
+     "level": 1
+    },
+    {
+     "text": "intelligence",
+     "meaning": "지능",
+     "level": 1
+    },
+    {
+     "text": "upgrade",
+     "meaning": "상향 조정",
+     "level": 2
+    },
+    {
+     "text": "outlook",
+     "meaning": "전망",
+     "level": 2
+    },
+    {
+     "text": "accelerate",
+     "meaning": "가속화되다",
+     "level": 2
+    },
+    {
+     "text": "expanded",
+     "meaning": "확대된",
+     "level": 2
+    },
+    {
+     "text": "respectively",
+     "meaning": "각각",
+     "level": 2
+    },
+    {
+     "text": "generated",
+     "meaning": "창출된",
+     "level": 2
+    },
+    {
+     "text": "chip",
+     "meaning": "반도체",
+     "level": 1
+    },
+    {
+     "text": "sufficient",
+     "meaning": "충분한",
+     "level": 2
+    },
+    {
+     "text": "skeptical",
+     "meaning": "회의적인",
+     "level": 2
+    },
+    {
+     "text": "optimistic",
+     "meaning": "낙관적인",
+     "level": 1
+    },
+    {
+     "text": "surge",
+     "meaning": "급증",
+     "level": 2
+    },
+    {
+     "text": "robust",
+     "meaning": "견조한, 탄탄한",
+     "level": 2
+    },
+    {
+     "text": "consumption",
+     "meaning": "소비",
+     "level": 2
+    },
+    {
+     "text": "previously",
+     "meaning": "이전에",
+     "level": 2
+    },
+    {
+     "text": "revision",
+     "meaning": "수정, 조정",
+     "level": 2
+    },
+    {
+     "text": "expectations",
+     "meaning": "기대, 예상",
+     "level": 2
+    },
+    {
+     "text": "anticipated",
+     "meaning": "예상했던",
+     "level": 2
+    },
+    {
+     "text": "massive",
+     "meaning": "막대한",
+     "level": 2
+    },
+    {
+     "text": "translate",
+     "meaning": "(결과로) 이어지다",
+     "level": 2
+    },
+    {
+     "text": "letting",
+     "meaning": "~하게 해서",
+     "level": 2
+    },
+    {
+     "text": "broader",
+     "meaning": "더 넓은",
+     "level": 2
+    },
+    {
+     "text": "fragile",
+     "meaning": "취약한",
+     "level": 2
+    },
+    {
+     "text": "optimism",
+     "meaning": "낙관론",
+     "level": 2
+    },
+    {
+     "text": "amid",
+     "meaning": "~가 이어지는 가운데",
+     "level": 2
+    },
+    {
+     "text": "renewed",
+     "meaning": "다시 불거진, 새로운",
+     "level": 2
+    },
+    {
+     "text": "climbing",
+     "meaning": "상승하며",
+     "level": 1
+    },
+    {
+     "text": "concentrated",
+     "meaning": "집중된",
+     "level": 2
+    },
+    {
+     "text": "exporters",
+     "meaning": "수출 기업들",
+     "level": 2
+    },
+    {
+     "text": "percentage",
+     "meaning": "퍼센트포인트(비율)",
+     "level": 2
     }
    ]
   },
@@ -9579,6 +13154,211 @@
      "text": "surfing",
      "meaning": "서핑",
      "level": 1
+    },
+    {
+     "text": "acknowledged",
+     "meaning": "인정했다",
+     "level": 2
+    },
+    {
+     "text": "cruel",
+     "meaning": "잔혹한",
+     "level": 2
+    },
+    {
+     "text": "sidewalk",
+     "meaning": "인도",
+     "level": 1
+    },
+    {
+     "text": "investor",
+     "meaning": "투자자",
+     "level": 2
+    },
+    {
+     "text": "conference",
+     "meaning": "콘퍼런스, 회의",
+     "level": 2
+    },
+    {
+     "text": "Midtown",
+     "meaning": "미드타운(뉴욕 맨해튼 중심가)",
+     "level": 3
+    },
+    {
+     "text": "urged",
+     "meaning": "촉구했다",
+     "level": 2
+    },
+    {
+     "text": "severity",
+     "meaning": "중대성, 심각성",
+     "level": 3
+    },
+    {
+     "text": "Mangione",
+     "meaning": "맨지오니(UHC CEO 살해 피고인)",
+     "level": 1
+    },
+    {
+     "text": "grateful",
+     "meaning": "감사하는",
+     "level": 2
+    },
+    {
+     "text": "prosecutors",
+     "meaning": "검찰, 검사들",
+     "level": 2
+    },
+    {
+     "text": "memo",
+     "meaning": "(변론) 의견서",
+     "level": 2
+    },
+    {
+     "text": "traces",
+     "meaning": "경위를 추적해 설명한다",
+     "level": 3
+    },
+    {
+     "text": "spiral",
+     "meaning": "악순환, 나선형 추락",
+     "level": 3
+    },
+    {
+     "text": "depression",
+     "meaning": "우울증",
+     "level": 2
+    },
+    {
+     "text": "portrait",
+     "meaning": "묘사, 초상",
+     "level": 3
+    },
+    {
+     "text": "adulthood",
+     "meaning": "성인기",
+     "level": 2
+    },
+    {
+     "text": "peers",
+     "meaning": "동료, 또래",
+     "level": 2
+    },
+    {
+     "text": "extraordinary",
+     "meaning": "비범한",
+     "level": 2
+    },
+    {
+     "text": "intellectual",
+     "meaning": "지적인",
+     "level": 2
+    },
+    {
+     "text": "humor",
+     "meaning": "유머",
+     "level": 1
+    },
+    {
+     "text": "compassion",
+     "meaning": "연민",
+     "level": 2
+    },
+    {
+     "text": "apparently",
+     "meaning": "겉보기에",
+     "level": 2
+    },
+    {
+     "text": "unlimited",
+     "meaning": "무한한",
+     "level": 2
+    },
+    {
+     "text": "ease",
+     "meaning": "완화하다",
+     "level": 2
+    },
+    {
+     "text": "outdoors",
+     "meaning": "야외",
+     "level": 1
+    },
+    {
+     "text": "dozen",
+     "meaning": "12개(묶음)",
+     "level": 1
+    },
+    {
+     "text": "tunnel",
+     "meaning": "터널",
+     "level": 1
+    },
+    {
+     "text": "isolation",
+     "meaning": "고립",
+     "level": 2
+    },
+    {
+     "text": "responsibility",
+     "meaning": "책임",
+     "level": 2
+    },
+    {
+     "text": "apologized",
+     "meaning": "사과했다",
+     "level": 1
+    },
+    {
+     "text": "admired",
+     "meaning": "존경받는",
+     "level": 2
+    },
+    {
+     "text": "plea",
+     "meaning": "(유죄) 인정, 답변",
+     "level": 3
+    },
+    {
+     "text": "healing",
+     "meaning": "치유",
+     "level": 2
+    },
+    {
+     "text": "supporters",
+     "meaning": "지지자들",
+     "level": 2
+    },
+    {
+     "text": "cheered",
+     "meaning": "환호했다",
+     "level": 2
+    },
+    {
+     "text": "corrupt",
+     "meaning": "부패한",
+     "level": 2
+    },
+    {
+     "text": "admiration",
+     "meaning": "찬사, 존경",
+     "level": 3
+    },
+    {
+     "text": "deems",
+     "meaning": "~로 여기다",
+     "level": 3
+    },
+    {
+     "text": "weighs",
+     "meaning": "저울질하다, 고려한다",
+     "level": 3
+    },
+    {
+     "text": "never-ending",
+     "meaning": "끝없는",
+     "level": 2
     }
    ]
   },
@@ -9897,6 +13677,76 @@
      "text": "Oscar",
      "meaning": "오스카상",
      "level": 0
+    },
+    {
+     "text": "declared",
+     "meaning": "선언했다",
+     "level": 2
+    },
+    {
+     "text": "located",
+     "meaning": "위치한",
+     "level": 2
+    },
+    {
+     "text": "newly",
+     "meaning": "새로",
+     "level": 2
+    },
+    {
+     "text": "nearby",
+     "meaning": "인근의",
+     "level": 2
+    },
+    {
+     "text": "criticized",
+     "meaning": "비판했다",
+     "level": 2
+    },
+    {
+     "text": "whom",
+     "meaning": "(그) 사람을",
+     "level": 2
+    },
+    {
+     "text": "officials",
+     "meaning": "공무원들, 당국자들",
+     "level": 2
+    },
+    {
+     "text": "remarks",
+     "meaning": "발언",
+     "level": 2
+    },
+    {
+     "text": "educated",
+     "meaning": "교육받은",
+     "level": 3
+    },
+    {
+     "text": "responsibility",
+     "meaning": "책임(을 질 수준)",
+     "level": 2
+    },
+    {
+     "text": "Nicknamed",
+     "meaning": "별명이 붙은",
+     "level": 2
+    },
+    {
+     "text": "cowboys",
+     "meaning": "카우보이",
+     "level": 1
+    },
+    {
+     "text": "supervisor",
+     "meaning": "(카운티) 감독위원",
+     "level": 3
+    },
+    {
+     "text": "opposing",
+     "meaning": "반대하는",
+     "level": 2
     }
    ],
    "views": [
@@ -10476,6 +14326,316 @@
      "text": "Mike Pence",
      "meaning": "마이크 펜스(전 부통령)",
      "level": 0
+    },
+    {
+     "text": "unlawfully",
+     "meaning": "불법적으로",
+     "level": 3
+    },
+    {
+     "text": "retaining",
+     "meaning": "보유(보관)하는",
+     "level": 3
+    },
+    {
+     "text": "Greenbelt",
+     "meaning": "그린벨트(미 메릴랜드주 도시)",
+     "level": 3
+    },
+    {
+     "text": "outcome",
+     "meaning": "결과",
+     "level": 2
+    },
+    {
+     "text": "stunning",
+     "meaning": "충격적인",
+     "level": 3
+    },
+    {
+     "text": "critic",
+     "meaning": "비판자",
+     "level": 2
+    },
+    {
+     "text": "repeatedly",
+     "meaning": "거듭",
+     "level": 2
+    },
+    {
+     "text": "urged",
+     "meaning": "촉구했다",
+     "level": 2
+    },
+    {
+     "text": "perceived",
+     "meaning": "(그렇게) 간주되는",
+     "level": 3
+    },
+    {
+     "text": "unlawful",
+     "meaning": "불법적인",
+     "level": 3
+    },
+    {
+     "text": "retention",
+     "meaning": "보유, 보관",
+     "level": 3
+    },
+    {
+     "text": "Investigators",
+     "meaning": "수사관들",
+     "level": 2
+    },
+    {
+     "text": "alerted",
+     "meaning": "통지를 받은",
+     "level": 3
+    },
+    {
+     "text": "hacked",
+     "meaning": "해킹당했다",
+     "level": 2
+    },
+    {
+     "text": "assessed",
+     "meaning": "평가했다",
+     "level": 3
+    },
+    {
+     "text": "proceeds",
+     "meaning": "수익금",
+     "level": 3
+    },
+    {
+     "text": "fell",
+     "meaning": "(요구에) 못 미쳤다",
+     "level": 3
+    },
+    {
+     "text": "Prosecutors",
+     "meaning": "검찰",
+     "level": 2
+    },
+    {
+     "text": "criticism",
+     "meaning": "비판",
+     "level": 2
+    },
+    {
+     "text": "Abbe Lowell",
+     "meaning": "애비 로웰(볼턴의 변호인)",
+     "level": 3
+    },
+    {
+     "text": "accused",
+     "meaning": "비난했다",
+     "level": 2
+    },
+    {
+     "text": "severity",
+     "meaning": "심각성",
+     "level": 3
+    },
+    {
+     "text": "harsher",
+     "meaning": "더 가혹한",
+     "level": 3
+    },
+    {
+     "text": "prominent",
+     "meaning": "저명한",
+     "level": 3
+    },
+    {
+     "text": "careless",
+     "meaning": "부주의한",
+     "level": 2
+    },
+    {
+     "text": "intentional",
+     "meaning": "의도적인",
+     "level": 3
+    },
+    {
+     "text": "disclosure",
+     "meaning": "공개, 누설",
+     "level": 3
+    },
+    {
+     "text": "Theodore Chuang",
+     "meaning": "시어도어 추앙(미 연방판사)",
+     "level": 3
+    },
+    {
+     "text": "possessed",
+     "meaning": "소지했다",
+     "level": 3
+    },
+    {
+     "text": "warned",
+     "meaning": "경고했다",
+     "level": 2
+    },
+    {
+     "text": "disclosing",
+     "meaning": "누설하는 것",
+     "level": 3
+    },
+    {
+     "text": "intelligence",
+     "meaning": "정보(기관)",
+     "level": 2
+    },
+    {
+     "text": "literally",
+     "meaning": "말 그대로",
+     "level": 2
+    },
+    {
+     "text": "United States",
+     "meaning": "미국",
+     "level": 0
+    },
+    {
+     "text": "well-regarded",
+     "meaning": "평판이 좋은",
+     "level": 3
+    },
+    {
+     "text": "criticized",
+     "meaning": "비판했던",
+     "level": 2
+    },
+    {
+     "text": "mishandling",
+     "meaning": "부실하게 다룬",
+     "level": 3
+    },
+    {
+     "text": "problematic",
+     "meaning": "문제의 소지가 있는",
+     "level": 3
+    },
+    {
+     "text": "broader",
+     "meaning": "더 넓은",
+     "level": 2
+    },
+    {
+     "text": "officials",
+     "meaning": "공직자들",
+     "level": 2
+    },
+    {
+     "text": "directly",
+     "meaning": "직접",
+     "level": 2
+    },
+    {
+     "text": "punished",
+     "meaning": "처벌받는",
+     "level": 2
+    },
+    {
+     "text": "absolutely",
+     "meaning": "절대적으로",
+     "level": 2
+    },
+    {
+     "text": "unusual",
+     "meaning": "이례적인",
+     "level": 2
+    },
+    {
+     "text": "defendant",
+     "meaning": "피고인",
+     "level": 3
+    },
+    {
+     "text": "ever-looming",
+     "meaning": "끊임없이 다가오는",
+     "level": 3
+    },
+    {
+     "text": "regime",
+     "meaning": "정권",
+     "level": 3
+    },
+    {
+     "text": "protection",
+     "meaning": "보호",
+     "level": 2
+    },
+    {
+     "text": "extensively",
+     "meaning": "길게, 충분히",
+     "level": 3
+    },
+    {
+     "text": "haste",
+     "meaning": "서두름",
+     "level": 3
+    },
+    {
+     "text": "convey",
+     "meaning": "전달하다",
+     "level": 3
+    },
+    {
+     "text": "behavior",
+     "meaning": "행동",
+     "level": 2
+    },
+    {
+     "text": "contradicted",
+     "meaning": "모순됐다",
+     "level": 3
+    },
+    {
+     "text": "procedures",
+     "meaning": "절차",
+     "level": 3
+    },
+    {
+     "text": "Roman Rozhavsky",
+     "meaning": "로만 로자브스키(FBI 방첩부 관계자)",
+     "level": 3
+    },
+    {
+     "text": "unmistakable",
+     "meaning": "분명한",
+     "level": 3
+    },
+    {
+     "text": "disagreements",
+     "meaning": "불화, 의견 충돌",
+     "level": 2
+    },
+    {
+     "text": "portrayed",
+     "meaning": "묘사했다",
+     "level": 2
+    },
+    {
+     "text": "sued",
+     "meaning": "고소했다",
+     "level": 2
+    },
+    {
+     "text": "publication",
+     "meaning": "출간",
+     "level": 2
+    },
+    {
+     "text": "denied",
+     "meaning": "기각했다",
+     "level": 2
+    },
+    {
+     "text": "investigation",
+     "meaning": "수사",
+     "level": 2
     }
    ],
    "views": [
@@ -10937,6 +15097,131 @@
     {
      "text": "raised",
      "meaning": "올렸다",
+     "level": 1
+    },
+    {
+     "text": "Economic",
+     "meaning": "경제의",
+     "level": 2
+    },
+    {
+     "text": "citing",
+     "meaning": "~을 근거로 들어",
+     "level": 3
+    },
+    {
+     "text": "global",
+     "meaning": "세계적인",
+     "level": 2
+    },
+    {
+     "text": "Paris-based",
+     "meaning": "파리에 본부를 둔",
+     "level": 3
+    },
+    {
+     "text": "forecast",
+     "meaning": "전망(하다)",
+     "level": 2
+    },
+    {
+     "text": "expand",
+     "meaning": "성장하다, 확대되다",
+     "level": 2
+    },
+    {
+     "text": "estimated",
+     "meaning": "추정했다",
+     "level": 2
+    },
+    {
+     "text": "sustainably",
+     "meaning": "지속 가능하게",
+     "level": 3
+    },
+    {
+     "text": "amid",
+     "meaning": "~ 속에서, ~ 가운데",
+     "level": 3
+    },
+    {
+     "text": "outlook",
+     "meaning": "전망",
+     "level": 2
+    },
+    {
+     "text": "broadly",
+     "meaning": "대체로",
+     "level": 2
+    },
+    {
+     "text": "uncertainty",
+     "meaning": "불확실성",
+     "level": 3
+    },
+    {
+     "text": "advised",
+     "meaning": "권고했다",
+     "level": 2
+    },
+    {
+     "text": "strengthen",
+     "meaning": "강화하다",
+     "level": 2
+    },
+    {
+     "text": "gradually",
+     "meaning": "점진적으로",
+     "level": 2
+    },
+    {
+     "text": "revenue",
+     "meaning": "세수, 수입",
+     "level": 3
+    },
+    {
+     "text": "rely",
+     "meaning": "의존하다",
+     "level": 2
+    },
+    {
+     "text": "structural",
+     "meaning": "구조적인",
+     "level": 3
+    },
+    {
+     "text": "significant",
+     "meaning": "상당한, 큰",
+     "level": 2
+    },
+    {
+     "text": "swings",
+     "meaning": "(경기) 변동, 등락",
+     "level": 3
+    },
+    {
+     "text": "industrial",
+     "meaning": "산업의",
+     "level": 2
+    },
+    {
+     "text": "encourage",
+     "meaning": "장려하다, 촉진하다",
+     "level": 2
+    },
+    {
+     "text": "adopt",
+     "meaning": "도입하다, 채택하다",
+     "level": 2
+    },
+    {
+     "text": "forecasters",
+     "meaning": "전망 기관들, 예측가들",
+     "level": 3
+    },
+    {
+     "text": "chip",
+     "meaning": "반도체",
      "level": 1
     }
    ],
@@ -11458,6 +15743,151 @@
      "text": "used his pardon power extensively",
      "meaning": "사면권을 폭넓게 썼다",
      "level": 3
+    },
+    {
+     "text": "dozens",
+     "meaning": "수십 명",
+     "level": 1
+    },
+    {
+     "text": "jazz",
+     "meaning": "재즈",
+     "level": 0
+    },
+    {
+     "text": "professional",
+     "meaning": "프로의",
+     "level": 1
+    },
+    {
+     "text": "gambling",
+     "meaning": "도박",
+     "level": 1
+    },
+    {
+     "text": "Ames",
+     "meaning": "스티븐 에임스(캐나다 골퍼)",
+     "level": 3
+    },
+    {
+     "text": "Canadian-Trinidadian",
+     "meaning": "캐나다-트리니다드토바고계의",
+     "level": 3
+    },
+    {
+     "text": "official",
+     "meaning": "당국자, 관리",
+     "level": 1
+    },
+    {
+     "text": "falsely",
+     "meaning": "거짓으로",
+     "level": 2
+    },
+    {
+     "text": "afterward",
+     "meaning": "그 후에",
+     "level": 2
+    },
+    {
+     "text": "United States",
+     "meaning": "미국",
+     "level": 0
+    },
+    {
+     "text": "Emmanuel Gazmey-Santiago",
+     "meaning": "에마누엘 가즈메이산티아고(푸에르토리코 래퍼 아누엘 AA)",
+     "level": 3
+    },
+    {
+     "text": "Ferome Jason Brown",
+     "meaning": "페로메 제이슨 브라운(마약 범죄 사면자)",
+     "level": 3
+    },
+    {
+     "text": "violating",
+     "meaning": "위반한",
+     "level": 2
+    },
+    {
+     "text": "criticized",
+     "meaning": "비판해 왔다",
+     "level": 2
+    },
+    {
+     "text": "unfairly",
+     "meaning": "부당하게",
+     "level": 2
+    },
+    {
+     "text": "punished",
+     "meaning": "처벌받은",
+     "level": 2
+    },
+    {
+     "text": "modifying",
+     "meaning": "개조하는",
+     "level": 2
+    },
+    {
+     "text": "Jeff Daugherty",
+     "meaning": "제프 도허티(로비스트)",
+     "level": 3
+    },
+    {
+     "text": "grateful",
+     "meaning": "감사하는",
+     "level": 2
+    },
+    {
+     "text": "restoring",
+     "meaning": "회복시켜 주는",
+     "level": 2
+    },
+    {
+     "text": "investigation",
+     "meaning": "(언론의) 조사 취재",
+     "level": 2
+    },
+    {
+     "text": "second-term",
+     "meaning": "(트럼프) 두 번째 임기의",
+     "level": 2
+    },
+    {
+     "text": "erased",
+     "meaning": "없애 버렸다, 면제했다",
+     "level": 2
+    },
+    {
+     "text": "unpaid",
+     "meaning": "미납된",
+     "level": 2
+    },
+    {
+     "text": "owed",
+     "meaning": "지급해야 했던",
+     "level": 2
+    },
+    {
+     "text": "pledged",
+     "meaning": "공언했다, 약속했다",
+     "level": 2
+    },
+    {
+     "text": "lobby",
+     "meaning": "로비하다",
+     "level": 2
+    },
+    {
+     "text": "foolishly",
+     "meaning": "어리석게",
+     "level": 2
+    },
+    {
+     "text": "robust",
+     "meaning": "탄탄한, 엄격한",
+     "level": 2
     }
    ],
    "views": [
@@ -11748,6 +16178,36 @@
     {
      "text": "burden",
      "meaning": "부담",
+     "level": 2
+    },
+    {
+     "text": "initiative",
+     "meaning": "(정부의) 구상, 사업",
+     "level": 3
+    },
+    {
+     "text": "intended",
+     "meaning": "의도된, 목적으로 한",
+     "level": 2
+    },
+    {
+     "text": "increasingly",
+     "meaning": "점점 더",
+     "level": 2
+    },
+    {
+     "text": "employment",
+     "meaning": "취업, 고용",
+     "level": 2
+    },
+    {
+     "text": "financial",
+     "meaning": "재정적인",
+     "level": 2
+    },
+    {
+     "text": "divided",
+     "meaning": "나뉘어 배분되다",
      "level": 2
     }
    ],
@@ -12324,6 +16784,101 @@
      "text": "scale",
      "meaning": "규모",
      "level": 2
+    },
+    {
+     "text": "disclosed",
+     "meaning": "공개했다, 밝혔다",
+     "level": 2
+    },
+    {
+     "text": "citing",
+     "meaning": "~를 인용해",
+     "level": 2
+    },
+    {
+     "text": "payment",
+     "meaning": "(결제) 정보, 지불",
+     "level": 1
+    },
+    {
+     "text": "passwords",
+     "meaning": "비밀번호",
+     "level": 1
+    },
+    {
+     "text": "United States",
+     "meaning": "미국",
+     "level": 0
+    },
+    {
+     "text": "attackers",
+     "meaning": "공격자들",
+     "level": 2
+    },
+    {
+     "text": "advised",
+     "meaning": "권고했다",
+     "level": 2
+    },
+    {
+     "text": "expand",
+     "meaning": "확대하다",
+     "level": 1
+    },
+    {
+     "text": "warning",
+     "meaning": "경고하는",
+     "level": 2
+    },
+    {
+     "text": "unclear",
+     "meaning": "불분명한",
+     "level": 2
+    },
+    {
+     "text": "Elsewhere",
+     "meaning": "다른 곳에서는, 한편",
+     "level": 2
+    },
+    {
+     "text": "researchers",
+     "meaning": "연구원들",
+     "level": 2
+    },
+    {
+     "text": "independently",
+     "meaning": "독자적으로, 각자",
+     "level": 2
+    },
+    {
+     "text": "mathematical",
+     "meaning": "수학적인",
+     "level": 2
+    },
+    {
+     "text": "identify",
+     "meaning": "(구체적으로) 밝히다, 식별하다",
+     "level": 2
+    },
+    {
+     "text": "restricting",
+     "meaning": "제한하는",
+     "level": 2
+    },
+    {
+     "text": "findings",
+     "meaning": "(연구) 결과",
+     "level": 2
+    },
+    {
+     "text": "adopt",
+     "meaning": "도입하다, 채택하다",
+     "level": 2
+    },
+    {
+     "text": "urged",
+     "meaning": "촉구했다",
+     "level": 2
     }
    ]
   },
@@ -12685,6 +17240,196 @@
      "text": "reiterated",
      "meaning": "거듭 밝혔다",
      "level": 4
+    },
+    {
+     "text": "increasingly",
+     "meaning": "점점 더",
+     "level": 2
+    },
+    {
+     "text": "restricting",
+     "meaning": "제한하는",
+     "level": 2
+    },
+    {
+     "text": "artificial",
+     "meaning": "인공의",
+     "level": 1
+    },
+    {
+     "text": "intelligence",
+     "meaning": "지능",
+     "level": 1
+    },
+    {
+     "text": "reservations",
+     "meaning": "예약",
+     "level": 1
+    },
+    {
+     "text": "citing",
+     "meaning": "~을 이유로 들며",
+     "level": 3
+    },
+    {
+     "text": "privacy",
+     "meaning": "사생활, 개인정보 보호",
+     "level": 2
+    },
+    {
+     "text": "startup",
+     "meaning": "스타트업, 신생 기업",
+     "level": 2
+    },
+    {
+     "text": "entrepreneurs",
+     "meaning": "기업가들",
+     "level": 3
+    },
+    {
+     "text": "dispute",
+     "meaning": "분쟁, 논란",
+     "level": 2
+    },
+    {
+     "text": "official",
+     "meaning": "관계자",
+     "level": 2
+    },
+    {
+     "text": "review",
+     "meaning": "검토하다",
+     "level": 2
+    },
+    {
+     "text": "reliability",
+     "meaning": "신뢰성",
+     "level": 3
+    },
+    {
+     "text": "stability",
+     "meaning": "안정성",
+     "level": 2
+    },
+    {
+     "text": "protection",
+     "meaning": "보호",
+     "level": 2
+    },
+    {
+     "text": "homepage",
+     "meaning": "홈페이지",
+     "level": 1
+    },
+    {
+     "text": "explicitly",
+     "meaning": "명시적으로",
+     "level": 3
+    },
+    {
+     "text": "inquiries",
+     "meaning": "문의",
+     "level": 2
+    },
+    {
+     "text": "automated",
+     "meaning": "자동화된",
+     "level": 2
+    },
+    {
+     "text": "bookings",
+     "meaning": "예약",
+     "level": 2
+    },
+    {
+     "text": "cancel",
+     "meaning": "취소하다",
+     "level": 1
+    },
+    {
+     "text": "calendars",
+     "meaning": "일정표, 달력",
+     "level": 1
+    },
+    {
+     "text": "affairs",
+     "meaning": "(개인) 일정과 용무",
+     "level": 2
+    },
+    {
+     "text": "popularity",
+     "meaning": "인기",
+     "level": 2
+    },
+    {
+     "text": "Lee Hong-woo",
+     "meaning": "이홍우(피클 이용자)",
+     "level": 3
+    },
+    {
+     "text": "workshop",
+     "meaning": "작업장, 공방",
+     "level": 2
+    },
+    {
+     "text": "feedback",
+     "meaning": "반응, 평가",
+     "level": 2
+    },
+    {
+     "text": "controversy",
+     "meaning": "논란",
+     "level": 2
+    },
+    {
+     "text": "unclear",
+     "meaning": "불분명한",
+     "level": 2
+    },
+    {
+     "text": "poses",
+     "meaning": "(문제를) 제기하다",
+     "level": 3
+    },
+    {
+     "text": "accessible",
+     "meaning": "접근 가능한",
+     "level": 2
+    },
+    {
+     "text": "overlap",
+     "meaning": "겹치다",
+     "level": 2
+    },
+    {
+     "text": "explanation",
+     "meaning": "설명",
+     "level": 2
+    },
+    {
+     "text": "kilometers",
+     "meaning": "킬로미터",
+     "level": 1
+    },
+    {
+     "text": "formally",
+     "meaning": "공식적으로",
+     "level": 2
+    },
+    {
+     "text": "examine",
+     "meaning": "조사하다, 검토하다",
+     "level": 2
+    },
+    {
+     "text": "impede",
+     "meaning": "방해하다",
+     "level": 4
+    },
+    {
+     "text": "verifying",
+     "meaning": "확인하는",
+     "level": 3
     }
    ],
    "views": [
@@ -13022,6 +17767,116 @@
      "text": "Canada",
      "meaning": "캐나다",
      "level": 0
+    },
+    {
+     "text": "temporarily",
+     "meaning": "일시적으로",
+     "level": 2
+    },
+    {
+     "text": "residents",
+     "meaning": "주민들",
+     "level": 2
+    },
+    {
+     "text": "payments",
+     "meaning": "납부, 지불",
+     "level": 2
+    },
+    {
+     "text": "upgrade",
+     "meaning": "업그레이드, 개선",
+     "level": 2
+    },
+    {
+     "text": "investigated",
+     "meaning": "조사되고 있는",
+     "level": 3
+    },
+    {
+     "text": "hackers",
+     "meaning": "해커들",
+     "level": 2
+    },
+    {
+     "text": "reportedly",
+     "meaning": "알려진 바로는",
+     "level": 3
+    },
+    {
+     "text": "indication",
+     "meaning": "징후",
+     "level": 3
+    },
+    {
+     "text": "hack",
+     "meaning": "해킹",
+     "level": 2
+    },
+    {
+     "text": "cyber-security",
+     "meaning": "사이버 보안",
+     "level": 2
+    },
+    {
+     "text": "broadcaster",
+     "meaning": "방송사",
+     "level": 3
+    },
+    {
+     "text": "sensitive",
+     "meaning": "민감한",
+     "level": 3
+    },
+    {
+     "text": "examining",
+     "meaning": "조사하고 있는",
+     "level": 3
+    },
+    {
+     "text": "outlets",
+     "meaning": "언론사들",
+     "level": 3
+    },
+    {
+     "text": "officials",
+     "meaning": "당국자들",
+     "level": 2
+    },
+    {
+     "text": "researcher",
+     "meaning": "연구원",
+     "level": 2
+    },
+    {
+     "text": "increasingly",
+     "meaning": "점점 더",
+     "level": 2
+    },
+    {
+     "text": "pressure",
+     "meaning": "압박",
+     "level": 2
+    },
+    {
+     "text": "unnamed",
+     "meaning": "익명의",
+     "level": 3
+    },
+    {
+     "text": "warned",
+     "meaning": "경고했다",
+     "level": 2
+    },
+    {
+     "text": "webpages",
+     "meaning": "웹페이지",
+     "level": 2
+    },
+    {
+     "text": "locate",
+     "meaning": "찾아내다",
+     "level": 2
     }
    ],
    "views": [
@@ -13453,6 +18308,91 @@
      "text": "hold",
      "meaning": "담고 있다",
      "level": 2
+    },
+    {
+     "text": "detected",
+     "meaning": "감지했다",
+     "level": 2
+    },
+    {
+     "text": "unfolded",
+     "meaning": "전개되었다, 벌어졌다",
+     "level": 3
+    },
+    {
+     "text": "cautioned",
+     "meaning": "경고했다, 주의를 당부했다",
+     "level": 3
+    },
+    {
+     "text": "indications",
+     "meaning": "징후, 조짐",
+     "level": 3
+    },
+    {
+     "text": "throughout",
+     "meaning": "처음부터 끝까지, 전반에 걸쳐",
+     "level": 2
+    },
+    {
+     "text": "investigating",
+     "meaning": "조사하고 있는",
+     "level": 2
+    },
+    {
+     "text": "extensive",
+     "meaning": "광범위한",
+     "level": 3
+    },
+    {
+     "text": "consultation",
+     "meaning": "협의",
+     "level": 3
+    },
+    {
+     "text": "promptly",
+     "meaning": "신속히",
+     "level": 3
+    },
+    {
+     "text": "investigation's",
+     "meaning": "조사의",
+     "level": 2
+    },
+    {
+     "text": "regards",
+     "meaning": "~로 여기다",
+     "level": 2
+    },
+    {
+     "text": "protection",
+     "meaning": "보호",
+     "level": 2
+    },
+    {
+     "text": "savings",
+     "meaning": "저축, 노후 자금",
+     "level": 2
+    },
+    {
+     "text": "pension",
+     "meaning": "연금",
+     "level": 2
+    },
+    {
+     "text": "regulators",
+     "meaning": "규제 당국",
+     "level": 3
+    },
+    {
+     "text": "detection",
+     "meaning": "감지, 탐지",
+     "level": 3
+    },
+    {
+     "text": "hacking",
+     "meaning": "해킹",
+     "level": 1
     }
    ]
   }
