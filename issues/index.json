@@ -1,227 +1,232 @@
 [
-  {
-    "edition": "2026-12-06-am",
-    "publishedAt": "2026-12-06T04:18:05+09:00",
-    "lead": "MI6 Chief Warns of 'Potentially Catastrophic' AI Risks and Cognitive Warfare, Urging Governments to 'Act Now'"
-  },
-  {
-    "edition": "2026-12-05-pm",
-    "publishedAt": "2026-12-05T18:43:49+09:00",
-    "lead": "Trump Names UN Ambassador Mike Waltz White House Press Secretary, Third of His Second Term"
-  },
-  {
-    "edition": "2026-12-05-am",
-    "publishedAt": "2026-12-05T04:50:00+09:00",
-    "lead": "Venezuela's Edmundo González Returns From 27 Months in Exile as Opposition Presses for a New Presidential Vote"
-  },
-  {
-    "edition": "2026-12-04-pm",
-    "publishedAt": "2026-12-04T18:21:39+09:00",
-    "lead": "Huang concedes Nvidia chips were smuggled to China as senators threaten subpoenas"
-  },
-  {
-    "edition": "2026-12-04-am",
-    "publishedAt": "2026-12-04T04:23:51+09:00",
-    "lead": "Tech Giants Urge Swift Move to Advanced Encryption After NSA Warns of AI Threat"
-  },
-  {
-    "edition": "2026-12-03-pm",
-    "publishedAt": "2026-12-03T18:20:20+09:00",
-    "lead": "Russian Strikes Kill at Least 24 Across Ukraine, Damage German Embassy and Kyiv Opera House"
-  },
-  {
-    "edition": "2026-12-03-am",
-    "publishedAt": "2026-12-03T04:27:14+09:00",
-    "lead": "OpenAI Opens Its Always-On Dots Agents to $20 ChatGPT Plus Users Worldwide"
-  },
-  {
-    "edition": "2026-12-02-pm",
-    "publishedAt": "2026-12-02T18:16:32+09:00",
-    "lead": "US Parents Sue Google to Strip Gemini AI From Schools as Lawmakers Urge Federal Probe"
-  },
-  {
-    "edition": "2026-12-02-am",
-    "publishedAt": "2026-12-02T04:26:02+09:00",
-    "lead": "UN Rights Office Says Israel Likely Committed War Crimes in Lebanon; Israel Rejects Report as Biased"
-  },
-  {
-    "edition": "2026-12-01-pm",
-    "publishedAt": "2026-12-01T18:36:21+09:00",
-    "lead": "Kim Jong-un Arrives in Beijing by Armoured Train for First State Visit as China Eyes Go-Between Role"
-  },
-  {
-    "edition": "2026-12-01-am",
-    "publishedAt": "2026-12-01T04:29:47+09:00",
-    "lead": "Kim Jong-un Heads to China for First State Visit as Xi Hosts Him Ahead of G20 Talks With Trump"
-  },
-  {
-    "edition": "2026-11-30-pm",
-    "publishedAt": "2026-11-30T18:29:07+09:00",
-    "lead": "North Korea's Kim to Make State Visit to China as Ties Deepen and Trump Meeting Speculation Grows"
-  },
-  {
-    "edition": "2026-11-30-am",
-    "publishedAt": "2026-11-30T05:00:00+09:00",
-    "lead": "OpenAI Countersues Apple, Alleging Trade-Secret Theft and Pressure on Suppliers Over AI Devices"
-  },
-  {
-    "edition": "2026-11-29-pm",
-    "publishedAt": "2026-11-29T19:17:08+09:00",
-    "lead": "Israeli Strike Kills Two Doctors Without Borders Workers at Gaza Clinic as Israel Alleges Hamas Ties"
-  },
-  {
-    "edition": "2026-11-29-am",
-    "publishedAt": "2026-11-29T04:30:18+09:00",
-    "lead": "OpenAI Countersues Apple, Alleging Stolen Trade Secrets and Pressure on Shared Suppliers"
-  },
-  {
-    "edition": "2026-11-28-pm",
-    "publishedAt": "2026-11-28T18:21:50+09:00",
-    "lead": "Lee Vows All-Out Push to Lead AI Race as GS Breaks Ground on Asia's Largest Data Center in Gangwon"
-  },
-  {
-    "edition": "2026-11-28-am",
-    "publishedAt": "2026-11-28T04:17:51+09:00",
-    "lead": "SAP Weighs Cutting at Least 10,000 Jobs in AI Pivot, Bloomberg Reports"
-  },
-  {
-    "edition": "2026-11-27-pm",
-    "publishedAt": "2026-11-27T18:26:57+09:00",
-    "lead": "US Approves SpaceX Plan for Up to One Million Satellites as Orbital AI Data Centers"
-  },
-  {
-    "edition": "2026-11-27-am",
-    "publishedAt": "2026-11-27T04:19:08+09:00",
-    "lead": "Nvidia Halts Server Shipments to Four Southeast Asian Nations as US Export Curbs Take Hold"
-  },
-  {
-    "edition": "2026-11-26-pm",
-    "publishedAt": "2026-11-26T18:16:31+09:00",
-    "lead": "Kim Jong-un Tours Nuclear Sites, Urges Wider Role for Tactical Weapons and Sets Terms for Any Talks With Washington"
-  },
-  {
-    "edition": "2026-11-26-am",
-    "publishedAt": "2026-11-26T04:17:11+09:00",
-    "lead": "Nvidia Reinstates Huang as CEO After White House Push, as Congress and Regulators Press Megaspeed Probes"
-  },
-  {
-    "edition": "2026-11-25-pm",
-    "publishedAt": "2026-11-25T18:19:33+09:00",
-    "lead": "North Korea Expels Swiss Diplomatic Office Head Over Sanctions on Children's Camp Weeks After Mission Reopened"
-  },
-  {
-    "edition": "2026-11-25-am",
-    "publishedAt": "2026-11-25T04:28:49+09:00",
-    "lead": "Nvidia Reinstates Jensen Huang as CEO After Trump Presses Board, Igniting Bipartisan Backlash and Probes"
-  },
-  {
-    "edition": "2026-11-24-pm",
-    "publishedAt": "2026-11-24T18:23:36+09:00",
-    "lead": "COP31 Climate Talks Collapse in Turkey as EU Rejects Pact That Omits Fossil Fuels"
-  },
-  {
-    "edition": "2026-11-24-am",
-    "publishedAt": "2026-11-24T05:00:00+09:00",
-    "lead": "Nvidia Reinstates Jensen Huang as CEO 11 Days After Exit as Trump Lobbies Board and Tech Stocks Surge"
-  },
-  {
-    "edition": "2026-11-23-pm",
-    "publishedAt": "2026-11-23T18:19:31+09:00",
-    "lead": "South Korea's Education Minister Quits Over Chaotic AI Anti-Cheating Push Before College Entrance Exam"
-  },
-  {
-    "edition": "2026-11-23-am",
-    "publishedAt": "2026-11-23T04:21:59+09:00",
-    "lead": "South Korea's Education Minister Quits Over Chaotic Anti-AI Cheating Rules Before College Entrance Exam"
-  },
-  {
-    "edition": "2026-11-22-pm",
-    "publishedAt": "2026-11-22T18:39:37+09:00",
-    "lead": "UN Court Rules Myanmar Committed Genocide Against Rohingya, First Such Finding Against a State"
-  },
-  {
-    "edition": "2026-11-22-am",
-    "publishedAt": "2026-11-22T04:34:47+09:00",
-    "lead": "Nvidia's Huang Resigns Amid Scandal and Eyes Return as Trump Backs Him, Then Threatens Tax on Overseas AI Data Centers"
-  },
-  {
-    "edition": "2026-11-21-pm",
-    "publishedAt": "2026-11-21T18:19:55+09:00",
-    "lead": "Trump Says Korean Peninsula Dangers Came Up at Summit With Xi and Putin as Kim Stays Out of Sight"
-  },
-  {
-    "edition": "2026-11-21-am",
-    "publishedAt": "2026-11-21T04:20:02+09:00",
-    "lead": "Anthropic Shares Slide Toward IPO Price as Tech Sell-Off Pushes S&P 500 Into Correction"
-  },
-  {
-    "edition": "2026-11-20-pm",
-    "publishedAt": "2026-11-20T18:21:43+09:00",
-    "lead": "Anthropic Rings Nasdaq Bell After Record $81 Billion IPO, but AI Worries Linger"
-  },
-  {
-    "edition": "2026-11-20-am",
-    "publishedAt": "2026-11-20T04:19:50+09:00",
-    "lead": "Anthropic Raises Record $81.3bn in Nasdaq Debut, Hitting $2tn Value Before Shares Retreat"
-  },
-  {
-    "edition": "2026-11-19-pm",
-    "publishedAt": "2026-11-19T18:32:06+09:00",
-    "lead": "Anthropic Prices Record IPO at $83 a Share, Raising $81.3 Billion at a $1.5 Trillion Valuation"
-  },
-  {
-    "edition": "2026-11-19-am",
-    "publishedAt": "2026-11-19T04:19:53+09:00",
-    "lead": "Nvidia Halts Shipments of US-Approved Hopper AI Chips to China, Interim CEO Says"
-  },
-  {
-    "edition": "2026-11-18-pm",
-    "publishedAt": "2026-11-18T18:46:00+09:00",
-    "lead": "Trump Says He May Meet Kim Jong-un in China as Kremlin Signals Putin Is Open to a Meeting"
-  },
-  {
-    "edition": "2026-11-18-am",
-    "publishedAt": "2026-11-18T04:26:07+09:00",
-    "lead": "Trump Says US Taking Reported Iranian 'Dirty Bomb' Plot 'Very Seriously' as Tehran Calls CNN Report Baseless"
-  },
-  {
-    "edition": "2026-11-17-pm",
-    "publishedAt": "2026-11-17T18:31:08+09:00",
-    "lead": "Trump Says He May Meet Kim Jong-un in China as Experts Doubt North Korea Will Feature at Trilateral Summit"
-  },
-  {
-    "edition": "2026-11-17-am",
-    "publishedAt": "2026-11-17T04:35:33+09:00",
-    "lead": "Nvidia Board Resists Push to Reinstate Huang as Backers, Trump and Investors Weigh In"
-  },
-  {
-    "edition": "2026-11-16-pm",
-    "publishedAt": "2026-11-16T18:29:22+09:00",
-    "lead": "Estonia to Close All Russian Border Crossings After Foiled Arson Attack on Drone Maker"
-  },
-  {
-    "edition": "2026-11-16-am",
-    "publishedAt": "2026-11-16T04:25:33+09:00",
-    "lead": "Italy Fines Meta €805 Million Over Facebook's Access to Android Users' Photos Without Consent"
-  },
-  {
-    "edition": "2026-11-15-pm",
-    "publishedAt": "2026-11-15T18:37:51+09:00",
-    "lead": "Italy Fines Meta €805 Million Over Facebook's Gallery Access on Android"
-  },
-  {
-    "edition": "2026-11-15-am",
-    "publishedAt": "2026-11-15T04:33:31+09:00",
-    "lead": "OpenAI Launches ChatGPT Wallet So AI Agents Can Shop for You"
-  },
-  {
-    "edition": "2026-11-14-am",
-    "publishedAt": "2026-11-14T04:35:29+09:00",
-    "lead": "OpenAI Launches ChatGPT Wallet So AI Agents Can Pay for Purchases"
-  },
-  {
-    "edition": "2026-11-13-pm",
-    "publishedAt": "2026-11-13T23:15:50+09:00",
-    "lead": "Microsoft Outage Hits Outlook, Teams and Copilot Around the World"
-  }
+ {
+  "edition": "2026-12-06-pm",
+  "publishedAt": "2026-12-06T18:16:54+09:00",
+  "lead": "OpenAI and Anthropic Say Unreleased AI Models Found Weak Spots in Internet Encryption, Rattling Crypto"
+ },
+ {
+  "edition": "2026-12-06-am",
+  "publishedAt": "2026-12-06T04:18:05+09:00",
+  "lead": "MI6 Chief Warns of 'Potentially Catastrophic' AI Risks and Cognitive Warfare, Urging Governments to 'Act Now'"
+ },
+ {
+  "edition": "2026-12-05-pm",
+  "publishedAt": "2026-12-05T18:43:49+09:00",
+  "lead": "Trump Names UN Ambassador Mike Waltz White House Press Secretary, Third of His Second Term"
+ },
+ {
+  "edition": "2026-12-05-am",
+  "publishedAt": "2026-12-05T04:50:00+09:00",
+  "lead": "Venezuela's Edmundo González Returns From 27 Months in Exile as Opposition Presses for a New Presidential Vote"
+ },
+ {
+  "edition": "2026-12-04-pm",
+  "publishedAt": "2026-12-04T18:21:39+09:00",
+  "lead": "Huang concedes Nvidia chips were smuggled to China as senators threaten subpoenas"
+ },
+ {
+  "edition": "2026-12-04-am",
+  "publishedAt": "2026-12-04T04:23:51+09:00",
+  "lead": "Tech Giants Urge Swift Move to Advanced Encryption After NSA Warns of AI Threat"
+ },
+ {
+  "edition": "2026-12-03-pm",
+  "publishedAt": "2026-12-03T18:20:20+09:00",
+  "lead": "Russian Strikes Kill at Least 24 Across Ukraine, Damage German Embassy and Kyiv Opera House"
+ },
+ {
+  "edition": "2026-12-03-am",
+  "publishedAt": "2026-12-03T04:27:14+09:00",
+  "lead": "OpenAI Opens Its Always-On Dots Agents to $20 ChatGPT Plus Users Worldwide"
+ },
+ {
+  "edition": "2026-12-02-pm",
+  "publishedAt": "2026-12-02T18:16:32+09:00",
+  "lead": "US Parents Sue Google to Strip Gemini AI From Schools as Lawmakers Urge Federal Probe"
+ },
+ {
+  "edition": "2026-12-02-am",
+  "publishedAt": "2026-12-02T04:26:02+09:00",
+  "lead": "UN Rights Office Says Israel Likely Committed War Crimes in Lebanon; Israel Rejects Report as Biased"
+ },
+ {
+  "edition": "2026-12-01-pm",
+  "publishedAt": "2026-12-01T18:36:21+09:00",
+  "lead": "Kim Jong-un Arrives in Beijing by Armoured Train for First State Visit as China Eyes Go-Between Role"
+ },
+ {
+  "edition": "2026-12-01-am",
+  "publishedAt": "2026-12-01T04:29:47+09:00",
+  "lead": "Kim Jong-un Heads to China for First State Visit as Xi Hosts Him Ahead of G20 Talks With Trump"
+ },
+ {
+  "edition": "2026-11-30-pm",
+  "publishedAt": "2026-11-30T18:29:07+09:00",
+  "lead": "North Korea's Kim to Make State Visit to China as Ties Deepen and Trump Meeting Speculation Grows"
+ },
+ {
+  "edition": "2026-11-30-am",
+  "publishedAt": "2026-11-30T05:00:00+09:00",
+  "lead": "OpenAI Countersues Apple, Alleging Trade-Secret Theft and Pressure on Suppliers Over AI Devices"
+ },
+ {
+  "edition": "2026-11-29-pm",
+  "publishedAt": "2026-11-29T19:17:08+09:00",
+  "lead": "Israeli Strike Kills Two Doctors Without Borders Workers at Gaza Clinic as Israel Alleges Hamas Ties"
+ },
+ {
+  "edition": "2026-11-29-am",
+  "publishedAt": "2026-11-29T04:30:18+09:00",
+  "lead": "OpenAI Countersues Apple, Alleging Stolen Trade Secrets and Pressure on Shared Suppliers"
+ },
+ {
+  "edition": "2026-11-28-pm",
+  "publishedAt": "2026-11-28T18:21:50+09:00",
+  "lead": "Lee Vows All-Out Push to Lead AI Race as GS Breaks Ground on Asia's Largest Data Center in Gangwon"
+ },
+ {
+  "edition": "2026-11-28-am",
+  "publishedAt": "2026-11-28T04:17:51+09:00",
+  "lead": "SAP Weighs Cutting at Least 10,000 Jobs in AI Pivot, Bloomberg Reports"
+ },
+ {
+  "edition": "2026-11-27-pm",
+  "publishedAt": "2026-11-27T18:26:57+09:00",
+  "lead": "US Approves SpaceX Plan for Up to One Million Satellites as Orbital AI Data Centers"
+ },
+ {
+  "edition": "2026-11-27-am",
+  "publishedAt": "2026-11-27T04:19:08+09:00",
+  "lead": "Nvidia Halts Server Shipments to Four Southeast Asian Nations as US Export Curbs Take Hold"
+ },
+ {
+  "edition": "2026-11-26-pm",
+  "publishedAt": "2026-11-26T18:16:31+09:00",
+  "lead": "Kim Jong-un Tours Nuclear Sites, Urges Wider Role for Tactical Weapons and Sets Terms for Any Talks With Washington"
+ },
+ {
+  "edition": "2026-11-26-am",
+  "publishedAt": "2026-11-26T04:17:11+09:00",
+  "lead": "Nvidia Reinstates Huang as CEO After White House Push, as Congress and Regulators Press Megaspeed Probes"
+ },
+ {
+  "edition": "2026-11-25-pm",
+  "publishedAt": "2026-11-25T18:19:33+09:00",
+  "lead": "North Korea Expels Swiss Diplomatic Office Head Over Sanctions on Children's Camp Weeks After Mission Reopened"
+ },
+ {
+  "edition": "2026-11-25-am",
+  "publishedAt": "2026-11-25T04:28:49+09:00",
+  "lead": "Nvidia Reinstates Jensen Huang as CEO After Trump Presses Board, Igniting Bipartisan Backlash and Probes"
+ },
+ {
+  "edition": "2026-11-24-pm",
+  "publishedAt": "2026-11-24T18:23:36+09:00",
+  "lead": "COP31 Climate Talks Collapse in Turkey as EU Rejects Pact That Omits Fossil Fuels"
+ },
+ {
+  "edition": "2026-11-24-am",
+  "publishedAt": "2026-11-24T05:00:00+09:00",
+  "lead": "Nvidia Reinstates Jensen Huang as CEO 11 Days After Exit as Trump Lobbies Board and Tech Stocks Surge"
+ },
+ {
+  "edition": "2026-11-23-pm",
+  "publishedAt": "2026-11-23T18:19:31+09:00",
+  "lead": "South Korea's Education Minister Quits Over Chaotic AI Anti-Cheating Push Before College Entrance Exam"
+ },
+ {
+  "edition": "2026-11-23-am",
+  "publishedAt": "2026-11-23T04:21:59+09:00",
+  "lead": "South Korea's Education Minister Quits Over Chaotic Anti-AI Cheating Rules Before College Entrance Exam"
+ },
+ {
+  "edition": "2026-11-22-pm",
+  "publishedAt": "2026-11-22T18:39:37+09:00",
+  "lead": "UN Court Rules Myanmar Committed Genocide Against Rohingya, First Such Finding Against a State"
+ },
+ {
+  "edition": "2026-11-22-am",
+  "publishedAt": "2026-11-22T04:34:47+09:00",
+  "lead": "Nvidia's Huang Resigns Amid Scandal and Eyes Return as Trump Backs Him, Then Threatens Tax on Overseas AI Data Centers"
+ },
+ {
+  "edition": "2026-11-21-pm",
+  "publishedAt": "2026-11-21T18:19:55+09:00",
+  "lead": "Trump Says Korean Peninsula Dangers Came Up at Summit With Xi and Putin as Kim Stays Out of Sight"
+ },
+ {
+  "edition": "2026-11-21-am",
+  "publishedAt": "2026-11-21T04:20:02+09:00",
+  "lead": "Anthropic Shares Slide Toward IPO Price as Tech Sell-Off Pushes S&P 500 Into Correction"
+ },
+ {
+  "edition": "2026-11-20-pm",
+  "publishedAt": "2026-11-20T18:21:43+09:00",
+  "lead": "Anthropic Rings Nasdaq Bell After Record $81 Billion IPO, but AI Worries Linger"
+ },
+ {
+  "edition": "2026-11-20-am",
+  "publishedAt": "2026-11-20T04:19:50+09:00",
+  "lead": "Anthropic Raises Record $81.3bn in Nasdaq Debut, Hitting $2tn Value Before Shares Retreat"
+ },
+ {
+  "edition": "2026-11-19-pm",
+  "publishedAt": "2026-11-19T18:32:06+09:00",
+  "lead": "Anthropic Prices Record IPO at $83 a Share, Raising $81.3 Billion at a $1.5 Trillion Valuation"
+ },
+ {
+  "edition": "2026-11-19-am",
+  "publishedAt": "2026-11-19T04:19:53+09:00",
+  "lead": "Nvidia Halts Shipments of US-Approved Hopper AI Chips to China, Interim CEO Says"
+ },
+ {
+  "edition": "2026-11-18-pm",
+  "publishedAt": "2026-11-18T18:46:00+09:00",
+  "lead": "Trump Says He May Meet Kim Jong-un in China as Kremlin Signals Putin Is Open to a Meeting"
+ },
+ {
+  "edition": "2026-11-18-am",
+  "publishedAt": "2026-11-18T04:26:07+09:00",
+  "lead": "Trump Says US Taking Reported Iranian 'Dirty Bomb' Plot 'Very Seriously' as Tehran Calls CNN Report Baseless"
+ },
+ {
+  "edition": "2026-11-17-pm",
+  "publishedAt": "2026-11-17T18:31:08+09:00",
+  "lead": "Trump Says He May Meet Kim Jong-un in China as Experts Doubt North Korea Will Feature at Trilateral Summit"
+ },
+ {
+  "edition": "2026-11-17-am",
+  "publishedAt": "2026-11-17T04:35:33+09:00",
+  "lead": "Nvidia Board Resists Push to Reinstate Huang as Backers, Trump and Investors Weigh In"
+ },
+ {
+  "edition": "2026-11-16-pm",
+  "publishedAt": "2026-11-16T18:29:22+09:00",
+  "lead": "Estonia to Close All Russian Border Crossings After Foiled Arson Attack on Drone Maker"
+ },
+ {
+  "edition": "2026-11-16-am",
+  "publishedAt": "2026-11-16T04:25:33+09:00",
+  "lead": "Italy Fines Meta €805 Million Over Facebook's Access to Android Users' Photos Without Consent"
+ },
+ {
+  "edition": "2026-11-15-pm",
+  "publishedAt": "2026-11-15T18:37:51+09:00",
+  "lead": "Italy Fines Meta €805 Million Over Facebook's Gallery Access on Android"
+ },
+ {
+  "edition": "2026-11-15-am",
+  "publishedAt": "2026-11-15T04:33:31+09:00",
+  "lead": "OpenAI Launches ChatGPT Wallet So AI Agents Can Shop for You"
+ },
+ {
+  "edition": "2026-11-14-am",
+  "publishedAt": "2026-11-14T04:35:29+09:00",
+  "lead": "OpenAI Launches ChatGPT Wallet So AI Agents Can Pay for Purchases"
+ },
+ {
+  "edition": "2026-11-13-pm",
+  "publishedAt": "2026-11-13T23:15:50+09:00",
+  "lead": "Microsoft Outage Hits Outlook, Teams and Copilot Around the World"
+ }
 ]
