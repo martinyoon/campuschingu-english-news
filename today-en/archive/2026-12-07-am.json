@@ -1,0 +1,2511 @@
+{
+ "edition": "2026-12-07-am",
+ "publishedAt": "2026-12-06T21:21:28+00:00",
+ "issues": [
+  {
+   "key": "2026-12-07-am-1",
+   "topic": "교육·대학",
+   "title": "Government and Universities to Split the Cost of Student AI Subscriptions From Next Spring Semester",
+   "titleKo": "내년 1학기부터 대학생 AI 구독료를 정부와 대학이 나눠 낸다",
+   "summary": "The Ministry of Education said it will launch a joint AI subscription support program for university students in March next year. Of the 40 billion won total, the government will provide 20 billion won and the universities will cover the rest.",
+   "why": "The policy aims to narrow the gaps in study and job preparation that open up depending on who can afford AI tools, so it bears directly on the burden each university student carries.",
+   "paragraphs": [
+    {
+     "en": "The Ministry of Education said on the 6th that it will launch a joint AI subscription support program for university students in March next year. Under the plan, several universities will form a consortium and sign a subscription contract together with an AI service provider, and the government and each university will split the cost in half. That would let students use generative AI from the first semester next year without paying subscription fees.",
+     "ko": "교육부는 6일 내년 3월부터 '대학생 AI 공동구독 지원 사업'을 추진한다고 밝혔어요. 여러 대학이 협의체를 꾸려 AI 서비스 업체와 함께 구독 계약을 맺으면, 정부와 각 대학이 비용을 절반씩 나누는 방식이에요. 이렇게 되면 학생들은 내년 1학기부터 구독료 부담 없이 생성형 AI를 쓸 수 있어요.",
+     "sents": [
+      {
+       "en": "The Ministry of Education said on the 6th that it will launch a joint AI subscription support program for university students in March next year.",
+       "ko": "교육부는 6일 내년 3월부터 '대학생 AI 공동구독 지원 사업'을 추진한다고 밝혔어요."
+      },
+      {
+       "en": "Under the plan, several universities will form a consortium and sign a subscription contract together with an AI service provider, and the government and each university will split the cost in half.",
+       "ko": "여러 대학이 협의체를 꾸려 AI 서비스 업체와 함께 구독 계약을 맺으면, 정부와 각 대학이 비용을 절반씩 나누는 방식이에요."
+      },
+      {
+       "en": "That would let students use generative AI from the first semester next year without paying subscription fees.",
+       "ko": "이렇게 되면 학생들은 내년 1학기부터 구독료 부담 없이 생성형 AI를 쓸 수 있어요."
+      }
+     ]
+    },
+    {
+     "en": "The total budget is 40 billion won, and the government will provide 20 billion won from its Future Response Fund. Participating universities will cover the rest. The support goes to undergraduates and master's and doctoral students at participating four-year universities, junior colleges and similar institutions. However, remote universities and schools that have not received institutional accreditation from the Korean Council for University Education are excluded.",
+     "ko": "전체 사업비는 400억 원이고, 정부는 미래대응기금에서 200억 원을 지원해요. 나머지는 참여 대학이 맡아요. 지원 대상은 사업에 참여하는 일반대와 전문대 등의 학부생과 석박사 과정 재학생이에요. 다만 원격 대학이나 한국대학교육협의회 기관평가인증을 받지 못한 대학 등은 빠져요.",
+     "sents": [
+      {
+       "en": "The total budget is 40 billion won, and the government will provide 20 billion won from its Future Response Fund.",
+       "ko": "전체 사업비는 400억 원이고, 정부는 미래대응기금에서 200억 원을 지원해요."
+      },
+      {
+       "en": "Participating universities will cover the rest.",
+       "ko": "나머지는 참여 대학이 맡아요."
+      },
+      {
+       "en": "The support goes to undergraduates and master's and doctoral students at participating four-year universities, junior colleges and similar institutions.",
+       "ko": "지원 대상은 사업에 참여하는 일반대와 전문대 등의 학부생과 석박사 과정 재학생이에요."
+      },
+      {
+       "en": "However, remote universities and schools that have not received institutional accreditation from the Korean Council for University Education are excluded.",
+       "ko": "다만 원격 대학이나 한국대학교육협의회 기관평가인증을 받지 못한 대학 등은 빠져요."
+      }
+     ]
+    },
+    {
+     "en": "A ministry survey of universities nationwide last month found that 146 schools were already supporting student AI subscriptions out of their own budgets. The average support was 133 million won per school. Meanwhile, 167 universities said they would take part in the joint subscription. The ministry plans to give a larger government share to small provincial private universities that are struggling financially.",
+     "ko": "교육부가 지난달 전국 대학을 조사해 보니 146개 대학이 이미 자체 예산으로 학생의 AI 구독을 지원하고 있었어요. 한 곳당 평균 지원액은 1억 3300만 원이었어요. 167개 대학은 이번 공동구독에 참여하겠다고 했어요. 교육부는 재정이 어려운 지방 소규모 사립대일수록 정부 지원 비중을 높일 방침이에요.",
+     "sents": [
+      {
+       "en": "A ministry survey of universities nationwide last month found that 146 schools were already supporting student AI subscriptions out of their own budgets.",
+       "ko": "교육부가 지난달 전국 대학을 조사해 보니 146개 대학이 이미 자체 예산으로 학생의 AI 구독을 지원하고 있었어요."
+      },
+      {
+       "en": "The average support was 133 million won per school.",
+       "ko": "한 곳당 평균 지원액은 1억 3300만 원이었어요."
+      },
+      {
+       "en": "Meanwhile, 167 universities said they would take part in the joint subscription.",
+       "ko": "167개 대학은 이번 공동구독에 참여하겠다고 했어요."
+      },
+      {
+       "en": "The ministry plans to give a larger government share to small provincial private universities that are struggling financially.",
+       "ko": "교육부는 재정이 어려운 지방 소규모 사립대일수록 정부 지원 비중을 높일 방침이에요."
+      }
+     ]
+    },
+    {
+     "en": "Choi Eun-ok, the vice minister acting as education minister, said she expects the program to minimize the educational inequality caused by gaps in AI use among university students. She added that the joint subscription should also cut subscription costs significantly. The Korea Private School Promotion Foundation will accept applications from participating universities within this month. The ministry plans to finish forming the consortium and signing the joint contract between January and February next year.",
+     "ko": "최은옥 교육부 장관 직무대행 차관은 대학생 사이의 AI 활용 격차로 생기는 교육 불평등을 최소화할 수 있을 것으로 기대한다고 말했어요. 또 공동구독으로 구독 비용도 크게 줄일 수 있을 것으로 기대한다고 했어요. 한국사학진흥재단이 이달 안에 참여 대학의 신청을 받아요. 교육부는 내년 1~2월 중 협의체 구성과 공동계약을 마칠 계획이에요.",
+     "sents": [
+      {
+       "en": "Choi Eun-ok, the vice minister acting as education minister, said she expects the program to minimize the educational inequality caused by gaps in AI use among university students.",
+       "ko": "최은옥 교육부 장관 직무대행 차관은 대학생 사이의 AI 활용 격차로 생기는 교육 불평등을 최소화할 수 있을 것으로 기대한다고 말했어요."
+      },
+      {
+       "en": "She added that the joint subscription should also cut subscription costs significantly.",
+       "ko": "또 공동구독으로 구독 비용도 크게 줄일 수 있을 것으로 기대한다고 했어요."
+      },
+      {
+       "en": "The Korea Private School Promotion Foundation will accept applications from participating universities within this month.",
+       "ko": "한국사학진흥재단이 이달 안에 참여 대학의 신청을 받아요."
+      },
+      {
+       "en": "The ministry plans to finish forming the consortium and signing the joint contract between January and February next year.",
+       "ko": "교육부는 내년 1~2월 중 협의체 구성과 공동계약을 마칠 계획이에요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "joint subscription",
+     "meaning": "공동구독",
+     "level": 2
+    },
+    {
+     "text": "consortium",
+     "meaning": "협의체(여러 기관이 함께 꾸리는 모임)",
+     "level": 3
+    },
+    {
+     "text": "generative AI",
+     "meaning": "생성형 AI",
+     "level": 2
+    },
+    {
+     "text": "undergraduates",
+     "meaning": "학부생",
+     "level": 2
+    },
+    {
+     "text": "accreditation",
+     "meaning": "(기관) 평가인증",
+     "level": 3
+    },
+    {
+     "text": "average",
+     "meaning": "평균",
+     "level": 1
+    },
+    {
+     "text": "inequality",
+     "meaning": "불평등",
+     "level": 3
+    },
+    {
+     "text": "minimize",
+     "meaning": "최소화하다",
+     "level": 3
+    },
+    {
+     "text": "struggling financially",
+     "meaning": "재정적으로 어려움을 겪는",
+     "level": 3
+    },
+    {
+     "text": "subscription",
+     "meaning": "구독",
+     "level": 2
+    },
+    {
+     "text": "private universities",
+     "meaning": "사립대",
+     "level": 2
+    },
+    {
+     "text": "budgets",
+     "meaning": "예산",
+     "level": 2
+    },
+    {
+     "text": "split",
+     "meaning": "나누다",
+     "level": 2
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hanyang_University_Erica_Campus_Fountain_%28South_Korea%29_-_2024.jpg/1280px-Hanyang_University_Erica_Campus_Fountain_%28South_Korea%29_-_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanyang_University_Erica_Campus_Fountain_(South_Korea)_-_2024.jpg",
+    "author": "HYH031277777",
+    "license": "CC0"
+   },
+   "sources": [
+    {
+     "name": "경향신문",
+     "title": "대학생 AI 구독료, 정부·대학이 내준다",
+     "url": "https://www.khan.co.kr/article/202612062048005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-06T20:48:00+09:00"
+    },
+    {
+     "name": "동아일보",
+     "title": "대학생들 내년부터 AI 구독 무료… 정부-대학이 400억 지원",
+     "url": "https://www.donga.com/news/Society/article/all/20261206/135152042/2",
+     "publishedAt": "2026-12-07T04:30:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-2",
+   "topic": "국제",
+   "title": "Israeli Opposition Leader Eisenkot Tells the President He Has Finished Forming a Minority Government",
+   "titleKo": "이스라엘 야권 지도자 아이젠코트가 대통령에게 소수 정부 구성을 마쳤다고 알렸다",
+   "summary": "Gadi Eisenkot, leader of Israel's opposition Yashar party, told President Isaac Herzog on the 6th that he had finished forming a new government. If it passes a confidence vote in parliament, Prime Minister Netanyahu, who has held power for nearly 19 years, could be ousted.",
+   "why": "A change of government could shift the direction of the Middle East war and of Palestinian policy, which may affect international affairs and energy and security news.",
+   "paragraphs": [
+    {
+     "en": "Gadi Eisenkot, leader of Israel's opposition Yashar party, formally told President Isaac Herzog on the 6th (local time) that he had finished forming a new government. It came less than three hours before midnight, the deadline for forming a coalition. Eisenkot said he would put Israel's 38th government to a vote of approval in the Knesset, the parliament.",
+     "ko": "이스라엘 야권 지도자인 가디 아이젠코트 야샤르당 대표가 6일(현지시간) 이츠하크 헤르조그 대통령에게 새 정부 구성을 마쳤다고 공식 통보했어요. 연정 구성 마감인 이날 자정을 3시간도 남기지 않은 때였어요. 아이젠코트 대표는 이스라엘 제38대 정부를 의회인 크네세트의 승인에 부치기로 했다고 밝혔어요.",
+     "sents": [
+      {
+       "en": "Gadi Eisenkot, leader of Israel's opposition Yashar party, formally told President Isaac Herzog on the 6th (local time) that he had finished forming a new government.",
+       "ko": "이스라엘 야권 지도자인 가디 아이젠코트 야샤르당 대표가 6일(현지시간) 이츠하크 헤르조그 대통령에게 새 정부 구성을 마쳤다고 공식 통보했어요."
+      },
+      {
+       "en": "It came less than three hours before midnight, the deadline for forming a coalition.",
+       "ko": "연정 구성 마감인 이날 자정을 3시간도 남기지 않은 때였어요."
+      },
+      {
+       "en": "Eisenkot said he would put Israel's 38th government to a vote of approval in the Knesset, the parliament.",
+       "ko": "아이젠코트 대표는 이스라엘 제38대 정부를 의회인 크네세트의 승인에 부치기로 했다고 밝혔어요."
+      }
+     ]
+    },
+    {
+     "en": "In the general election on Oct. 27, Prime Minister Netanyahu's bloc won 53 seats, but no camp won a majority. On Nov. 8, President Herzog judged Eisenkot the most likely to build a coalition and gave him the mandate to form a government. When Eisenkot could not agree with the ultra-Orthodox party United Torah Judaism on a bill regulating ultra-Orthodox military conscription, he decided to push ahead with a minority government.",
+     "ko": "지난 10월 27일 총선에서는 네타냐후 총리 진영이 53석을 얻었지만 어느 세력도 과반을 얻지 못했어요. 헤르조그 대통령은 지난달 8일 연정을 꾸릴 가능성이 가장 크다고 보고 아이젠코트 대표에게 정부 구성권을 줬어요. 아이젠코트 대표는 초정통파 정당 토라유대주의연합과 초정통파 병역 징집 규제안에 합의하지 못하자 소수 정부를 밀어붙이기로 했어요.",
+     "sents": [
+      {
+       "en": "In the general election on Oct. 27, Prime Minister Netanyahu's bloc won 53 seats, but no camp won a majority.",
+       "ko": "지난 10월 27일 총선에서는 네타냐후 총리 진영이 53석을 얻었지만 어느 세력도 과반을 얻지 못했어요."
+      },
+      {
+       "en": "On Nov. 8, President Herzog judged Eisenkot the most likely to build a coalition and gave him the mandate to form a government.",
+       "ko": "헤르조그 대통령은 지난달 8일 연정을 꾸릴 가능성이 가장 크다고 보고 아이젠코트 대표에게 정부 구성권을 줬어요."
+      },
+      {
+       "en": "When Eisenkot could not agree with the ultra-Orthodox party United Torah Judaism on a bill regulating ultra-Orthodox military conscription, he decided to push ahead with a minority government.",
+       "ko": "아이젠코트 대표는 초정통파 정당 토라유대주의연합과 초정통파 병역 징집 규제안에 합의하지 못하자 소수 정부를 밀어붙이기로 했어요."
+      }
+     ]
+    },
+    {
+     "en": "The new government centers on 47 lawmakers from Eisenkot's bloc and leans on outside support from the Islamist party Ra'am and, if needed, the Joint List, an alliance of Arab parties. Together, the two parties hold 19 seats. Eisenkot said he would keep negotiating so that United Torah Judaism joins the coalition.",
+     "ko": "새 정부는 아이젠코트 진영 의원 47명이 중심이고, 이슬람계 정당 라암과 필요하면 아랍계 정당 연합 조인트 리스트의 바깥 지원에 기대요. 두 정당의 의석은 합쳐서 19석이에요. 아이젠코트 대표는 앞으로도 토라유대주의연합의 연정 합류를 위해 협상을 계속하겠다고 했어요.",
+     "sents": [
+      {
+       "en": "The new government centers on 47 lawmakers from Eisenkot's bloc and leans on outside support from the Islamist party Ra'am and, if needed, the Joint List, an alliance of Arab parties.",
+       "ko": "새 정부는 아이젠코트 진영 의원 47명이 중심이고, 이슬람계 정당 라암과 필요하면 아랍계 정당 연합 조인트 리스트의 바깥 지원에 기대요."
+      },
+      {
+       "en": "Together, the two parties hold 19 seats.",
+       "ko": "두 정당의 의석은 합쳐서 19석이에요."
+      },
+      {
+       "en": "Eisenkot said he would keep negotiating so that United Torah Judaism joins the coalition.",
+       "ko": "아이젠코트 대표는 앞으로도 토라유대주의연합의 연정 합류를 위해 협상을 계속하겠다고 했어요."
+      }
+     ]
+    },
+    {
+     "en": "President Herzog wished Eisenkot success and urged him to prevent another election and divisions among the people. Joint List leader Yousef Jabareen welcomed the formation of the government and voiced his support. Prime Minister Netanyahu's Likud party, by contrast, said in a statement that Eisenkot had chosen a minority government led by forces that support terrorism.",
+     "ko": "헤르조그 대통령은 아이젠코트 대표에게 성공을 빈다며 추가 총선과 국민 분열을 막아 달라고 당부했어요. 조인트 리스트의 유세프 자바린 대표는 정부 구성을 환영하며 지지 뜻을 밝혔어요. 반면 네타냐후 총리가 이끄는 리쿠드당은 성명에서 아이젠코트 대표가 테러를 지지하는 세력이 주도하는 소수 정부를 택했다고 비판했어요.",
+     "sents": [
+      {
+       "en": "President Herzog wished Eisenkot success and urged him to prevent another election and divisions among the people.",
+       "ko": "헤르조그 대통령은 아이젠코트 대표에게 성공을 빈다며 추가 총선과 국민 분열을 막아 달라고 당부했어요."
+      },
+      {
+       "en": "Joint List leader Yousef Jabareen welcomed the formation of the government and voiced his support.",
+       "ko": "조인트 리스트의 유세프 자바린 대표는 정부 구성을 환영하며 지지 뜻을 밝혔어요."
+      },
+      {
+       "en": "Prime Minister Netanyahu's Likud party, by contrast, said in a statement that Eisenkot had chosen a minority government led by forces that support terrorism.",
+       "ko": "반면 네타냐후 총리가 이끄는 리쿠드당은 성명에서 아이젠코트 대표가 테러를 지지하는 세력이 주도하는 소수 정부를 택했다고 비판했어요."
+      }
+     ]
+    },
+    {
+     "en": "Once the Knesset speaker formally notifies the plenary session that the government has been formed, parliament must hold a confidence vote within seven days. The vote will be decided by a simple majority, not by 61 of the 120 seats. Ra'am and the Joint List are ready to vote in favor if needed, so passage is reported to be likely unless there are major defections.",
+     "ko": "이제 크네세트 의장이 본회의에 정부 구성 완료를 공식 통지하면 의회는 7일 안에 신임 표결을 해야 해요. 표결은 전체 120석 중 61석이 아니라 단순 다수결로 결정돼요. 라암과 조인트 리스트가 필요하면 찬성표를 던질 준비가 돼 있어서 큰 이탈표가 없다면 통과 가능성이 높다고 전해졌어요.",
+     "sents": [
+      {
+       "en": "Once the Knesset speaker formally notifies the plenary session that the government has been formed, parliament must hold a confidence vote within seven days.",
+       "ko": "이제 크네세트 의장이 본회의에 정부 구성 완료를 공식 통지하면 의회는 7일 안에 신임 표결을 해야 해요."
+      },
+      {
+       "en": "The vote will be decided by a simple majority, not by 61 of the 120 seats.",
+       "ko": "표결은 전체 120석 중 61석이 아니라 단순 다수결로 결정돼요."
+      },
+      {
+       "en": "Ra'am and the Joint List are ready to vote in favor if needed, so passage is reported to be likely unless there are major defections.",
+       "ko": "라암과 조인트 리스트가 필요하면 찬성표를 던질 준비가 돼 있어서 큰 이탈표가 없다면 통과 가능성이 높다고 전해졌어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "opposition",
+     "meaning": "야권, 야당",
+     "level": 2
+    },
+    {
+     "text": "coalition",
+     "meaning": "연정, 연합 정부",
+     "level": 3
+    },
+    {
+     "text": "deadline",
+     "meaning": "마감 시한",
+     "level": 2
+    },
+    {
+     "text": "majority",
+     "meaning": "과반, 다수",
+     "level": 2
+    },
+    {
+     "text": "ultra-Orthodox",
+     "meaning": "초정통파의",
+     "level": 3
+    },
+    {
+     "text": "conscription",
+     "meaning": "징집, 병역",
+     "level": 3
+    },
+    {
+     "text": "minority government",
+     "meaning": "소수 정부",
+     "level": 3
+    },
+    {
+     "text": "outside support",
+     "meaning": "외부(바깥) 지원",
+     "level": 3
+    },
+    {
+     "text": "welcomed",
+     "meaning": "환영했다",
+     "level": 2
+    },
+    {
+     "text": "confidence vote",
+     "meaning": "신임 표결",
+     "level": 3
+    },
+    {
+     "text": "simple majority",
+     "meaning": "단순 다수결",
+     "level": 3
+    },
+    {
+     "text": "defections",
+     "meaning": "이탈표, 이탈",
+     "level": 4
+    },
+    {
+     "text": "plenary session",
+     "meaning": "본회의",
+     "level": 3
+    },
+    {
+     "text": "mandate",
+     "meaning": "(정부 구성) 권한, 위임",
+     "level": 4
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/1280px-Knesset_Israeli_Parliament_Building_%2841404889170%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_%2841404889170%29.jpg",
+    "author": "Gary Todd from Xinzheng, China",
+    "license": "CC0"
+   },
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261207003152079",
+     "publishedAt": "2026-12-07T05:12:59+09:00"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "이스라엘 아이젠코트 연정 시한 임박…네타냐후 실각 현실화?(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261206051051079",
+     "publishedAt": "2026-12-07T01:53:37+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-3",
+   "topic": "사회",
+   "title": "Weekend Winter Rain Sets December Daily Rainfall Records at 38 Weather Stations Across South Korea",
+   "titleKo": "주말 겨울비에 전국 38곳에서 12월 하루 강수량 최고 기록이 나왔다",
+   "summary": "Unseasonably heavy rain has fallen nationwide since the 5th, setting new records for December daily rainfall at 38 of 97 weather stations. The rain is forecast to continue until around the 10th, so precautions against damage are needed.",
+   "why": "This weather affects commutes, trips home and holiday travel, so it helps to plan schedules and safety in advance.",
+   "paragraphs": [
+    {
+     "en": "Heavy rain fell across the country between the 5th and 6th. According to Korea Meteorological Administration data, more than 100 mm of rain piled up in Hwangseong-dong in Gyeongju, North Gyeongsang Province. More than 100 mm also fell on Jirisan in Sancheong, South Gyeongsang Province. The rain is said to be the result of a series of low-pressure systems passing between high-pressure systems to the north and south.",
+     "ko": "5일부터 6일 사이 전국에 많은 비가 내렸어요. 기상청 자료로 경북 경주시 황성동에는 100mm가 넘는 비가 쌓였어요. 경남 산청 지리산에도 100mm 넘게 내렸어요. 북쪽과 남쪽의 고기압 사이로 저기압이 잇따라 지나간 영향이라고 해요.",
+     "sents": [
+      {
+       "en": "Heavy rain fell across the country between the 5th and 6th.",
+       "ko": "5일부터 6일 사이 전국에 많은 비가 내렸어요."
+      },
+      {
+       "en": "According to Korea Meteorological Administration data, more than 100 mm of rain piled up in Hwangseong-dong in Gyeongju, North Gyeongsang Province.",
+       "ko": "기상청 자료로 경북 경주시 황성동에는 100mm가 넘는 비가 쌓였어요."
+      },
+      {
+       "en": "More than 100 mm also fell on Jirisan in Sancheong, South Gyeongsang Province.",
+       "ko": "경남 산청 지리산에도 100mm 넘게 내렸어요."
+      },
+      {
+       "en": "The rain is said to be the result of a series of low-pressure systems passing between high-pressure systems to the north and south.",
+       "ko": "북쪽과 남쪽의 고기압 사이로 저기압이 잇따라 지나간 영향이라고 해요."
+      }
+     ]
+    },
+    {
+     "en": "Weather records also fell one after another. At 38 of the 97 synoptic weather stations, the rainfall on the 5th was the highest for a single December day since observations began. Jangsu in North Jeolla Province got 82.4 mm, nearly double the previous record, while Seoul's 42.5 mm was the third highest for December and Incheon's 47.7 mm was the second highest.",
+     "ko": "관측 기록도 줄줄이 바뀌었어요. 97개 종관기상관측지점 가운데 38곳에서 5일 하루 강수량이 12월 기준 관측 이래 가장 많았어요. 전북 장수는 82.4mm가 내려 종전 기록의 두 배 가까이였고, 서울은 42.5mm로 12월 기준 역대 3위, 인천은 47.7mm로 2위였어요.",
+     "sents": [
+      {
+       "en": "Weather records also fell one after another.",
+       "ko": "관측 기록도 줄줄이 바뀌었어요."
+      },
+      {
+       "en": "At 38 of the 97 synoptic weather stations, the rainfall on the 5th was the highest for a single December day since observations began.",
+       "ko": "97개 종관기상관측지점 가운데 38곳에서 5일 하루 강수량이 12월 기준 관측 이래 가장 많았어요."
+      },
+      {
+       "en": "Jangsu in North Jeolla Province got 82.4 mm, nearly double the previous record, while Seoul's 42.5 mm was the third highest for December and Incheon's 47.7 mm was the second highest.",
+       "ko": "전북 장수는 82.4mm가 내려 종전 기록의 두 배 가까이였고, 서울은 42.5mm로 12월 기준 역대 3위, 인천은 47.7mm로 2위였어요."
+      }
+     ]
+    },
+    {
+     "en": "The rain also caused damage. As of the morning of the 6th, 73 rain-related reports had been filed nationwide, and three people trapped by rising river water at a campsite in Cheongdo, North Gyeongsang Province, were rescued. On Jeju Island, 52 flights were canceled because of strong winds, and hail the size of ping-pong balls fell in Seogwipo, breaking car windows. In Busan, a large signboard fell and injured the arm of a teenager walking by.",
+     "ko": "피해도 이어졌어요. 6일 오전 기준 호우 관련 신고가 전국에서 73건 접수됐고, 경북 청도의 캠핑장에서는 불어난 강물에 고립된 3명이 구조됐어요. 제주에서는 강풍으로 항공편 52편이 결항했고, 서귀포에는 탁구공만 한 우박이 떨어져 차량 유리가 깨지기도 했어요. 부산에서는 대형 간판이 떨어져 길을 가던 10대가 팔을 다쳤어요.",
+     "sents": [
+      {
+       "en": "The rain also caused damage.",
+       "ko": "피해도 이어졌어요."
+      },
+      {
+       "en": "As of the morning of the 6th, 73 rain-related reports had been filed nationwide, and three people trapped by rising river water at a campsite in Cheongdo, North Gyeongsang Province, were rescued.",
+       "ko": "6일 오전 기준 호우 관련 신고가 전국에서 73건 접수됐고, 경북 청도의 캠핑장에서는 불어난 강물에 고립된 3명이 구조됐어요."
+      },
+      {
+       "en": "On Jeju Island, 52 flights were canceled because of strong winds, and hail the size of ping-pong balls fell in Seogwipo, breaking car windows.",
+       "ko": "제주에서는 강풍으로 항공편 52편이 결항했고, 서귀포에는 탁구공만 한 우박이 떨어져 차량 유리가 깨지기도 했어요."
+      },
+      {
+       "en": "In Busan, a large signboard fell and injured the arm of a teenager walking by.",
+       "ko": "부산에서는 대형 간판이 떨어져 길을 가던 10대가 팔을 다쳤어요."
+      }
+     ]
+    },
+    {
+     "en": "The Dong-A Ilbo reported that experts linked the rain to a strong El Nino. Lee Myung-in, a professor at UNIST, said that when El Nino develops, the high-pressure system to the south sends up warm air and water vapor, making December warmer and wetter. Concerns were also raised that rain instead of snow could affect spring droughts and crop yields.",
+     "ko": "동아일보는 전문가들이 이번 비를 강한 엘니뇨와 연결해 설명했다고 전했어요. 이명인 UNIST 교수는 엘니뇨가 발달하면 남쪽 고기압이 따뜻한 공기와 수증기를 올려보내 12월에도 기온이 높고 비가 많아진다고 했어요. 눈 대신 비가 오면 봄철 가뭄이나 농작물 작황에 영향을 줄 수 있다는 우려도 나왔어요.",
+     "sents": [
+      {
+       "en": "The Dong-A Ilbo reported that experts linked the rain to a strong El Nino.",
+       "ko": "동아일보는 전문가들이 이번 비를 강한 엘니뇨와 연결해 설명했다고 전했어요."
+      },
+      {
+       "en": "Lee Myung-in, a professor at UNIST, said that when El Nino develops, the high-pressure system to the south sends up warm air and water vapor, making December warmer and wetter.",
+       "ko": "이명인 UNIST 교수는 엘니뇨가 발달하면 남쪽 고기압이 따뜻한 공기와 수증기를 올려보내 12월에도 기온이 높고 비가 많아진다고 했어요."
+      },
+      {
+       "en": "Concerns were also raised that rain instead of snow could affect spring droughts and crop yields.",
+       "ko": "눈 대신 비가 오면 봄철 가뭄이나 농작물 작황에 영향을 줄 수 있다는 우려도 나왔어요."
+      }
+     ]
+    },
+    {
+     "en": "The Korea Meteorological Administration forecast that rain will continue nationwide from the 7th because of a low-pressure system over the South Sea and a trough over the West Sea. It expects the rain to stop in most areas around the morning of the 10th. From the afternoon of the 9th in Gangwon Province and from the 10th in the northern Seoul metropolitan area, rain may turn to snow. Precipitation could continue in Gangwon's Yeongdong region until the 12th.",
+     "ko": "기상청은 7일부터 남해상 저기압과 서해상 기압골의 영향으로 전국에 비가 이어질 것으로 내다봤어요. 대부분 지역에서는 10일 오전쯤 멎을 것으로 봤어요. 9일 오후부터는 강원도, 10일부터는 수도권 북부에서 비가 눈으로 바뀔 수 있어요. 강원 영동은 12일까지 강수가 이어질 수 있어요.",
+     "sents": [
+      {
+       "en": "The Korea Meteorological Administration forecast that rain will continue nationwide from the 7th because of a low-pressure system over the South Sea and a trough over the West Sea.",
+       "ko": "기상청은 7일부터 남해상 저기압과 서해상 기압골의 영향으로 전국에 비가 이어질 것으로 내다봤어요."
+      },
+      {
+       "en": "It expects the rain to stop in most areas around the morning of the 10th.",
+       "ko": "대부분 지역에서는 10일 오전쯤 멎을 것으로 봤어요."
+      },
+      {
+       "en": "From the afternoon of the 9th in Gangwon Province and from the 10th in the northern Seoul metropolitan area, rain may turn to snow.",
+       "ko": "9일 오후부터는 강원도, 10일부터는 수도권 북부에서 비가 눈으로 바뀔 수 있어요."
+      },
+      {
+       "en": "Precipitation could continue in Gangwon's Yeongdong region until the 12th.",
+       "ko": "강원 영동은 12일까지 강수가 이어질 수 있어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "low-pressure systems",
+     "meaning": "저기압",
+     "level": 2
+    },
+    {
+     "text": "high-pressure systems",
+     "meaning": "고기압",
+     "level": 2
+    },
+    {
+     "text": "observations",
+     "meaning": "관측",
+     "level": 2
+    },
+    {
+     "text": "synoptic",
+     "meaning": "종관(넓은 지역의 기상 상황을 보는)",
+     "level": 4
+    },
+    {
+     "text": "rainfall",
+     "meaning": "강수량, 비의 양",
+     "level": 1
+    },
+    {
+     "text": "trapped",
+     "meaning": "고립된",
+     "level": 2
+    },
+    {
+     "text": "canceled",
+     "meaning": "취소된, 결항한",
+     "level": 2
+    },
+    {
+     "text": "hail",
+     "meaning": "우박",
+     "level": 2
+    },
+    {
+     "text": "El Nino",
+     "meaning": "엘니뇨",
+     "level": 2
+    },
+    {
+     "text": "water vapor",
+     "meaning": "수증기",
+     "level": 2
+    },
+    {
+     "text": "droughts",
+     "meaning": "가뭄",
+     "level": 2
+    },
+    {
+     "text": "crop yields",
+     "meaning": "농작물 작황",
+     "level": 3
+    },
+    {
+     "text": "trough",
+     "meaning": "기압골",
+     "level": 4
+    },
+    {
+     "text": "precipitation",
+     "meaning": "강수(비·눈 등)",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "곳곳 '12월 일강수량 신기록'…10일까지 전국에 비 이어져(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261206037651530",
+     "publishedAt": "2026-12-06T17:21:22+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "때아닌 ‘겨울 장마’…10일 오전까지 내린다",
+     "url": "https://www.khan.co.kr/article/202612062108005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-06T21:08:00+09:00"
+    },
+    {
+     "name": "동아일보",
+     "title": "엘니뇨에 ‘겨울비 폭탄’… 장성 시간당 56mm, 경주 44mm 퍼부어",
+     "url": "https://www.donga.com/news/Society/article/all/20261207/135152227/2",
+     "publishedAt": "2026-12-07T04:30:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "\"아기 주먹처럼 큰 게 쾅쾅\"…12월 일강수량 '신기록'",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879966",
+     "publishedAt": "2026-12-06T22:12:00+09:00"
+    },
+    {
+     "name": "조선일보",
+     "title": "역대 최강 엘니뇨에… 겨울 석달치 비가 하루 만에 쏟아졌다",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/07/GST7OFQSMJHYTDUKZLYWFUMET4/",
+     "publishedAt": "2026-12-06T15:52:00+00:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-4",
+   "topic": "일자리",
+   "title": "Four in 10 Companies Expect to Cut Entry-Level Hiring Because of AI, Employers Federation Survey Finds",
+   "titleKo": "기업 10곳 중 4곳이 AI 때문에 신입 채용을 줄일 것으로 내다봤다",
+   "summary": "In a Korea Employers Federation survey, nearly all companies said they use AI at work, and 43.7% of the companies using it said its spread will reduce hiring of young and entry-level workers. A growing number of firms are also factoring applicants' AI skills into evaluations.",
+   "why": "For college students about to look for work, it is a sign that hiring volume and evaluation criteria are changing together, which is useful when deciding how to prepare.",
+   "paragraphs": [
+    {
+     "en": "The Korea Employers Federation announced on the 6th the results of a survey on corporate AI adoption and changes in workforce management. The survey covered 395 companies nationwide with 100 or more employees, and 99.5% of them said they use AI in their work.",
+     "ko": "한국경영자총협회가 6일 기업의 AI 도입과 인력 운영 변화에 관한 조사 결과를 발표했어요. 전국 100인 이상 기업 395곳이 대상이었고, 이 가운데 99.5%가 업무에 AI를 쓰고 있다고 답했어요.",
+     "sents": [
+      {
+       "en": "The Korea Employers Federation announced on the 6th the results of a survey on corporate AI adoption and changes in workforce management.",
+       "ko": "한국경영자총협회가 6일 기업의 AI 도입과 인력 운영 변화에 관한 조사 결과를 발표했어요."
+      },
+      {
+       "en": "The survey covered 395 companies nationwide with 100 or more employees, and 99.5% of them said they use AI in their work.",
+       "ko": "전국 100인 이상 기업 395곳이 대상이었고, 이 가운데 99.5%가 업무에 AI를 쓰고 있다고 답했어요."
+      }
+     ]
+    },
+    {
+     "en": "Of the companies, 53.9% said they had formally adopted AI as a company, while 45.6% reported informal adoption, in which employees use it on their own. By formal adoption rate, large companies came first at 57.4%, followed by small and medium-sized companies at 53.8% and mid-sized companies at 50.9%.",
+     "ko": "회사가 공식적으로 AI를 도입했다는 기업은 53.9%, 직원들이 자율적으로 쓰는 비공식 도입은 45.6%였어요. 공식 도입 비율은 대기업 57.4%, 중소기업 53.8%, 중견기업 50.9% 순이었어요.",
+     "sents": [
+      {
+       "en": "Of the companies, 53.9% said they had formally adopted AI as a company, while 45.6% reported informal adoption, in which employees use it on their own.",
+       "ko": "회사가 공식적으로 AI를 도입했다는 기업은 53.9%, 직원들이 자율적으로 쓰는 비공식 도입은 45.6%였어요."
+      },
+      {
+       "en": "By formal adoption rate, large companies came first at 57.4%, followed by small and medium-sized companies at 53.8% and mid-sized companies at 50.9%.",
+       "ko": "공식 도입 비율은 대기업 57.4%, 중소기업 53.8%, 중견기업 50.9% 순이었어요."
+      }
+     ]
+    },
+    {
+     "en": "Some 43.7% of respondents said AI's spread would shrink hiring of young and entry-level workers, more than the 38.2% who said it would grow. Among large companies, 49.5% expected a reduction and 26.7% an increase, while for mid-sized companies the figures were 46.3% and 36.1%. Small and medium-sized companies went the other way, with 45.7% expecting an increase, higher than the 39.1% expecting a reduction.",
+     "ko": "AI 확산으로 청년·신입 채용 규모가 줄 것이라는 응답은 43.7%로, 늘 것이라는 응답 38.2%보다 많았어요. 대기업은 축소 49.5%, 확대 26.7%였고 중견기업은 축소 46.3%, 확대 36.1%였어요. 반대로 중소기업은 확대 45.7%가 축소 39.1%보다 높았어요.",
+     "sents": [
+      {
+       "en": "Some 43.7% of respondents said AI's spread would shrink hiring of young and entry-level workers, more than the 38.2% who said it would grow.",
+       "ko": "AI 확산으로 청년·신입 채용 규모가 줄 것이라는 응답은 43.7%로, 늘 것이라는 응답 38.2%보다 많았어요."
+      },
+      {
+       "en": "Among large companies, 49.5% expected a reduction and 26.7% an increase, while for mid-sized companies the figures were 46.3% and 36.1%.",
+       "ko": "대기업은 축소 49.5%, 확대 26.7%였고 중견기업은 축소 46.3%, 확대 36.1%였어요."
+      },
+      {
+       "en": "Small and medium-sized companies went the other way, with 45.7% expecting an increase, higher than the 39.1% expecting a reduction.",
+       "ko": "반대로 중소기업은 확대 45.7%가 축소 39.1%보다 높았어요."
+      }
+     ]
+    },
+    {
+     "en": "Changes are also visible in the hiring process. Of the companies that use AI, 90.1% said they have already factored applicants' AI skills into evaluations (29.3%) or are preparing to do so (60.8%). Among large companies, 96.1% had already introduced such evaluation (33.7%) or were considering it (62.4%).",
+     "ko": "채용 과정에서도 변화가 보여요. AI를 쓰는 기업의 90.1%는 지원자의 AI 활용 역량을 평가에 이미 반영했거나(29.3%) 반영을 준비 중(60.8%)이라고 했어요. 대기업은 96.1%가 이미 도입했거나(33.7%) 검토 중(62.4%)이었어요.",
+     "sents": [
+      {
+       "en": "Changes are also visible in the hiring process.",
+       "ko": "채용 과정에서도 변화가 보여요."
+      },
+      {
+       "en": "Of the companies that use AI, 90.1% said they have already factored applicants' AI skills into evaluations (29.3%) or are preparing to do so (60.8%).",
+       "ko": "AI를 쓰는 기업의 90.1%는 지원자의 AI 활용 역량을 평가에 이미 반영했거나(29.3%) 반영을 준비 중(60.8%)이라고 했어요."
+      },
+      {
+       "en": "Among large companies, 96.1% had already introduced such evaluation (33.7%) or were considering it (62.4%).",
+       "ko": "대기업은 96.1%가 이미 도입했거나(33.7%) 검토 중(62.4%)이었어요."
+      }
+     ]
+    },
+    {
+     "en": "Some 87.7% of responding companies expect their way of working to change within the next five years. As policy priorities, they most often cited training AI specialists and retraining current employees (41.8%).",
+     "ko": "응답 기업의 87.7%는 앞으로 5년 안에 일하는 방식이 바뀔 것으로 내다봤어요. 정책 과제로는 AI 전문인력 양성과 재직자 재교육(41.8%)을 가장 많이 꼽았어요.",
+     "sents": [
+      {
+       "en": "Some 87.7% of responding companies expect their way of working to change within the next five years.",
+       "ko": "응답 기업의 87.7%는 앞으로 5년 안에 일하는 방식이 바뀔 것으로 내다봤어요."
+      },
+      {
+       "en": "As policy priorities, they most often cited training AI specialists and retraining current employees (41.8%).",
+       "ko": "정책 과제로는 AI 전문인력 양성과 재직자 재교육(41.8%)을 가장 많이 꼽았어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "adoption",
+     "meaning": "도입",
+     "level": 2
+    },
+    {
+     "text": "workforce",
+     "meaning": "인력, 노동력",
+     "level": 3
+    },
+    {
+     "text": "respondents",
+     "meaning": "응답자",
+     "level": 3
+    },
+    {
+     "text": "entry-level",
+     "meaning": "신입 수준의, 초급의",
+     "level": 2
+    },
+    {
+     "text": "hiring",
+     "meaning": "채용",
+     "level": 2
+    },
+    {
+     "text": "formally",
+     "meaning": "공식적으로",
+     "level": 2
+    },
+    {
+     "text": "informal",
+     "meaning": "비공식적인",
+     "level": 2
+    },
+    {
+     "text": "mid-sized",
+     "meaning": "중견(중간 규모의)",
+     "level": 3
+    },
+    {
+     "text": "expected a reduction",
+     "meaning": "축소를 예상했다",
+     "level": 3
+    },
+    {
+     "text": "factored",
+     "meaning": "(~를) 반영했다",
+     "level": 3
+    },
+    {
+     "text": "evaluations",
+     "meaning": "평가",
+     "level": 2
+    },
+    {
+     "text": "applicants",
+     "meaning": "지원자",
+     "level": 2
+    },
+    {
+     "text": "retraining",
+     "meaning": "재교육",
+     "level": 3
+    },
+    {
+     "text": "specialists",
+     "meaning": "전문인력, 전문가",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "경향신문",
+     "title": "기업 99% “업무에 AI 활용”…10곳 중 4곳 “신입 채용 축소”",
+     "url": "https://www.khan.co.kr/article/202612062030015/",
+     "publishedAt": "2026-12-06T20:30:01+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "AI가 일자리 진짜 뺏을까…\"44%가 채용 축소 전망\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879787",
+     "publishedAt": "2026-12-06T18:08:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "\"AI 활용기업 44%, AI 확산으로 청년·신입 채용 축소 전망\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879775",
+     "publishedAt": "2026-12-06T13:31:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-5",
+   "topic": "경제",
+   "title": "Trump Warns of Tariffs as High as 300% on Companies That Do Not Build Factories in the United States",
+   "titleKo": "트럼프가 미국에 공장을 짓지 않는 기업에 최대 300% 관세를 물리겠다고 경고했다",
+   "summary": "U.S. President Donald Trump named South Korea, China, Japan and others and said companies that do not build factories in the U.S. could face tariffs of up to 300%. South Korea, whose trade surplus with the U.S. has grown sharply, is wary that pressure will mount, centered on semiconductors.",
+   "why": "Semiconductors are at the core of South Korea's exports, so growing U.S. tariff pressure could affect corporate investment, jobs and the economy as a whole.",
+   "paragraphs": [
+    {
+     "en": "Speaking on the 4th (local time) at the Reagan National Defense Forum at the Reagan Library in California, U.S. President Donald Trump named five countries including South Korea. He said companies that try to sell products in the U.S. without building factories there will face tariffs of 100%, 200% or 300%. At a groundbreaking ceremony for a Taiwanese TSMC plant in Phoenix, Arizona, the same day, he also said there would be no tariffs once a factory is fully built. The remarks came a week before the G20 summit on the 14th in Miami.",
+     "ko": "도널드 트럼프 미국 대통령은 4일(현지 시간) 캘리포니아 레이건도서관의 '레이건 국방포럼'에서 한국 등 5개국을 거론했어요. 미국에 공장을 짓지 않고 제품을 팔려 하면 100%, 200%, 300%의 관세를 내게 될 것이라고 말했어요. 같은 날 애리조나주 피닉스에서 열린 대만 TSMC 공장 착공식에서는 공장을 다 지으면 관세가 없다고도 했어요. 이 발언은 14일 미국 마이애미에서 열리는 G20 정상회의를 일주일 앞두고 나왔어요.",
+     "sents": [
+      {
+       "en": "Speaking on the 4th (local time) at the Reagan National Defense Forum at the Reagan Library in California, U.S. President Donald Trump named five countries including South Korea.",
+       "ko": "도널드 트럼프 미국 대통령은 4일(현지 시간) 캘리포니아 레이건도서관의 '레이건 국방포럼'에서 한국 등 5개국을 거론했어요."
+      },
+      {
+       "en": "He said companies that try to sell products in the U.S. without building factories there will face tariffs of 100%, 200% or 300%.",
+       "ko": "미국에 공장을 짓지 않고 제품을 팔려 하면 100%, 200%, 300%의 관세를 내게 될 것이라고 말했어요."
+      },
+      {
+       "en": "At a groundbreaking ceremony for a Taiwanese TSMC plant in Phoenix, Arizona, the same day, he also said there would be no tariffs once a factory is fully built.",
+       "ko": "같은 날 애리조나주 피닉스에서 열린 대만 TSMC 공장 착공식에서는 공장을 다 지으면 관세가 없다고도 했어요."
+      },
+      {
+       "en": "The remarks came a week before the G20 summit on the 14th in Miami.",
+       "ko": "이 발언은 14일 미국 마이애미에서 열리는 G20 정상회의를 일주일 앞두고 나왔어요."
+      }
+     ]
+    },
+    {
+     "en": "South Korea's trade surplus with the U.S. was 49.5 billion dollars last year and is projected to grow about 2.6 times to roughly 130 billion dollars this year. According to the Ministry of Industry and Trade, semiconductors accounted for 10.1 billion dollars of the 26.2 billion dollars in exports to the U.S. in November, nearly half. For January to November combined, semiconductors made up 30.1% of the total. In its Section 301 investigation report, the Office of the U.S. Trade Representative pointed to the Korean government's support for semiconductors. It also hinted at a possible probe aimed at the Honam semiconductor cluster.",
+     "ko": "한국의 대미 무역흑자는 지난해 495억 달러였는데, 올해는 약 1300억 달러로 2.6배가량 늘 것으로 전망돼요. 산업통상부에 따르면 11월 대미 수출 262억 달러 가운데 반도체가 101억 달러로 절반에 가까웠어요. 1~11월 누적으로는 반도체가 30.1%를 차지했어요. 미국 무역대표부는 무역법 301조 조사 보고서에서 한국 정부의 반도체 지원을 짚었어요. 호남 반도체 클러스터를 겨냥한 조사 가능성도 내비쳤어요.",
+     "sents": [
+      {
+       "en": "South Korea's trade surplus with the U.S. was 49.5 billion dollars last year and is projected to grow about 2.6 times to roughly 130 billion dollars this year.",
+       "ko": "한국의 대미 무역흑자는 지난해 495억 달러였는데, 올해는 약 1300억 달러로 2.6배가량 늘 것으로 전망돼요."
+      },
+      {
+       "en": "According to the Ministry of Industry and Trade, semiconductors accounted for 10.1 billion dollars of the 26.2 billion dollars in exports to the U.S. in November, nearly half.",
+       "ko": "산업통상부에 따르면 11월 대미 수출 262억 달러 가운데 반도체가 101억 달러로 절반에 가까웠어요."
+      },
+      {
+       "en": "For January to November combined, semiconductors made up 30.1% of the total.",
+       "ko": "1~11월 누적으로는 반도체가 30.1%를 차지했어요."
+      },
+      {
+       "en": "In its Section 301 investigation report, the Office of the U.S. Trade Representative pointed to the Korean government's support for semiconductors.",
+       "ko": "미국 무역대표부는 무역법 301조 조사 보고서에서 한국 정부의 반도체 지원을 짚었어요."
+      },
+      {
+       "en": "It also hinted at a possible probe aimed at the Honam semiconductor cluster.",
+       "ko": "호남 반도체 클러스터를 겨냥한 조사 가능성도 내비쳤어요."
+      }
+     ]
+    },
+    {
+     "en": "Last year, South Korea pledged 350 billion dollars in investment in the U.S. and agreed to a 15% cap on reciprocal tariffs. A government official said the semiconductor investment the U.S. wants falls outside the agreed strategic investment framework. The remarks came just after local reports that Solidigm, the U.S. subsidiary of SK hynix, had withdrawn a plan for a 45 billion dollar NAND factory in New York State. Some analysts say the pressure has grown all the more as a result. Samsung Electronics and SK hynix still have no full-process memory plant in the U.S.",
+     "ko": "한국은 지난해 3500억 달러의 대미 투자를 약속하고 상호관세율 상한 15%에 합의했어요. 정부 당국자는 미국이 바라는 반도체 투자가 합의한 전략투자 틀 밖의 일이라고 밝혔어요. 한편 SK하이닉스 미국 자회사 솔리다임이 뉴욕주 450억 달러 규모 낸드 공장 계획을 철회했다는 현지 보도가 나온 직후예요. 그래서 압박이 더 커졌다는 분석도 있어요. 삼성전자와 SK하이닉스는 미국에 메모리 전 공정 공장이 아직 없어요.",
+     "sents": [
+      {
+       "en": "Last year, South Korea pledged 350 billion dollars in investment in the U.S. and agreed to a 15% cap on reciprocal tariffs.",
+       "ko": "한국은 지난해 3500억 달러의 대미 투자를 약속하고 상호관세율 상한 15%에 합의했어요."
+      },
+      {
+       "en": "A government official said the semiconductor investment the U.S. wants falls outside the agreed strategic investment framework.",
+       "ko": "정부 당국자는 미국이 바라는 반도체 투자가 합의한 전략투자 틀 밖의 일이라고 밝혔어요."
+      },
+      {
+       "en": "The remarks came just after local reports that Solidigm, the U.S. subsidiary of SK hynix, had withdrawn a plan for a 45 billion dollar NAND factory in New York State.",
+       "ko": "한편 SK하이닉스 미국 자회사 솔리다임이 뉴욕주 450억 달러 규모 낸드 공장 계획을 철회했다는 현지 보도가 나온 직후예요."
+      },
+      {
+       "en": "Some analysts say the pressure has grown all the more as a result.",
+       "ko": "그래서 압박이 더 커졌다는 분석도 있어요."
+      },
+      {
+       "en": "Samsung Electronics and SK hynix still have no full-process memory plant in the U.S.",
+       "ko": "삼성전자와 SK하이닉스는 미국에 메모리 전 공정 공장이 아직 없어요."
+      }
+     ]
+    },
+    {
+     "en": "Experts say that high tariffs on semiconductors would also burden big U.S. tech firms such as Nvidia, Apple and Google. They see the threat as more a push to draw out investment than a levy that will actually be imposed. The government is on alert for the possibility that the U.S. will move to impose additional tariffs.",
+     "ko": "전문가들은 반도체에 고율 관세를 매기면 엔비디아·애플·구글 같은 미국 빅테크도 부담이 크다고 봐요. 그래서 실제 부과보다는 투자를 끌어내려는 압박 성격이 강하다고 봐요. 정부는 미국이 추가 관세에 나설 가능성에 촉각을 세우고 있어요.",
+     "sents": [
+      {
+       "en": "Experts say that high tariffs on semiconductors would also burden big U.S. tech firms such as Nvidia, Apple and Google.",
+       "ko": "전문가들은 반도체에 고율 관세를 매기면 엔비디아·애플·구글 같은 미국 빅테크도 부담이 크다고 봐요."
+      },
+      {
+       "en": "They see the threat as more a push to draw out investment than a levy that will actually be imposed.",
+       "ko": "그래서 실제 부과보다는 투자를 끌어내려는 압박 성격이 강하다고 봐요."
+      },
+      {
+       "en": "The government is on alert for the possibility that the U.S. will move to impose additional tariffs.",
+       "ko": "정부는 미국이 추가 관세에 나설 가능성에 촉각을 세우고 있어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "tariffs",
+     "meaning": "관세",
+     "level": 2
+    },
+    {
+     "text": "groundbreaking ceremony",
+     "meaning": "착공식",
+     "level": 3
+    },
+    {
+     "text": "trade surplus",
+     "meaning": "무역흑자",
+     "level": 3
+    },
+    {
+     "text": "projected",
+     "meaning": "전망된다",
+     "level": 3
+    },
+    {
+     "text": "semiconductors",
+     "meaning": "반도체",
+     "level": 2
+    },
+    {
+     "text": "investigation",
+     "meaning": "조사",
+     "level": 2
+    },
+    {
+     "text": "cluster",
+     "meaning": "(산업) 단지, 집적지",
+     "level": 3
+    },
+    {
+     "text": "pledged",
+     "meaning": "약속했다",
+     "level": 3
+    },
+    {
+     "text": "reciprocal tariffs",
+     "meaning": "상호관세",
+     "level": 4
+    },
+    {
+     "text": "cap",
+     "meaning": "상한",
+     "level": 3
+    },
+    {
+     "text": "framework",
+     "meaning": "틀, 체계",
+     "level": 3
+    },
+    {
+     "text": "subsidiary",
+     "meaning": "자회사",
+     "level": 3
+    },
+    {
+     "text": "withdrawn",
+     "meaning": "철회했다",
+     "level": 3
+    },
+    {
+     "text": "levy",
+     "meaning": "부과, 세금",
+     "level": 4
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/231105-1_TSMC_Fab_21_construction.jpg/1280px-231105-1_TSMC_Fab_21_construction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg",
+    "author": "Hunter Trick (TrickHunter)",
+    "license": "CC BY-SA 4.0"
+   },
+   "sources": [
+    {
+     "name": "동아일보",
+     "title": "트럼프 “美에 공장 안 지으면 300% 관세” 한중일 거론 으름장",
+     "url": "https://www.donga.com/news/Politics/article/all/20261207/135152461/2",
+     "publishedAt": "2026-12-07T04:30:00+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "美 또 '관세협박' … 난감한 K반도체",
+     "url": "https://www.mk.co.kr/news/business/12227309",
+     "publishedAt": "2026-12-06T17:40:06+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "'TSMC 美착공' 치켜세운 트럼프 … 韓·日엔 노골적 투자 압박",
+     "url": "https://www.mk.co.kr/news/world/12227303",
+     "publishedAt": "2026-12-06T17:37:52+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-6",
+   "topic": "정치",
+   "title": "President Lee and First Lady Complete Move Into Blue House Residence, Ending Stay in Hannam-dong",
+   "titleKo": "이재명 대통령 부부가 청와대 관저 입주를 마무리하며 한남동 생활을 마쳤다",
+   "summary": "President Lee Jae Myung and first lady Kim Hye Kyung left the Hannam-dong residence on the 6th and moved into the Blue House residence. It is the first time a president has lived there since May 2022, a gap of 1,672 days.",
+   "why": "With the Blue House restoration finished, the way the president works and lives changes, and ways to use the Hannam-dong residence as state property are to be discussed.",
+   "paragraphs": [
+    {
+     "en": "President Lee Jae Myung and first lady Kim Hye Kyung completed their move into the Blue House residence on the afternoon of the 6th, leaving the Hannam-dong residence in Seoul. It has been 1,672 days, or four years and 212 days, since former President Moon Jae In left the Blue House residence on May 9, 2022, when his term ended.",
+     "ko": "이재명 대통령 부부가 6일 오후 서울 한남동 관저를 떠나 청와대 관저로 입주 절차를 마쳤어요. 2022년 5월 9일 문재인 전 대통령이 퇴임하며 청와대 관저를 떠난 뒤 1672일, 곧 4년 212일 만이에요.",
+     "sents": [
+      {
+       "en": "President Lee Jae Myung and first lady Kim Hye Kyung completed their move into the Blue House residence on the afternoon of the 6th, leaving the Hannam-dong residence in Seoul.",
+       "ko": "이재명 대통령 부부가 6일 오후 서울 한남동 관저를 떠나 청와대 관저로 입주 절차를 마쳤어요."
+      },
+      {
+       "en": "It has been 1,672 days, or four years and 212 days, since former President Moon Jae In left the Blue House residence on May 9, 2022, when his term ended.",
+       "ko": "2022년 5월 9일 문재인 전 대통령이 퇴임하며 청와대 관저를 떠난 뒤 1672일, 곧 4년 212일 만이에요."
+      }
+     ]
+    },
+    {
+     "en": "In a post on X that day, Lee said that living where he works means he has no separate commute, and that he is glad to gain even a little more time for work. He said he had no choice but to live in Hannam-dong after taking office, and apologized for the inconvenience that traffic controls caused during his commutes because the move came later than planned. He pledged to work at the fully restored Blue House, keeping his original resolve in mind, so that people's lives improve.",
+     "ko": "이 대통령은 이날 엑스에 글을 올려 출퇴근이 따로 없는 직주일치가 됐다며, 일할 시간을 조금이라도 더 확보하게 돼 기쁘다고 했어요. 취임 뒤 어쩔 수 없이 한남동에 살았고, 입주가 계획보다 늦어져 출퇴근 때 교통 통제로 불편을 드려 송구했다고도 했어요. 온전한 모습을 갖춘 청와대에서 초심을 되새기며 국민의 삶이 나아지도록 일하겠다고 다짐했어요.",
+     "sents": [
+      {
+       "en": "In a post on X that day, Lee said that living where he works means he has no separate commute, and that he is glad to gain even a little more time for work.",
+       "ko": "이 대통령은 이날 엑스에 글을 올려 출퇴근이 따로 없는 직주일치가 됐다며, 일할 시간을 조금이라도 더 확보하게 돼 기쁘다고 했어요."
+      },
+      {
+       "en": "He said he had no choice but to live in Hannam-dong after taking office, and apologized for the inconvenience that traffic controls caused during his commutes because the move came later than planned.",
+       "ko": "취임 뒤 어쩔 수 없이 한남동에 살았고, 입주가 계획보다 늦어져 출퇴근 때 교통 통제로 불편을 드려 송구했다고도 했어요."
+      },
+      {
+       "en": "He pledged to work at the fully restored Blue House, keeping his original resolve in mind, so that people's lives improve.",
+       "ko": "온전한 모습을 갖춘 청와대에서 초심을 되새기며 국민의 삶이 나아지도록 일하겠다고 다짐했어요."
+      }
+     ]
+    },
+    {
+     "en": "The Blue House explained the process so far in a press release. It said renovation of key office facilities, including the main building, the National Crisis Management Center, Yeominkwan and Chunchugwan, was finished at the end of 2025. Lee began commuting to the Blue House on Dec. 29 last year, the 208th day after his government took office. This year, the aging auxiliary facilities, including the residence, were renovated, and the Blue House said this move completes all of the work.",
+     "ko": "청와대는 보도자료로 그동안의 경과를 설명했어요. 2025년 연말에 본관, 국가위기관리센터, 여민관, 춘추관 같은 주요 업무시설 정비를 마쳤어요. 이 대통령은 정부 출범 208일 만인 지난해 12월 29일 청와대로 출근하기 시작했어요. 올해는 관저를 포함한 낡은 부속시설을 정비했고, 이번 입주로 모든 정비가 끝났다고 했어요.",
+     "sents": [
+      {
+       "en": "The Blue House explained the process so far in a press release.",
+       "ko": "청와대는 보도자료로 그동안의 경과를 설명했어요."
+      },
+      {
+       "en": "It said renovation of key office facilities, including the main building, the National Crisis Management Center, Yeominkwan and Chunchugwan, was finished at the end of 2025.",
+       "ko": "2025년 연말에 본관, 국가위기관리센터, 여민관, 춘추관 같은 주요 업무시설 정비를 마쳤어요."
+      },
+      {
+       "en": "Lee began commuting to the Blue House on Dec. 29 last year, the 208th day after his government took office.",
+       "ko": "이 대통령은 정부 출범 208일 만인 지난해 12월 29일 청와대로 출근하기 시작했어요."
+      },
+      {
+       "en": "This year, the aging auxiliary facilities, including the residence, were renovated, and the Blue House said this move completes all of the work.",
+       "ko": "올해는 관저를 포함한 낡은 부속시설을 정비했고, 이번 입주로 모든 정비가 끝났다고 했어요."
+      }
+     ]
+    },
+    {
+     "en": "The Blue House said the office buildings, the main building and now the residence are all back in place, making it a complete compound again after four years and 212 days. Spokesperson Kim Seong Wan also said the move into the residence completes the control tower for state affairs. The Blue House said it will consult relevant ministries on how to put the Hannam-dong residence, used until now, to use as state property.",
+     "ko": "청와대는 업무동과 본관에 이어 관저까지 제자리를 찾아 청와대가 4년 212일 만에 완전체가 된 셈이라고 평가했어요. 김성완 대변인도 관저 입주로 국정 컨트롤타워가 완성됐다고 의미를 부여했어요. 지금까지 쓴 한남동 관저는 국유재산으로 활용할 수 있도록 관계 부처와 논의할 예정이라고 밝혔어요.",
+     "sents": [
+      {
+       "en": "The Blue House said the office buildings, the main building and now the residence are all back in place, making it a complete compound again after four years and 212 days.",
+       "ko": "청와대는 업무동과 본관에 이어 관저까지 제자리를 찾아 청와대가 4년 212일 만에 완전체가 된 셈이라고 평가했어요."
+      },
+      {
+       "en": "Spokesperson Kim Seong Wan also said the move into the residence completes the control tower for state affairs.",
+       "ko": "김성완 대변인도 관저 입주로 국정 컨트롤타워가 완성됐다고 의미를 부여했어요."
+      },
+      {
+       "en": "The Blue House said it will consult relevant ministries on how to put the Hannam-dong residence, used until now, to use as state property.",
+       "ko": "지금까지 쓴 한남동 관저는 국유재산으로 활용할 수 있도록 관계 부처와 논의할 예정이라고 밝혔어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "residence",
+     "meaning": "관저, 거주지",
+     "level": 2
+    },
+    {
+     "text": "completed their move",
+     "meaning": "입주를 마쳤다",
+     "level": 2
+    },
+    {
+     "text": "took office",
+     "meaning": "취임했다",
+     "level": 2
+    },
+    {
+     "text": "traffic controls",
+     "meaning": "교통 통제",
+     "level": 2
+    },
+    {
+     "text": "pledged",
+     "meaning": "다짐했다, 약속했다",
+     "level": 3
+    },
+    {
+     "text": "restored",
+     "meaning": "복원된",
+     "level": 3
+    },
+    {
+     "text": "press release",
+     "meaning": "보도자료",
+     "level": 2
+    },
+    {
+     "text": "auxiliary facilities",
+     "meaning": "부속시설",
+     "level": 3
+    },
+    {
+     "text": "renovated",
+     "meaning": "정비했다, 개보수했다",
+     "level": 3
+    },
+    {
+     "text": "control tower",
+     "meaning": "컨트롤타워, 사령탑",
+     "level": 3
+    },
+    {
+     "text": "state property",
+     "meaning": "국유재산",
+     "level": 3
+    },
+    {
+     "text": "relevant ministries",
+     "meaning": "관계 부처",
+     "level": 3
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/1280px-Blue_House_Seoul_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_House_Seoul_3.jpg",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0"
+   },
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "'靑 관저 입주' 李대통령 \"직주일치로 일할 시간 확보\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261206032451001",
+     "publishedAt": "2026-12-06T18:22:31+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "이 대통령 부부 청와대 관저 입주…1,672일 만에 다시 대통령 사는 청와대",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879884",
+     "publishedAt": "2026-12-06T20:58:00+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "이 대통령 부부, 관저 이사…청와대 기능 1672일 만에 원상 복구",
+     "url": "https://www.khan.co.kr/article/202612062106005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-06T21:06:00+09:00"
+    },
+    {
+     "name": "동아일보",
+     "title": "1672일만에 다시 靑관저 시대… 李 부부 입주",
+     "url": "https://www.donga.com/news/Politics/article/all/20261207/135152170/2",
+     "publishedAt": "2026-12-07T04:30:00+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "[포토] 1672일 만에…대통령 관저 청와대로 '완전한 복귀'",
+     "url": "https://www.mk.co.kr/news/politics/12227310",
+     "publishedAt": "2026-12-06T17:40:12+09:00"
+    },
+    {
+     "name": "조선일보",
+     "title": "李, 한남동서 靑 관저로… 文 이후 1672일 만에 복귀",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/07/LGFMVJFOJBF7LBJ5WFVFRHEPG4/",
+     "publishedAt": "2026-12-06T15:51:00+00:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "이재명 대통령, 청와대 관저 입주에 \"직주일치 돼 기쁘다\"",
+     "url": "https://www.hankyung.com/article/2026120624827",
+     "publishedAt": "2026-12-06T18:37:34+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-7",
+   "topic": "생활",
+   "title": "Seoul Apartment Sale Prices Turn Down, but Jeonse Deposits Keep Rising for a 95th Straight Week",
+   "titleKo": "서울 아파트 매매가는 꺾였지만 전셋값은 95주 연속 오르고 있다",
+   "summary": "Seoul apartment sale prices turned lower for the first time in 95 weeks, but jeonse prices have risen for 95 straight weeks. More than 34,000 renewed jeonse leases expire next year, which could add to the burden on tenants.",
+   "why": "College students and families who rent or take jeonse leases will see their housing costs tied directly to how jeonse prices move.",
+   "paragraphs": [
+    {
+     "en": "According to the Dong-A Ilbo, Seoul apartment sale prices turned lower for the first time in 95 weeks, based on Korea Real Estate Board data. The prices had been rising since the first week of February last year. The decline reflects falling-price deals that continued, led by the three Gangnam districts, after the Aug. 3 tax reform plan and a base rate hike. Seoul apartment jeonse prices, by contrast, have kept rising for 95 straight weeks.",
+     "ko": "동아일보에 따르면 서울 아파트 매매가격이 한국부동산원 기준으로 95주 만에 하락 전환했어요. 매매가격은 지난해 2월 첫째 주 이후 오르던 중이었어요. 8·3 세제 개편안 발표와 기준금리 인상 등으로 강남 3구를 중심으로 하락 거래가 이어진 영향이에요. 반면 서울 아파트 전셋값은 95주 연속 오름세를 이어가고 있어요.",
+     "sents": [
+      {
+       "en": "According to the Dong-A Ilbo, Seoul apartment sale prices turned lower for the first time in 95 weeks, based on Korea Real Estate Board data.",
+       "ko": "동아일보에 따르면 서울 아파트 매매가격이 한국부동산원 기준으로 95주 만에 하락 전환했어요."
+      },
+      {
+       "en": "The prices had been rising since the first week of February last year.",
+       "ko": "매매가격은 지난해 2월 첫째 주 이후 오르던 중이었어요."
+      },
+      {
+       "en": "The decline reflects falling-price deals that continued, led by the three Gangnam districts, after the Aug. 3 tax reform plan and a base rate hike.",
+       "ko": "8·3 세제 개편안 발표와 기준금리 인상 등으로 강남 3구를 중심으로 하락 거래가 이어진 영향이에요."
+      },
+      {
+       "en": "Seoul apartment jeonse prices, by contrast, have kept rising for 95 straight weeks.",
+       "ko": "반면 서울 아파트 전셋값은 95주 연속 오름세를 이어가고 있어요."
+      }
+     ]
+    },
+    {
+     "en": "Seoul apartment jeonse prices have climbed 9.68% so far this year, about three times the 3.06% rise in the same period a year earlier. A shortage of new move-in units and policies that strengthen actual-residence requirements are cited as causes. Another factor is homes whose leases were signed in the first half of 2023, when jeonse prices were low, with increases capped at 5% through the right to demand renewal. When those homes are re-signed at market rates, the increases become steeper.",
+     "ko": "올해 들어 서울 아파트 전셋값은 9.68% 올라 전년 같은 기간 상승률 3.06%의 약 3배예요. 입주 물량 부족과 실거주 강화 정책이 원인으로 꼽혀요. 2023년 상반기에 전셋값이 낮을 때 계약해 갱신요구권으로 인상 폭을 5% 안에 묶은 집들이 있어요. 이런 집들이 시세로 다시 계약하면 인상 폭이 가팔라지는 점도 영향을 줘요.",
+     "sents": [
+      {
+       "en": "Seoul apartment jeonse prices have climbed 9.68% so far this year, about three times the 3.06% rise in the same period a year earlier.",
+       "ko": "올해 들어 서울 아파트 전셋값은 9.68% 올라 전년 같은 기간 상승률 3.06%의 약 3배예요."
+      },
+      {
+       "en": "A shortage of new move-in units and policies that strengthen actual-residence requirements are cited as causes.",
+       "ko": "입주 물량 부족과 실거주 강화 정책이 원인으로 꼽혀요."
+      },
+      {
+       "en": "Another factor is homes whose leases were signed in the first half of 2023, when jeonse prices were low, with increases capped at 5% through the right to demand renewal.",
+       "ko": "2023년 상반기에 전셋값이 낮을 때 계약해 갱신요구권으로 인상 폭을 5% 안에 묶은 집들이 있어요."
+      },
+      {
+       "en": "When those homes are re-signed at market rates, the increases become steeper.",
+       "ko": "이런 집들이 시세로 다시 계약하면 인상 폭이 가팔라지는 점도 영향을 줘요."
+      }
+     ]
+    },
+    {
+     "en": "Based on the transaction price system of the Ministry of Land, Infrastructure and Transport, 34,489 jeonse leases that used the right to demand renewal will expire next year. By district, Gangnam-gu has 3,621, followed by Songpa-gu with 2,963 and Nowon-gu with 2,339. The median gap in deposits between renewal contracts and new contracts signed from September to November this year was 173 million won.",
+     "ko": "국토교통부 실거래가 시스템 기준으로 갱신요구권을 쓴 전세 계약 중 내년에 만기를 맞는 것은 3만 4489건이에요. 자치구별로는 강남구 3621건, 송파구 2963건, 노원구 2339건 순이에요. 갱신 계약과 올해 9~11월 신규 계약의 보증금 격차는 중앙값으로 1억 7300만 원이었어요.",
+     "sents": [
+      {
+       "en": "Based on the transaction price system of the Ministry of Land, Infrastructure and Transport, 34,489 jeonse leases that used the right to demand renewal will expire next year.",
+       "ko": "국토교통부 실거래가 시스템 기준으로 갱신요구권을 쓴 전세 계약 중 내년에 만기를 맞는 것은 3만 4489건이에요."
+      },
+      {
+       "en": "By district, Gangnam-gu has 3,621, followed by Songpa-gu with 2,963 and Nowon-gu with 2,339.",
+       "ko": "자치구별로는 강남구 3621건, 송파구 2963건, 노원구 2339건 순이에요."
+      },
+      {
+       "en": "The median gap in deposits between renewal contracts and new contracts signed from September to November this year was 173 million won.",
+       "ko": "갱신 계약과 올해 9~11월 신규 계약의 보증금 격차는 중앙값으로 1억 7300만 원이었어요."
+      }
+     ]
+    },
+    {
+     "en": "Experts also offered their outlooks. Ham Young Jin, head of the real estate research lab at Woori Bank, expects upward pressure on jeonse prices to continue as the supply shortage combines with conversions to monthly rent. Kim Kyung Min, a professor at Seoul National University, said deposit shortfalls will likely be covered through semi-jeonse leases, and that expanding the targets and scale of monthly rent subsidies should be considered.",
+     "ko": "전문가 전망도 소개됐어요. 함영진 우리은행 부동산리서치랩장은 입주 물량 부족과 월세 전환 등이 맞물려 전세 상승 압력이 이어질 것으로 봤어요. 김경민 서울대 교수는 보증금 부족분을 반전세로 메울 가능성이 높다며 월세 보조 대상과 규모를 넓히는 방안을 검토해야 한다고 말했어요.",
+     "sents": [
+      {
+       "en": "Experts also offered their outlooks.",
+       "ko": "전문가 전망도 소개됐어요."
+      },
+      {
+       "en": "Ham Young Jin, head of the real estate research lab at Woori Bank, expects upward pressure on jeonse prices to continue as the supply shortage combines with conversions to monthly rent.",
+       "ko": "함영진 우리은행 부동산리서치랩장은 입주 물량 부족과 월세 전환 등이 맞물려 전세 상승 압력이 이어질 것으로 봤어요."
+      },
+      {
+       "en": "Kim Kyung Min, a professor at Seoul National University, said deposit shortfalls will likely be covered through semi-jeonse leases, and that expanding the targets and scale of monthly rent subsidies should be considered.",
+       "ko": "김경민 서울대 교수는 보증금 부족분을 반전세로 메울 가능성이 높다며 월세 보조 대상과 규모를 넓히는 방안을 검토해야 한다고 말했어요."
+      }
+     ]
+    },
+    {
+     "en": "Gaepo Jugong Complexes 6 and 7 aim to start relocating residents from February next year, and Eunma Apartments also aims to relocate next year. That could become a variable in the Gangnam-area jeonse and monthly rent market, and the number of Seoul apartments scheduled for move-in in the first half of 2027 is estimated at 8,998.",
+     "ko": "개포주공6·7단지가 내년 2월부터, 은마아파트도 내년 이주를 목표로 하고 있어요. 강남권 전월세 시장에 변수가 될 수 있고, 서울 아파트 입주 예정 물량은 2027년 상반기 8998채로 추산돼요.",
+     "sents": [
+      {
+       "en": "Gaepo Jugong Complexes 6 and 7 aim to start relocating residents from February next year, and Eunma Apartments also aims to relocate next year.",
+       "ko": "개포주공6·7단지가 내년 2월부터, 은마아파트도 내년 이주를 목표로 하고 있어요."
+      },
+      {
+       "en": "That could become a variable in the Gangnam-area jeonse and monthly rent market, and the number of Seoul apartments scheduled for move-in in the first half of 2027 is estimated at 8,998.",
+       "ko": "강남권 전월세 시장에 변수가 될 수 있고, 서울 아파트 입주 예정 물량은 2027년 상반기 8998채로 추산돼요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "jeonse",
+     "meaning": "전세(목돈 보증금 임대)",
+     "level": 2
+    },
+    {
+     "text": "turned lower",
+     "meaning": "하락 전환했다",
+     "level": 2
+    },
+    {
+     "text": "base rate",
+     "meaning": "기준금리",
+     "level": 3
+    },
+    {
+     "text": "tax reform plan",
+     "meaning": "세제 개편안",
+     "level": 3
+    },
+    {
+     "text": "shortage",
+     "meaning": "부족",
+     "level": 2
+    },
+    {
+     "text": "actual-residence requirements",
+     "meaning": "실거주 의무",
+     "level": 4
+    },
+    {
+     "text": "capped",
+     "meaning": "상한을 두다",
+     "level": 3
+    },
+    {
+     "text": "right to demand renewal",
+     "meaning": "갱신요구권",
+     "level": 4
+    },
+    {
+     "text": "median",
+     "meaning": "중앙값",
+     "level": 3
+    },
+    {
+     "text": "deposits",
+     "meaning": "보증금",
+     "level": 2
+    },
+    {
+     "text": "upward pressure",
+     "meaning": "상승 압력",
+     "level": 3
+    },
+    {
+     "text": "semi-jeonse",
+     "meaning": "반전세",
+     "level": 3
+    },
+    {
+     "text": "subsidies",
+     "meaning": "보조금",
+     "level": 3
+    },
+    {
+     "text": "relocating",
+     "meaning": "이주하는",
+     "level": 3
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg",
+    "author": "Ox1997cow",
+    "license": "CC BY-SA 3.0"
+   },
+   "sources": [
+    {
+     "name": "동아일보",
+     "title": "서울 아파트값 하락 전환에도… 95주째 계속 오르는 전셋값",
+     "url": "https://www.donga.com/news/Economy/article/all/20261207/135152232/2",
+     "publishedAt": "2026-12-07T04:30:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "서울 아파트 전세 갱신분 3만 4천 건 내년 만기…보증금 1.7억↑",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879562",
+     "publishedAt": "2026-12-06T09:14:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-8",
+   "topic": "IT·과학",
+   "title": "Fears of AI and Quantum Code-Breaking Cut Bitcoin Nearly in Half Within a Month",
+   "titleKo": "AI와 양자 암호 해독 공포로 비트코인이 한 달 새 거의 반토막 났다",
+   "summary": "Fears that AI and quantum computers could break existing cryptography spread, and Bitcoin briefly fell to the low $40,000s. OpenAI and Anthropic said they found weaknesses but that there is no immediate threat to the public.",
+   "why": "This is worth watching for college students who invest in crypto, and because the way everyday services such as online banking are secured could change.",
+   "paragraphs": [
+    {
+     "en": "Fear that AI and quantum computers could neutralize existing cryptography has spread, sending the crypto market sharply lower. On the U.S. exchange Coinbase, Bitcoin fell as low as the $40,810 range on the 5th, its lowest level since January 2024, and closed that day at $43,021. That is a drop of nearly 50% from a month earlier.",
+     "ko": "AI와 양자컴퓨터가 기존 암호체계를 무력화할 수 있다는 공포가 번지면서 가상자산 시장이 급락했어요. 미국 코인베이스에서 비트코인은 5일 한때 4만810달러대까지 내려가 2024년 1월 이후 가장 낮은 수준을 기록했고, 이날 종가는 4만3021달러였어요. 한 달 전과 비교하면 50% 가까이 내린 가격이에요.",
+     "sents": [
+      {
+       "en": "Fear that AI and quantum computers could neutralize existing cryptography has spread, sending the crypto market sharply lower.",
+       "ko": "AI와 양자컴퓨터가 기존 암호체계를 무력화할 수 있다는 공포가 번지면서 가상자산 시장이 급락했어요."
+      },
+      {
+       "en": "On the U.S. exchange Coinbase, Bitcoin fell as low as the $40,810 range on the 5th, its lowest level since January 2024, and closed that day at $43,021.",
+       "ko": "미국 코인베이스에서 비트코인은 5일 한때 4만810달러대까지 내려가 2024년 1월 이후 가장 낮은 수준을 기록했고, 이날 종가는 4만3021달러였어요."
+      },
+      {
+       "en": "That is a drop of nearly 50% from a month earlier.",
+       "ko": "한 달 전과 비교하면 50% 가까이 내린 가격이에요."
+      }
+     ]
+    },
+    {
+     "en": "The trigger was a warning on the 2nd from the U.S. National Security Agency (NSA). The NSA said advances in AI could have a real impact on digital security systems and urged a faster shift to post-quantum cryptography. Then on the 5th, OpenAI and Anthropic issued a joint statement saying they had used AI to find mathematical weaknesses in some ciphers. They did not disclose details of the weaknesses, citing security risks.",
+     "ko": "계기는 지난 2일 미국 국가안보국(NSA)의 경고였어요. NSA는 AI의 발전이 디지털 보안체계에 실질적인 영향을 줄 수 있다며 양자내성암호로의 전환을 서두르라고 촉구했어요. 이어 5일 오픈AI와 앤스로픽이 공동성명을 내고 일부 암호의 수학적 약점을 AI로 찾았다고 밝혔어요. 약점의 세부 내용은 안보 위험을 이유로 공개하지 않았어요.",
+     "sents": [
+      {
+       "en": "The trigger was a warning on the 2nd from the U.S. National Security Agency (NSA).",
+       "ko": "계기는 지난 2일 미국 국가안보국(NSA)의 경고였어요."
+      },
+      {
+       "en": "The NSA said advances in AI could have a real impact on digital security systems and urged a faster shift to post-quantum cryptography.",
+       "ko": "NSA는 AI의 발전이 디지털 보안체계에 실질적인 영향을 줄 수 있다며 양자내성암호로의 전환을 서두르라고 촉구했어요."
+      },
+      {
+       "en": "Then on the 5th, OpenAI and Anthropic issued a joint statement saying they had used AI to find mathematical weaknesses in some ciphers.",
+       "ko": "이어 5일 오픈AI와 앤스로픽이 공동성명을 내고 일부 암호의 수학적 약점을 AI로 찾았다고 밝혔어요."
+      },
+      {
+       "en": "They did not disclose details of the weaknesses, citing security risks.",
+       "ko": "약점의 세부 내용은 안보 위험을 이유로 공개하지 않았어요."
+      }
+     ]
+    },
+    {
+     "en": "The two companies said the discovery poses no immediate threat to the public, and that they will switch their own systems to post-quantum cryptography in the first half of next year. SpaceX CEO Elon Musk also posted on X on the 4th that bank accounts and crypto face no immediate risk.",
+     "ko": "두 회사는 이번 발견이 당장 대중에게 위협이 되지는 않는다고 밝혔고, 자사 시스템을 내년 상반기 중 양자내성암호로 바꾸겠다고 했어요. 일론 머스크 스페이스X CEO도 4일 엑스에 은행 계좌나 가상자산에 당장 위험은 없다는 글을 올렸어요.",
+     "sents": [
+      {
+       "en": "The two companies said the discovery poses no immediate threat to the public, and that they will switch their own systems to post-quantum cryptography in the first half of next year.",
+       "ko": "두 회사는 이번 발견이 당장 대중에게 위협이 되지는 않는다고 밝혔고, 자사 시스템을 내년 상반기 중 양자내성암호로 바꾸겠다고 했어요."
+      },
+      {
+       "en": "SpaceX CEO Elon Musk also posted on X on the 4th that bank accounts and crypto face no immediate risk.",
+       "ko": "일론 머스크 스페이스X CEO도 4일 엑스에 은행 계좌나 가상자산에 당장 위험은 없다는 글을 올렸어요."
+      }
+     ]
+    },
+    {
+     "en": "Still, anxiety in the market was high. According to the Kyunghyang Shinmun, selling at a loss on the 3rd and 4th came to about $4 billion and $5 billion, respectively, surpassing past records, and altcoins fell even more. Standard Chartered cut its year-end Bitcoin price forecast from $100,000 to $60,000.",
+     "ko": "그래도 시장의 불안은 컸어요. 경향신문에 따르면 3일과 4일 손실을 보고 판 규모가 각각 약 40억 달러, 50억 달러로 과거 기록을 넘어섰고, 알트코인은 더 크게 떨어졌어요. 스탠더드차타드는 올해 말 비트코인 가격 전망을 10만 달러에서 6만 달러로 낮췄어요.",
+     "sents": [
+      {
+       "en": "Still, anxiety in the market was high.",
+       "ko": "그래도 시장의 불안은 컸어요."
+      },
+      {
+       "en": "According to the Kyunghyang Shinmun, selling at a loss on the 3rd and 4th came to about $4 billion and $5 billion, respectively, surpassing past records, and altcoins fell even more.",
+       "ko": "경향신문에 따르면 3일과 4일 손실을 보고 판 규모가 각각 약 40억 달러, 50억 달러로 과거 기록을 넘어섰고, 알트코인은 더 크게 떨어졌어요."
+      },
+      {
+       "en": "Standard Chartered cut its year-end Bitcoin price forecast from $100,000 to $60,000.",
+       "ko": "스탠더드차타드는 올해 말 비트코인 가격 전망을 10만 달러에서 6만 달러로 낮췄어요."
+      }
+     ]
+    },
+    {
+     "en": "Bitcoin has no operator, so its rules can be changed only if developers, miners and users agree. Developers are reportedly preparing to release in January next year a draft proposal for a signature method that can withstand quantum computers.",
+     "ko": "비트코인은 운영 주체가 없어 개발자·채굴자·이용자가 합의해야 규칙을 바꿀 수 있어요. 개발자들은 양자 컴퓨터에도 견디는 서명 방식 제안 초안을 내년 1월 공개하는 것을 목표로 준비 중인 것으로 알려졌어요.",
+     "sents": [
+      {
+       "en": "Bitcoin has no operator, so its rules can be changed only if developers, miners and users agree.",
+       "ko": "비트코인은 운영 주체가 없어 개발자·채굴자·이용자가 합의해야 규칙을 바꿀 수 있어요."
+      },
+      {
+       "en": "Developers are reportedly preparing to release in January next year a draft proposal for a signature method that can withstand quantum computers.",
+       "ko": "개발자들은 양자 컴퓨터에도 견디는 서명 방식 제안 초안을 내년 1월 공개하는 것을 목표로 준비 중인 것으로 알려졌어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "cryptography",
+     "meaning": "암호(체계)",
+     "level": 3
+    },
+    {
+     "text": "neutralize",
+     "meaning": "무력화하다",
+     "level": 4
+    },
+    {
+     "text": "sharply lower",
+     "meaning": "급락한",
+     "level": 3
+    },
+    {
+     "text": "lowest level",
+     "meaning": "가장 낮은 수준",
+     "level": 2
+    },
+    {
+     "text": "trigger",
+     "meaning": "계기, 방아쇠",
+     "level": 3
+    },
+    {
+     "text": "post-quantum cryptography",
+     "meaning": "양자내성암호",
+     "level": 4
+    },
+    {
+     "text": "joint statement",
+     "meaning": "공동성명",
+     "level": 3
+    },
+    {
+     "text": "weaknesses",
+     "meaning": "약점",
+     "level": 2
+    },
+    {
+     "text": "disclose",
+     "meaning": "공개하다",
+     "level": 3
+    },
+    {
+     "text": "poses no immediate threat",
+     "meaning": "당장 위협이 되지 않는다",
+     "level": 4
+    },
+    {
+     "text": "altcoins",
+     "meaning": "알트코인(비트코인 외 가상자산)",
+     "level": 3
+    },
+    {
+     "text": "forecast",
+     "meaning": "전망",
+     "level": 2
+    },
+    {
+     "text": "withstand",
+     "meaning": "견디다",
+     "level": 3
+    },
+    {
+     "text": "signature method",
+     "meaning": "서명 방식",
+     "level": 4
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bitcoin_BTC_golden_coin_with_the_symbol.jpg/1280px-Bitcoin_BTC_golden_coin_with_the_symbol.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bitcoin_BTC_golden_coin_with_the_symbol.jpg",
+    "author": "Satheesh Sankaran",
+    "license": "CC BY-SA 2.0"
+   },
+   "sources": [
+    {
+     "name": "경향신문",
+     "title": "암호 털릴라…‘양자 공포’에 코인 급락",
+     "url": "https://www.khan.co.kr/article/202612062026055/",
+     "publishedAt": "2026-12-06T20:26:05+09:00"
+    },
+    {
+     "name": "동아일보",
+     "title": "“AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막",
+     "url": "https://www.donga.com/news/Economy/article/all/20261207/135152457/2",
+     "publishedAt": "2026-12-07T04:30:00+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "비트코인 한달새 반토막…4만弗도 위태",
+     "url": "https://www.mk.co.kr/news/world/12227312",
+     "publishedAt": "2026-12-06T17:40:18+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "\"가상화폐 종말 오나\"… 잠자던 비트코인 2.8만개 피난",
+     "url": "https://www.mk.co.kr/news/world/12227298",
+     "publishedAt": "2026-12-06T17:37:29+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-9",
+   "topic": "일자리",
+   "title": "Only Workers in Their 20s Saw Real Wages Fall Over Five Years, Federation of Korean Industries Says",
+   "titleKo": "최근 5년간 20대만 실질임금이 줄었다고 한국경제인협회가 분석했다",
+   "summary": "The Federation of Korean Industries said in an analysis that, over the past five years, only workers in their 20s saw average monthly real wages fall, by 1.6%. The decline is attributed to more young people working irregular jobs and in low-wage industries.",
+   "why": "For college students about to enter the workforce, the figures show that the kind of job they start in shapes their income.",
+   "paragraphs": [
+    {
+     "en": "The Federation of Korean Industries released a report on the 6th titled \"Analysis of Wage Income of Young Wage Workers and Implications.\" Using data from the Ministry of Data and Statistics' August supplementary survey on employment by work type, it compared average monthly real wages adjusted for prices. It found that the average monthly real wage for workers in their 20s this year was 2.034 million won, down 1.6% from 2.067 million won in 2021.",
+     "ko": "한국경제인협회는 6일 '청년층 임금근로자 임금소득 현황 분석과 시사점' 보고서를 발표했어요. 국가데이터처의 경제활동인구조사 8월 근로형태별 부가조사 자료로, 물가를 반영한 월평균 실질임금을 비교했어요. 그 결과 올해 20대 월평균 실질임금은 203만 4000원으로 2021년 206만 7000원보다 1.6% 줄었어요.",
+     "sents": [
+      {
+       "en": "The Federation of Korean Industries released a report on the 6th titled \"Analysis of Wage Income of Young Wage Workers and Implications.\"",
+       "ko": "한국경제인협회는 6일 '청년층 임금근로자 임금소득 현황 분석과 시사점' 보고서를 발표했어요."
+      },
+      {
+       "en": "Using data from the Ministry of Data and Statistics' August supplementary survey on employment by work type, it compared average monthly real wages adjusted for prices.",
+       "ko": "국가데이터처의 경제활동인구조사 8월 근로형태별 부가조사 자료로, 물가를 반영한 월평균 실질임금을 비교했어요."
+      },
+      {
+       "en": "It found that the average monthly real wage for workers in their 20s this year was 2.034 million won, down 1.6% from 2.067 million won in 2021.",
+       "ko": "그 결과 올해 20대 월평균 실질임금은 203만 4000원으로 2021년 206만 7000원보다 1.6% 줄었어요."
+      }
+     ]
+    },
+    {
+     "en": "Over the same period, wages rose 0.7% for workers in their 30s, 5.9% for those in their 40s and 7.3% for those in their 50s, so only workers in their 20s lost ground. The share of irregular workers among those in their 20s grew from 40.0% to 43.8%, and the share employed in low-wage industries rose from 39.5% to 44.7%. By sector, the share in accommodation and restaurants grew 3.6 percentage points, while manufacturing fell 2.3 percentage points.",
+     "ko": "같은 기간 30대는 0.7%, 40대는 5.9%, 50대는 7.3% 올라 20대만 뒷걸음질 쳤어요. 20대 비정규직 비중은 40.0%에서 43.8%로 늘었고, 저임금 산업 종사 비중도 39.5%에서 44.7%로 높아졌어요. 업종별로는 숙박·음식점업 비중이 3.6%포인트 늘고 제조업은 2.3%포인트 줄었어요.",
+     "sents": [
+      {
+       "en": "Over the same period, wages rose 0.7% for workers in their 30s, 5.9% for those in their 40s and 7.3% for those in their 50s, so only workers in their 20s lost ground.",
+       "ko": "같은 기간 30대는 0.7%, 40대는 5.9%, 50대는 7.3% 올라 20대만 뒷걸음질 쳤어요."
+      },
+      {
+       "en": "The share of irregular workers among those in their 20s grew from 40.0% to 43.8%, and the share employed in low-wage industries rose from 39.5% to 44.7%.",
+       "ko": "20대 비정규직 비중은 40.0%에서 43.8%로 늘었고, 저임금 산업 종사 비중도 39.5%에서 44.7%로 높아졌어요."
+      },
+      {
+       "en": "By sector, the share in accommodation and restaurants grew 3.6 percentage points, while manufacturing fell 2.3 percentage points.",
+       "ko": "업종별로는 숙박·음식점업 비중이 3.6%포인트 늘고 제조업은 2.3%포인트 줄었어요."
+      }
+     ]
+    },
+    {
+     "en": "Real wages of regular workers in their 20s rose, but not enough to offset the drop caused by fewer high-wage sector jobs and more irregular work. The number of new paid jobs hired per 100 employed people from 2021 to 2024 also fell by about 3.4 for those in their 20s, the biggest drop among age groups.",
+     "ko": "20대 정규직의 실질임금은 올랐지만 고임금 업종 감소와 비정규직 확대로 인한 하락분을 메우지 못했어요. 2021~2024년 취업자 100명당 신규채용 임금 일자리 수도 20대가 약 3.4개 줄어 연령대 중 감소폭이 가장 컸어요.",
+     "sents": [
+      {
+       "en": "Real wages of regular workers in their 20s rose, but not enough to offset the drop caused by fewer high-wage sector jobs and more irregular work.",
+       "ko": "20대 정규직의 실질임금은 올랐지만 고임금 업종 감소와 비정규직 확대로 인한 하락분을 메우지 못했어요."
+      },
+      {
+       "en": "The number of new paid jobs hired per 100 employed people from 2021 to 2024 also fell by about 3.4 for those in their 20s, the biggest drop among age groups.",
+       "ko": "2021~2024년 취업자 100명당 신규채용 임금 일자리 수도 20대가 약 3.4개 줄어 연령대 중 감소폭이 가장 컸어요."
+      }
+     ]
+    },
+    {
+     "en": "The federation proposed expanding corporate tax credits for companies that hire young people and giving universities more authority to adjust their own departments and enrollment quotas. Lee Sang Ho, head of the federation's economic division, said policy support is needed to strengthen incentives to hire young people, and that discussion of extending the retirement age should be approached with caution.",
+     "ko": "한경협은 청년 채용 기업의 법인세 세액공제 확대와 대학의 학과·정원 자율 조정 권한 확대를 제안했어요. 이상호 한경협 경제본부장은 청년 고용 유인을 늘리는 정책 지원이 필요하고, 정년연장 논의에는 신중해야 한다고 말했어요.",
+     "sents": [
+      {
+       "en": "The federation proposed expanding corporate tax credits for companies that hire young people and giving universities more authority to adjust their own departments and enrollment quotas.",
+       "ko": "한경협은 청년 채용 기업의 법인세 세액공제 확대와 대학의 학과·정원 자율 조정 권한 확대를 제안했어요."
+      },
+      {
+       "en": "Lee Sang Ho, head of the federation's economic division, said policy support is needed to strengthen incentives to hire young people, and that discussion of extending the retirement age should be approached with caution.",
+       "ko": "이상호 한경협 경제본부장은 청년 고용 유인을 늘리는 정책 지원이 필요하고, 정년연장 논의에는 신중해야 한다고 말했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "real wage",
+     "meaning": "실질임금(물가 반영)",
+     "level": 3
+    },
+    {
+     "text": "supplementary survey",
+     "meaning": "부가조사",
+     "level": 4
+    },
+    {
+     "text": "adjusted for prices",
+     "meaning": "물가를 반영한",
+     "level": 3
+    },
+    {
+     "text": "irregular workers",
+     "meaning": "비정규직",
+     "level": 3
+    },
+    {
+     "text": "low-wage industries",
+     "meaning": "저임금 산업",
+     "level": 3
+    },
+    {
+     "text": "percentage points",
+     "meaning": "퍼센트포인트",
+     "level": 3
+    },
+    {
+     "text": "manufacturing",
+     "meaning": "제조업",
+     "level": 2
+    },
+    {
+     "text": "offset",
+     "meaning": "메우다, 상쇄하다",
+     "level": 3
+    },
+    {
+     "text": "regular workers",
+     "meaning": "정규직",
+     "level": 3
+    },
+    {
+     "text": "corporate tax credits",
+     "meaning": "법인세 세액공제",
+     "level": 4
+    },
+    {
+     "text": "enrollment quotas",
+     "meaning": "입학 정원",
+     "level": 3
+    },
+    {
+     "text": "incentives",
+     "meaning": "유인, 동기",
+     "level": 3
+    },
+    {
+     "text": "retirement age",
+     "meaning": "정년",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "경향신문",
+     "title": "실질임금, 20대만 줄었다",
+     "url": "https://www.khan.co.kr/article/202612062029005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-06T20:29:00+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "최근 5년 실질임금…20대 '나홀로' 감소",
+     "url": "https://www.hankyung.com/article/2026120623671",
+     "publishedAt": "2026-12-06T18:05:53+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-10",
+   "topic": "스포츠",
+   "title": "Won Tae In Stays With Samsung on a Four-Year, 19.5 Billion Won Free Agent Deal, a Record for a Pitcher",
+   "titleKo": "원태인이 삼성과 4년 195억 원 FA 계약을 맺고 잔류했다. 투수 역대 최고액이다",
+   "summary": "The Samsung Lions announced on the 6th that they had signed pitcher Won Tae In to a four-year, 19.5 billion won free agent contract. It is the largest deal ever for a pitcher and the highest annual average among pitchers and hitters combined.",
+   "why": "The deal shows how a team and its fans weigh a blockbuster free agent contract against the salary cap, which should interest college students who follow pro baseball.",
+   "paragraphs": [
+    {
+     "en": "The Samsung Lions announced on the 6th that they had signed pitcher Won Tae In, 26, to a four-year free agent deal worth a total of 19.5 billion won. The contract includes a 10 billion won signing bonus, 8 billion won in total salary and 1.5 billion won in incentives. Won was the ace who helped Samsung win this year's Korean Series.",
+     "ko": "삼성 라이온즈는 6일 투수 원태인(26)과 4년 총액 195억 원에 FA 계약을 맺었다고 발표했어요. 계약금이 100억 원이고 연봉 총액이 80억 원, 인센티브가 15억 원이에요. 원태인은 올해 삼성의 한국시리즈 우승을 함께한 에이스예요.",
+     "sents": [
+      {
+       "en": "The Samsung Lions announced on the 6th that they had signed pitcher Won Tae In, 26, to a four-year free agent deal worth a total of 19.5 billion won.",
+       "ko": "삼성 라이온즈는 6일 투수 원태인(26)과 4년 총액 195억 원에 FA 계약을 맺었다고 발표했어요."
+      },
+      {
+       "en": "The contract includes a 10 billion won signing bonus, 8 billion won in total salary and 1.5 billion won in incentives.",
+       "ko": "계약금이 100억 원이고 연봉 총액이 80억 원, 인센티브가 15억 원이에요."
+      },
+      {
+       "en": "Won was the ace who helped Samsung win this year's Korean Series.",
+       "ko": "원태인은 올해 삼성의 한국시리즈 우승을 함께한 에이스예요."
+      }
+     ]
+    },
+    {
+     "en": "The sum surpasses the previous record for a pitcher, the eight-year, 17 billion won deal held by Hanwha's Ryu Hyun Jin. At 4.875 billion won a year, the average is the highest ever among pitchers and hitters combined. It also tops the 3.85 billion won annual average that Koo Ja Wook received three days earlier, when he signed an eight-year, 30.8 billion won deal with SSG.",
+     "ko": "이 금액은 한화 류현진이 가진 종전 투수 최고액 계약인 8년 170억 원을 넘어섰어요. 연평균은 48억7500만 원으로 투수와 타자를 통틀어 역대 최고예요. 사흘 전 구자욱이 SSG와 8년 총액 308억 원에 계약해 받은 연평균 38억5000만 원도 뛰어넘었어요.",
+     "sents": [
+      {
+       "en": "The sum surpasses the previous record for a pitcher, the eight-year, 17 billion won deal held by Hanwha's Ryu Hyun Jin.",
+       "ko": "이 금액은 한화 류현진이 가진 종전 투수 최고액 계약인 8년 170억 원을 넘어섰어요."
+      },
+      {
+       "en": "At 4.875 billion won a year, the average is the highest ever among pitchers and hitters combined.",
+       "ko": "연평균은 48억7500만 원으로 투수와 타자를 통틀어 역대 최고예요."
+      },
+      {
+       "en": "It also tops the 3.85 billion won annual average that Koo Ja Wook received three days earlier, when he signed an eight-year, 30.8 billion won deal with SSG.",
+       "ko": "사흘 전 구자욱이 SSG와 8년 총액 308억 원에 계약해 받은 연평균 38억5000만 원도 뛰어넘었어요."
+      }
+     ]
+    },
+    {
+     "en": "Koo's departure lay behind the deal. Because of the salary cap, Samsung could not offer both players exceptional terms, and it reportedly put its effort into keeping Won once Koo left. Foreign pitcher Fedek also left for Chiba Lotte in Japan on the 5th, which left fans with a deep sense of loss.",
+     "ko": "배경에는 구자욱의 이적이 있었어요. 삼성은 샐러리캡 때문에 두 선수 모두에게 파격적인 대우를 줄 수 없었고, 구자욱이 떠나자 원태인 잡기에 힘을 쏟았다고 해요. 외국인 투수 페덱도 5일 일본 지바 롯데로 떠나 팬들의 상실감이 컸어요.",
+     "sents": [
+      {
+       "en": "Koo's departure lay behind the deal.",
+       "ko": "배경에는 구자욱의 이적이 있었어요."
+      },
+      {
+       "en": "Because of the salary cap, Samsung could not offer both players exceptional terms, and it reportedly put its effort into keeping Won once Koo left.",
+       "ko": "삼성은 샐러리캡 때문에 두 선수 모두에게 파격적인 대우를 줄 수 없었고, 구자욱이 떠나자 원태인 잡기에 힘을 쏟았다고 해요."
+      },
+      {
+       "en": "Foreign pitcher Fedek also left for Chiba Lotte in Japan on the 5th, which left fans with a deep sense of loss.",
+       "ko": "외국인 투수 페덱도 5일 일본 지바 롯데로 떠나 팬들의 상실감이 컸어요."
+      }
+     ]
+    },
+    {
+     "en": "Won reportedly received offers of more than 20 billion won, larger than Samsung's, from NC and KIA, but he chose Samsung. He said that being a Samsung player had been his dream since childhood and that he had never thought of going to another team. He said he took the deal as a call to put the team first and lead the younger players, and that he wants to win the title again next year.",
+     "ko": "원태인은 NC와 KIA에서 삼성보다 큰 200억 원 이상을 제시받은 것으로 알려졌지만 삼성을 택했어요. 그는 어릴 때부터 삼성 선수가 꿈이었고 다른 팀으로 갈 생각을 한 적이 없다고 했어요. 그리고 팀을 먼저 생각하고 후배들을 이끌어 가라는 뜻으로 받아들이고, 내년에 다시 우승하고 싶다고 말했어요.",
+     "sents": [
+      {
+       "en": "Won reportedly received offers of more than 20 billion won, larger than Samsung's, from NC and KIA, but he chose Samsung.",
+       "ko": "원태인은 NC와 KIA에서 삼성보다 큰 200억 원 이상을 제시받은 것으로 알려졌지만 삼성을 택했어요."
+      },
+      {
+       "en": "He said that being a Samsung player had been his dream since childhood and that he had never thought of going to another team.",
+       "ko": "그는 어릴 때부터 삼성 선수가 꿈이었고 다른 팀으로 갈 생각을 한 적이 없다고 했어요."
+      },
+      {
+       "en": "He said he took the deal as a call to put the team first and lead the younger players, and that he wants to win the title again next year.",
+       "ko": "그리고 팀을 먼저 생각하고 후배들을 이끌어 가라는 뜻으로 받아들이고, 내년에 다시 우승하고 싶다고 말했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "free agent",
+     "meaning": "자유계약선수(FA)",
+     "level": 2
+    },
+    {
+     "text": "signing bonus",
+     "meaning": "계약금",
+     "level": 3
+    },
+    {
+     "text": "total salary",
+     "meaning": "연봉 총액",
+     "level": 3
+    },
+    {
+     "text": "incentives",
+     "meaning": "인센티브(성과 보너스)",
+     "level": 3
+    },
+    {
+     "text": "ace",
+     "meaning": "팀의 에이스 투수",
+     "level": 2
+    },
+    {
+     "text": "surpasses",
+     "meaning": "넘어서다",
+     "level": 3
+    },
+    {
+     "text": "combined",
+     "meaning": "합쳐서, 통틀어",
+     "level": 2
+    },
+    {
+     "text": "annual average",
+     "meaning": "연평균",
+     "level": 3
+    },
+    {
+     "text": "departure",
+     "meaning": "떠남, 이적",
+     "level": 3
+    },
+    {
+     "text": "salary cap",
+     "meaning": "샐러리캡(연봉 총액 상한)",
+     "level": 3
+    },
+    {
+     "text": "exceptional terms",
+     "meaning": "파격적인 조건",
+     "level": 4
+    },
+    {
+     "text": "reportedly",
+     "meaning": "알려진 바로는",
+     "level": 3
+    },
+    {
+     "text": "sense of loss",
+     "meaning": "상실감",
+     "level": 3
+    },
+    {
+     "text": "offers",
+     "meaning": "제시받은 계약 조건",
+     "level": 2
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/1280px-Daegu_Samseong_Lions_Park.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Daegu_Samseong_Lions_Park.jpg",
+    "author": "Neoalpha",
+    "license": "CC0"
+   },
+   "sources": [
+    {
+     "name": "동아일보",
+     "title": "4년 195억… 21년전 ‘삼성 시구’ 꼬마, 역대 최고액 기록 던지다",
+     "url": "https://www.donga.com/news/Sports/article/all/20261207/135152003/2",
+     "publishedAt": "2026-12-07T04:30:00+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "구자욱·페덱은 떠났는데…‘삼성 잔류’ 선택한 원태인",
+     "url": "https://www.khan.co.kr/article/202612062018015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "publishedAt": "2026-12-06T20:18:01+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "'195억원' 삼성 택한 원태인 \"FA 선수 2주, 행복하지 않았다\"",
+     "url": "https://www.hankyung.com/article/2026120626147",
+     "publishedAt": "2026-12-06T20:43:42+09:00"
+    },
+    {
+     "name": "조선일보",
+     "title": "원태인 195억… 4년 더 ‘삼성맨’",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/07/3KFUP7UHSZFI3GWVVP6JEAZBZQ/",
+     "publishedAt": "2026-12-06T15:42:00+00:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-11",
+   "topic": "교육·대학",
+   "title": "School Calls Online Post Claiming AI Cheating on High School Exams False as Police Continue Investigating",
+   "titleKo": "고교 내신시험 AI 부정행위를 주장한 온라인 글에 학교는 허위라고 밝혔고, 경찰은 수사를 이어간다",
+   "summary": "An online post claiming cheating with AI and a tiny camera on a South Chungcheong high school's internal exams spread widely, and the school said on the 6th that it had been confirmed false. Police have not yet identified the poster and are continuing to investigate.",
+   "why": "The fairness of school grades and the way exams are supervised could change, which matters to college students who went through admissions and to the younger test-takers behind them.",
+   "paragraphs": [
+    {
+     "en": "On the 30th of last month, a poster who introduced themselves as \"Naeshin Nyangi\" put up a post on an online community. Along with a photo of a tiny camera, the poster claimed to have received Grade 1, the top level, in every subject except math on the recent midterm exams. The post has since been deleted.",
+     "ko": "지난달 30일 한 온라인 커뮤니티에 자신을 '내신냥이'라고 소개한 작성자가 글을 올렸어요. 초소형 카메라 사진과 함께 지난 중간고사에서 수학을 뺀 전 과목에서 1등급을 받았다고 주장했어요. 글은 지금 삭제된 상태예요.",
+     "sents": [
+      {
+       "en": "On the 30th of last month, a poster who introduced themselves as \"Naeshin Nyangi\" put up a post on an online community.",
+       "ko": "지난달 30일 한 온라인 커뮤니티에 자신을 '내신냥이'라고 소개한 작성자가 글을 올렸어요."
+      },
+      {
+       "en": "Along with a photo of a tiny camera, the poster claimed to have received Grade 1, the top level, in every subject except math on the recent midterm exams.",
+       "ko": "초소형 카메라 사진과 함께 지난 중간고사에서 수학을 뺀 전 과목에서 1등급을 받았다고 주장했어요."
+      },
+      {
+       "en": "The post has since been deleted.",
+       "ko": "글은 지금 삭제된 상태예요."
+      }
+     ]
+    },
+    {
+     "en": "In a statement sent to parents and others on the 6th in the name of all its faculty and staff, the high school said the post had been confirmed to be false. It explained that the student who wrote the post had said the content was untrue and that they had not actually cheated. The statement did not say whether the poster is a current student at the school, or when and through what channel the poster said so.",
+     "ko": "해당 고교는 6일 학부모 등에게 보낸 교직원 일동 명의 입장문에서 이 글이 허위로 확인됐다고 밝혔어요. 글을 쓴 학생이 내용이 사실이 아니며 실제로 부정행위를 하지 않았다고 스스로 밝혔다는 설명이에요. 다만 작성자가 이 학교 재학생인지, 언제 어떤 경로로 밝혔는지는 입장문에 담기지 않았어요.",
+     "sents": [
+      {
+       "en": "In a statement sent to parents and others on the 6th in the name of all its faculty and staff, the high school said the post had been confirmed to be false.",
+       "ko": "해당 고교는 6일 학부모 등에게 보낸 교직원 일동 명의 입장문에서 이 글이 허위로 확인됐다고 밝혔어요."
+      },
+      {
+       "en": "It explained that the student who wrote the post had said the content was untrue and that they had not actually cheated.",
+       "ko": "글을 쓴 학생이 내용이 사실이 아니며 실제로 부정행위를 하지 않았다고 스스로 밝혔다는 설명이에요."
+      },
+      {
+       "en": "The statement did not say whether the poster is a current student at the school, or when and through what channel the poster said so.",
+       "ko": "다만 작성자가 이 학교 재학생인지, 언제 어떤 경로로 밝혔는지는 입장문에 담기지 않았어요."
+      }
+     ]
+    },
+    {
+     "en": "In a first statement on the night of the 5th, the school said no student had received Grade 1 in every subject except math. It also said it could not confirm whether the poster was a current student. After learning of the post through a tip from a student, the school asked police to investigate.",
+     "ko": "학교는 5일 밤 1차 입장문에서 수학을 뺀 전 과목 1등급을 받은 학생은 없다고 했어요. 작성자가 재학생인지도 확인되지 않았다고 했어요. 재학생 제보로 글을 알게 된 학교는 경찰에 수사를 의뢰했어요.",
+     "sents": [
+      {
+       "en": "In a first statement on the night of the 5th, the school said no student had received Grade 1 in every subject except math.",
+       "ko": "학교는 5일 밤 1차 입장문에서 수학을 뺀 전 과목 1등급을 받은 학생은 없다고 했어요."
+      },
+      {
+       "en": "It also said it could not confirm whether the poster was a current student.",
+       "ko": "작성자가 재학생인지도 확인되지 않았다고 했어요."
+      },
+      {
+       "en": "After learning of the post through a tip from a student, the school asked police to investigate.",
+       "ko": "재학생 제보로 글을 알게 된 학교는 경찰에 수사를 의뢰했어요."
+      }
+     ]
+    },
+    {
+     "en": "An official at the cyber investigation unit of the South Chungcheong Provincial Police Agency said police had not yet identified the poster. The official added that the investigation to establish the facts would continue regardless of the school's position. Maeil Business Newspaper reported that police are trying to confirm the poster's identity by tracing the IP address.",
+     "ko": "충남경찰청 사이버수사대 관계자는 아직 게시자를 특정하지 못했다고 말했어요. 그리고 학교 입장과 별개로 사실관계 확인 수사를 이어가겠다고 했어요. 매일경제는 경찰이 IP 주소 추적으로 작성자 신원을 확인하려 한다고 전했어요.",
+     "sents": [
+      {
+       "en": "An official at the cyber investigation unit of the South Chungcheong Provincial Police Agency said police had not yet identified the poster.",
+       "ko": "충남경찰청 사이버수사대 관계자는 아직 게시자를 특정하지 못했다고 말했어요."
+      },
+      {
+       "en": "The official added that the investigation to establish the facts would continue regardless of the school's position.",
+       "ko": "그리고 학교 입장과 별개로 사실관계 확인 수사를 이어가겠다고 했어요."
+      },
+      {
+       "en": "Maeil Business Newspaper reported that police are trying to confirm the poster's identity by tracing the IP address.",
+       "ko": "매일경제는 경찰이 IP 주소 추적으로 작성자 신원을 확인하려 한다고 전했어요."
+      }
+     ]
+    },
+    {
+     "en": "The school said it would take action over the writing of the false post in line with relevant rules and procedures. It also said it would carry out its strengthened exam-management measures for the final exams without a hitch. According to Maeil Business Newspaper, metal detectors and additional proctors are planned for next week's finals.",
+     "ko": "학교는 허위 글 작성에 대해 관련 규정과 절차에 따라 조치하겠다고 밝혔어요. 또 기말고사 관리 강화 대책을 차질 없이 운영하겠다고 했어요. 매일경제에 따르면 다음 주 기말고사에서 금속탐지기 도입과 감독관 증원 등이 예정돼 있어요.",
+     "sents": [
+      {
+       "en": "The school said it would take action over the writing of the false post in line with relevant rules and procedures.",
+       "ko": "학교는 허위 글 작성에 대해 관련 규정과 절차에 따라 조치하겠다고 밝혔어요."
+      },
+      {
+       "en": "It also said it would carry out its strengthened exam-management measures for the final exams without a hitch.",
+       "ko": "또 기말고사 관리 강화 대책을 차질 없이 운영하겠다고 했어요."
+      },
+      {
+       "en": "According to Maeil Business Newspaper, metal detectors and additional proctors are planned for next week's finals.",
+       "ko": "매일경제에 따르면 다음 주 기말고사에서 금속탐지기 도입과 감독관 증원 등이 예정돼 있어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "cheated",
+     "meaning": "부정행위를 했다",
+     "level": 2
+    },
+    {
+     "text": "tiny camera",
+     "meaning": "초소형 카메라",
+     "level": 2
+    },
+    {
+     "text": "midterm exams",
+     "meaning": "중간고사",
+     "level": 1
+    },
+    {
+     "text": "statement",
+     "meaning": "입장문, 성명",
+     "level": 3
+    },
+    {
+     "text": "faculty and staff",
+     "meaning": "교직원",
+     "level": 2
+    },
+    {
+     "text": "confirmed",
+     "meaning": "확인된",
+     "level": 2
+    },
+    {
+     "text": "false",
+     "meaning": "허위의, 거짓인",
+     "level": 2
+    },
+    {
+     "text": "investigate",
+     "meaning": "수사하다, 조사하다",
+     "level": 3
+    },
+    {
+     "text": "cyber investigation unit",
+     "meaning": "사이버수사대",
+     "level": 4
+    },
+    {
+     "text": "identified",
+     "meaning": "(신원 등을) 특정했다",
+     "level": 3
+    },
+    {
+     "text": "regardless of",
+     "meaning": "~와 상관없이, 별개로",
+     "level": 3
+    },
+    {
+     "text": "tracing",
+     "meaning": "추적",
+     "level": 3
+    },
+    {
+     "text": "in line with",
+     "meaning": "~에 따라",
+     "level": 3
+    },
+    {
+     "text": "without a hitch",
+     "meaning": "차질 없이",
+     "level": 3
+    },
+    {
+     "text": "proctors",
+     "meaning": "시험 감독관",
+     "level": 4
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "고교 'AI부정' 인증 게시글에 학교 \"허위\"…경찰은 \"수사 계속\"",
+     "url": "https://www.yna.co.kr/view/AKR20261206043400063",
+     "publishedAt": "2026-12-06T18:09:41+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "'내신냥이' 게시글 일파만파…학교 \"허위로 확인\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879960",
+     "publishedAt": "2026-12-06T21:38:00+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "\"수학 빼고 올 1등급 맞았다\"…'내신냥이' 등장에 '발칵'",
+     "url": "https://www.hankyung.com/article/2026120624737",
+     "publishedAt": "2026-12-06T18:25:15+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "“카메라 머리카락에 고정시켰다”...이번엔 중간고사 1등급 ‘내신냥이’ 등장",
+     "url": "https://www.mk.co.kr/news/society/12227328",
+     "publishedAt": "2026-12-06T19:57:31+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-12",
+   "topic": "경제",
+   "title": "Mercedes-Benz Management and Labor Tentatively Agree to a 37.5-Hour Workweek in Place of German Plant Closures",
+   "titleKo": "벤츠 노사가 독일 공장 폐쇄 대신 주 37.5시간 근무에 잠정 합의했다",
+   "summary": "Labor and management at Germany's Mercedes-Benz tentatively agreed to a plan that lengthens the workweek from 35 hours to 37.5 hours in place of plant closures. Mercedes-Benz will invest more than 7 billion euros in its German plants.",
+   "why": "The change in German manufacturing, where the 35-hour week was well established, shows how job security can be traded against concessions on working conditions, which is a useful reference for labor debates in Korea.",
+   "paragraphs": [
+    {
+     "en": "Labor and management at Germany's Mercedes-Benz have settled on longer working hours in place of plant closures. The workweek, which has been 35 hours until now, will become 37.5 hours. The company, its works council, the industrial union IG Metall and the regional employers' group Südwestmetall announced on the 5th, local time, a tentative deal on a \"productivity improvement plan.\"",
+     "ko": "독일 메르세데스-벤츠 노사가 공장 폐쇄 대신 근무시간을 늘리는 쪽으로 가닥을 잡았어요. 지금까지 주 35시간이던 근무가 37.5시간이 돼요. 사측과 사업장평의회, 산별노조 IG메탈, 지역 사용자단체 쥐트베스트메탈이 '생산성 향상 계획'에 잠정 합의했다고 5일(현지시간) 알렸어요.",
+     "sents": [
+      {
+       "en": "Labor and management at Germany's Mercedes-Benz have settled on longer working hours in place of plant closures.",
+       "ko": "독일 메르세데스-벤츠 노사가 공장 폐쇄 대신 근무시간을 늘리는 쪽으로 가닥을 잡았어요."
+      },
+      {
+       "en": "The workweek, which has been 35 hours until now, will become 37.5 hours.",
+       "ko": "지금까지 주 35시간이던 근무가 37.5시간이 돼요."
+      },
+      {
+       "en": "The company, its works council, the industrial union IG Metall and the regional employers' group Südwestmetall announced on the 5th, local time, a tentative deal on a \"productivity improvement plan.\"",
+       "ko": "사측과 사업장평의회, 산별노조 IG메탈, 지역 사용자단체 쥐트베스트메탈이 '생산성 향상 계획'에 잠정 합의했다고 5일(현지시간) 알렸어요."
+      }
+     ]
+    },
+    {
+     "en": "Under the deal, Mercedes-Benz will invest more than 7 billion euros, about 10 trillion won, in its assembly and parts plants in Germany. In return, workers will put in 2 hours and 30 minutes more each week without extra pay, and bonuses under the collective agreement will be cut from next year. The plan is a follow-up to the collective agreement that IG Metall and the employers' group signed last month. Under that agreement, wages are to rise 2.0% in May next year and 2.3% in April 2028.",
+     "ko": "합의에 따라 벤츠는 독일 안 조립·부품 공장에 70억 유로(약 10조 원) 넘게 투자해요. 대신 노동자는 임금을 더 받지 않고 매주 2시간 30분을 더 일하고, 단체협약상 보너스도 내년부터 깎여요. 이 계획은 지난달 IG메탈과 사용자단체가 맺은 단체협약의 후속 조치예요. 그 협약에서 임금은 내년 5월 2.0%, 2028년 4월 2.3% 오르기로 했어요.",
+     "sents": [
+      {
+       "en": "Under the deal, Mercedes-Benz will invest more than 7 billion euros, about 10 trillion won, in its assembly and parts plants in Germany.",
+       "ko": "합의에 따라 벤츠는 독일 안 조립·부품 공장에 70억 유로(약 10조 원) 넘게 투자해요."
+      },
+      {
+       "en": "In return, workers will put in 2 hours and 30 minutes more each week without extra pay, and bonuses under the collective agreement will be cut from next year.",
+       "ko": "대신 노동자는 임금을 더 받지 않고 매주 2시간 30분을 더 일하고, 단체협약상 보너스도 내년부터 깎여요."
+      },
+      {
+       "en": "The plan is a follow-up to the collective agreement that IG Metall and the employers' group signed last month.",
+       "ko": "이 계획은 지난달 IG메탈과 사용자단체가 맺은 단체협약의 후속 조치예요."
+      },
+      {
+       "en": "Under that agreement, wages are to rise 2.0% in May next year and 2.3% in April 2028.",
+       "ko": "그 협약에서 임금은 내년 5월 2.0%, 2028년 4월 2.3% 오르기로 했어요."
+      }
+     ]
+    },
+    {
+     "en": "High labor costs lie behind the deal. Management had pressed the union by threatening to halt domestic investment and consider closing two plants, and it claimed that German labor costs are up to five times those in Eastern Europe. In China, its largest market, Mercedes-Benz sales fell 29% from a year earlier through the third quarter, and its operating margin this year is expected to reach only 2 to 3 percent. The deal cuts hourly labor costs by about 7%.",
+     "ko": "배경에는 비싼 인건비가 있어요. 사측은 국내 투자를 멈추고 공장 2곳 폐쇄를 검토하겠다고 압박했고, 독일 인건비가 동유럽의 최대 5배라고 주장했어요. 벤츠는 최대 시장인 중국에서 올해 3분기까지 판매가 작년보다 29% 줄었고, 올해 영업이익률은 2~3%에 그칠 전망이에요. 이번 합의로 시간당 인건비는 약 7% 줄어요.",
+     "sents": [
+      {
+       "en": "High labor costs lie behind the deal.",
+       "ko": "배경에는 비싼 인건비가 있어요."
+      },
+      {
+       "en": "Management had pressed the union by threatening to halt domestic investment and consider closing two plants, and it claimed that German labor costs are up to five times those in Eastern Europe.",
+       "ko": "사측은 국내 투자를 멈추고 공장 2곳 폐쇄를 검토하겠다고 압박했고, 독일 인건비가 동유럽의 최대 5배라고 주장했어요."
+      },
+      {
+       "en": "In China, its largest market, Mercedes-Benz sales fell 29% from a year earlier through the third quarter, and its operating margin this year is expected to reach only 2 to 3 percent.",
+       "ko": "벤츠는 최대 시장인 중국에서 올해 3분기까지 판매가 작년보다 29% 줄었고, 올해 영업이익률은 2~3%에 그칠 전망이에요."
+      },
+      {
+       "en": "The deal cuts hourly labor costs by about 7%.",
+       "ko": "이번 합의로 시간당 인건비는 약 7% 줄어요."
+      }
+     ]
+    },
+    {
+     "en": "Ergun Lümali, chairman of the general works council, said the most important goal of preventing plant closures had been achieved. Britta Seeger, the board member in charge of human resources, said the deal is the minimum condition for investing in German sites.",
+     "ko": "에르군 뤼말리 사업장총평의회 의장은 공장 폐쇄 저지라는 가장 중요한 목표를 이뤘다고 평가했어요. 브리타 제거 인사 담당 이사는 이번 합의가 독일 사업장 투자를 위한 최소한의 조건이라고 말했어요.",
+     "sents": [
+      {
+       "en": "Ergun Lümali, chairman of the general works council, said the most important goal of preventing plant closures had been achieved.",
+       "ko": "에르군 뤼말리 사업장총평의회 의장은 공장 폐쇄 저지라는 가장 중요한 목표를 이뤘다고 평가했어요."
+      },
+      {
+       "en": "Britta Seeger, the board member in charge of human resources, said the deal is the minimum condition for investing in German sites.",
+       "ko": "브리타 제거 인사 담당 이사는 이번 합의가 독일 사업장 투자를 위한 최소한의 조건이라고 말했어요."
+      }
+     ]
+    },
+    {
+     "en": "Volkswagen Group is also negotiating with IG Metall separately, and it is demanding an end to the 35-hour week and a wage freeze for 2027 and 2028. IG Metall has warned that it could go on strike from Jan. 1 next year.",
+     "ko": "폭스바겐그룹도 IG메탈과 별도로 협상하면서 주 35시간제 폐지와 2027~2028년 임금 동결을 요구하고 있어요. IG메탈은 내년 1월 1일부터 파업에 나설 수 있다고 경고했어요.",
+     "sents": [
+      {
+       "en": "Volkswagen Group is also negotiating with IG Metall separately, and it is demanding an end to the 35-hour week and a wage freeze for 2027 and 2028.",
+       "ko": "폭스바겐그룹도 IG메탈과 별도로 협상하면서 주 35시간제 폐지와 2027~2028년 임금 동결을 요구하고 있어요."
+      },
+      {
+       "en": "IG Metall has warned that it could go on strike from Jan. 1 next year.",
+       "ko": "IG메탈은 내년 1월 1일부터 파업에 나설 수 있다고 경고했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "plant closures",
+     "meaning": "공장 폐쇄",
+     "level": 3
+    },
+    {
+     "text": "workweek",
+     "meaning": "주당 근무시간",
+     "level": 2
+    },
+    {
+     "text": "works council",
+     "meaning": "사업장평의회(노사협의기구)",
+     "level": 4
+    },
+    {
+     "text": "industrial union",
+     "meaning": "산별노조",
+     "level": 4
+    },
+    {
+     "text": "employers' group",
+     "meaning": "사용자단체",
+     "level": 3
+    },
+    {
+     "text": "tentative deal",
+     "meaning": "잠정 합의",
+     "level": 3
+    },
+    {
+     "text": "assembly",
+     "meaning": "(제품) 조립",
+     "level": 3
+    },
+    {
+     "text": "in return",
+     "meaning": "그 대가로",
+     "level": 2
+    },
+    {
+     "text": "collective agreement",
+     "meaning": "단체협약",
+     "level": 4
+    },
+    {
+     "text": "pressed",
+     "meaning": "압박했다",
+     "level": 3
+    },
+    {
+     "text": "labor costs",
+     "meaning": "인건비",
+     "level": 3
+    },
+    {
+     "text": "operating margin",
+     "meaning": "영업이익률",
+     "level": 4
+    },
+    {
+     "text": "wage freeze",
+     "meaning": "임금 동결",
+     "level": 3
+    },
+    {
+     "text": "go on strike",
+     "meaning": "파업에 나서다",
+     "level": 3
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Werk_Sindelfingen_aerial.jpg/1280px-Werk_Sindelfingen_aerial.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Werk_Sindelfingen_aerial.jpg",
+    "author": "Iggy-x",
+    "license": "CC BY-SA 3.0"
+   },
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "벤츠, 독일 공장폐쇄 대신 근무시간 늘리기로…주 35시간 폐지",
+     "url": "https://www.yna.co.kr/view/AKR20261206051200082",
+     "publishedAt": "2026-12-06T21:35:16+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "벤츠 근무시간 늘렸다…폭스바겐도 '주 35시간제 폐지' 요구",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880059",
+     "publishedAt": "2026-12-06T21:50:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-am-13",
+   "topic": "정치",
+   "title": "Blue House Says Toxic Clause Was Cut From So-Called Stock Price Suppression Law on President's Order",
+   "titleKo": "청와대는 대통령 지시로 이른바 주가 누르기 방지법의 독소조항을 뺐다고 밝혔다",
+   "summary": "Presidential Chief of Staff Lim Kwang Hyun said that a clause capping the inheritance tax amount at 90% of market value was removed from the Inheritance and Gift Tax Act amendment on the order of President Lee Jae Myung. He added that concerns about the effectiveness of the bill as passed would be addressed at the enforcement decree stage.",
+   "why": "It concerns a change in the rules affecting the stock market and corporate valuation, so it is worth watching for college students starting to invest in stocks and for the market environment ahead.",
+   "paragraphs": [
+    {
+     "en": "Presidential Chief of Staff Lim Kwang Hyun explained in a post on X on the 6th how one clause was dropped from the so-called \"stock price suppression prevention act.\" The act is an amendment to the Inheritance and Gift Tax Act. The original draft from the Ministry of Finance and Economy had a clause capping the inheritance tax amount at 90% of market value. According to Lim, President Lee Jae Myung, after being briefed, called this \"a bit strange\" and ordered that it be discussed again at the Capital Markets Great Transformation Committee. The ministry withdrew the clause, it was deleted in the tax subcommittee, and the bill then passed.",
+     "ko": "임광현 대통령비서실장은 6일 X에 글을 올려 이른바 '주가 누르기 방지법'에서 한 조항이 빠진 과정을 설명했어요. 이 법안은 상속세 및 증여세법 개정안이에요. 재정경제부 원안에는 상속세액에 시가의 90% 상한을 씌우는 조항이 있었어요. 보고를 받은 이재명 대통령이 '이건 좀 이상하다'며 자본시장대전환위원회에서 다시 논의하라고 지시했다는 거예요. 재경부가 이 조항을 거둬들였고 조세소위에서 삭제된 뒤 법안이 통과됐어요.",
+     "sents": [
+      {
+       "en": "Presidential Chief of Staff Lim Kwang Hyun explained in a post on X on the 6th how one clause was dropped from the so-called \"stock price suppression prevention act.\"",
+       "ko": "임광현 대통령비서실장은 6일 X에 글을 올려 이른바 '주가 누르기 방지법'에서 한 조항이 빠진 과정을 설명했어요."
+      },
+      {
+       "en": "The act is an amendment to the Inheritance and Gift Tax Act.",
+       "ko": "이 법안은 상속세 및 증여세법 개정안이에요."
+      },
+      {
+       "en": "The original draft from the Ministry of Finance and Economy had a clause capping the inheritance tax amount at 90% of market value.",
+       "ko": "재정경제부 원안에는 상속세액에 시가의 90% 상한을 씌우는 조항이 있었어요."
+      },
+      {
+       "en": "According to Lim, President Lee Jae Myung, after being briefed, called this \"a bit strange\" and ordered that it be discussed again at the Capital Markets Great Transformation Committee.",
+       "ko": "보고를 받은 이재명 대통령이 '이건 좀 이상하다'며 자본시장대전환위원회에서 다시 논의하라고 지시했다는 거예요."
+      },
+      {
+       "en": "The ministry withdrew the clause, it was deleted in the tax subcommittee, and the bill then passed.",
+       "ko": "재경부가 이 조항을 거둬들였고 조세소위에서 삭제된 뒤 법안이 통과됐어요."
+      }
+     ]
+    },
+    {
+     "en": "The core of the bill concerns listed stocks whose price-to-book ratio (PBR) is below 0.8. In that case, inheritance and gift taxes are levied on a base of at least 80% of the company's net asset value. Lim explained that if the tax were capped by market value, pushing share prices down would cut the tax. That would make the bill, in effect, a \"stock price suppression promotion act,\" he said. Kim Yong Beom, chairman of the committee, reportedly said that 30 to 40% of the rise in share prices on the day the bill passed was thanks to removing that clause.",
+     "ko": "법안의 핵심은 상장주식의 주가순자산비율(PBR)이 0.8배 미만인 경우예요. 이때 기업 순자산가치의 80% 이상을 기준으로 상속·증여세를 매겨요. 임 실장은 시가를 기준으로 세액 상한을 두면 주가를 눌러 시가를 낮출수록 세금이 줄어요. 오히려 '주가 누르기 촉진법'이 된다고 설명했어요. 김용범 자본시장대전환위원장은 법안 통과일 주가 상승의 30~40%는 이 조항을 없앤 덕이라고 말했다고 해요.",
+     "sents": [
+      {
+       "en": "The core of the bill concerns listed stocks whose price-to-book ratio (PBR) is below 0.8.",
+       "ko": "법안의 핵심은 상장주식의 주가순자산비율(PBR)이 0.8배 미만인 경우예요."
+      },
+      {
+       "en": "In that case, inheritance and gift taxes are levied on a base of at least 80% of the company's net asset value.",
+       "ko": "이때 기업 순자산가치의 80% 이상을 기준으로 상속·증여세를 매겨요."
+      },
+      {
+       "en": "Lim explained that if the tax were capped by market value, pushing share prices down would cut the tax.",
+       "ko": "임 실장은 시가를 기준으로 세액 상한을 두면 주가를 눌러 시가를 낮출수록 세금이 줄어요."
+      },
+      {
+       "en": "That would make the bill, in effect, a \"stock price suppression promotion act,\" he said.",
+       "ko": "오히려 '주가 누르기 촉진법'이 된다고 설명했어요."
+      },
+      {
+       "en": "Kim Yong Beom, chairman of the committee, reportedly said that 30 to 40% of the rise in share prices on the day the bill passed was thanks to removing that clause.",
+       "ko": "김용범 자본시장대전환위원장은 법안 통과일 주가 상승의 30~40%는 이 조항을 없앤 덕이라고 말했다고 해요."
+      }
+     ]
+    },
+    {
+     "en": "According to Hankyung, the ministry originally set the 90% cap for a reason. A tax bigger than the value of the inherited shares would count as taxation beyond the principal, raising a risk of unconstitutionality. A ministry official explained that the risk was resolved by allowing heirs to pay part of the tax with inherited shares. On the same day, the KOSPI and KOSDAQ rose 6.21% and 3.89%, respectively. Hankyung added, however, that many brokerage experts cited improved AI investor sentiment and expectations that a securities market stabilization fund would be activated as drivers of the rise.",
+     "ko": "한국경제에 따르면 재경부가 애초 시가 90% 상한을 둔 이유가 있어요. 상속받은 주식 가치보다 세금이 더 커지면 '원본 초과 과세'로 위헌 소지가 생겨요. 재경부 관계자는 상속 주식을 일부 물납할 수 있게 하는 방식으로 위헌 소지를 풀었다고 설명했어요. 같은 날 코스피와 코스닥은 각각 6.21%, 3.89% 올랐어요. 하지만 증권가에서는 AI 투자심리 개선과 증권시장안정펀드 가동 기대를 상승 요인으로 꼽는 전문가가 많았다고 전했어요.",
+     "sents": [
+      {
+       "en": "According to Hankyung, the ministry originally set the 90% cap for a reason.",
+       "ko": "한국경제에 따르면 재경부가 애초 시가 90% 상한을 둔 이유가 있어요."
+      },
+      {
+       "en": "A tax bigger than the value of the inherited shares would count as taxation beyond the principal, raising a risk of unconstitutionality.",
+       "ko": "상속받은 주식 가치보다 세금이 더 커지면 '원본 초과 과세'로 위헌 소지가 생겨요."
+      },
+      {
+       "en": "A ministry official explained that the risk was resolved by allowing heirs to pay part of the tax with inherited shares.",
+       "ko": "재경부 관계자는 상속 주식을 일부 물납할 수 있게 하는 방식으로 위헌 소지를 풀었다고 설명했어요."
+      },
+      {
+       "en": "On the same day, the KOSPI and KOSDAQ rose 6.21% and 3.89%, respectively.",
+       "ko": "같은 날 코스피와 코스닥은 각각 6.21%, 3.89% 올랐어요."
+      },
+      {
+       "en": "Hankyung added, however, that many brokerage experts cited improved AI investor sentiment and expectations that a securities market stabilization fund would be activated as drivers of the rise.",
+       "ko": "하지만 증권가에서는 AI 투자심리 개선과 증권시장안정펀드 가동 기대를 상승 요인으로 꼽는 전문가가 많았다고 전했어요."
+      }
+     ]
+    },
+    {
+     "en": "Lim said he knows there are some concerns about the effectiveness of the bill that passed. He said these will be addressed through discussions with the committee during the revision of the enforcement decree. President Lee also shared Lim's post that day and said he would quickly remove factors that undervalue companies.",
+     "ko": "임 실장은 통과된 법안의 실효성에 대한 우려가 일부 있다는 점을 안다고 했어요. 향후 시행령 개정 과정에서 자본시장대전환위원회와 논의해 보완하겠다고 했어요. 이 대통령도 이날 임 실장의 글을 공유하며 기업의 저평가 요인을 신속히 제거하겠다고 밝혔어요.",
+     "sents": [
+      {
+       "en": "Lim said he knows there are some concerns about the effectiveness of the bill that passed.",
+       "ko": "임 실장은 통과된 법안의 실효성에 대한 우려가 일부 있다는 점을 안다고 했어요."
+      },
+      {
+       "en": "He said these will be addressed through discussions with the committee during the revision of the enforcement decree.",
+       "ko": "향후 시행령 개정 과정에서 자본시장대전환위원회와 논의해 보완하겠다고 했어요."
+      },
+      {
+       "en": "President Lee also shared Lim's post that day and said he would quickly remove factors that undervalue companies.",
+       "ko": "이 대통령도 이날 임 실장의 글을 공유하며 기업의 저평가 요인을 신속히 제거하겠다고 밝혔어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "deleted",
+     "meaning": "삭제된",
+     "level": 2
+    },
+    {
+     "text": "so-called",
+     "meaning": "이른바",
+     "level": 2
+    },
+    {
+     "text": "amendment",
+     "meaning": "개정안",
+     "level": 3
+    },
+    {
+     "text": "inheritance tax",
+     "meaning": "상속세",
+     "level": 3
+    },
+    {
+     "text": "capping",
+     "meaning": "상한을 두는 것",
+     "level": 3
+    },
+    {
+     "text": "briefed",
+     "meaning": "보고를 받은",
+     "level": 3
+    },
+    {
+     "text": "withdrew",
+     "meaning": "거둬들였다",
+     "level": 3
+    },
+    {
+     "text": "levied",
+     "meaning": "(세금이) 매겨지다",
+     "level": 4
+    },
+    {
+     "text": "net asset value",
+     "meaning": "순자산가치",
+     "level": 4
+    },
+    {
+     "text": "unconstitutionality",
+     "meaning": "위헌(헌법에 어긋남)",
+     "level": 4
+    },
+    {
+     "text": "heirs",
+     "meaning": "상속인",
+     "level": 3
+    },
+    {
+     "text": "enforcement decree",
+     "meaning": "시행령",
+     "level": 4
+    },
+    {
+     "text": "investor sentiment",
+     "meaning": "투자심리",
+     "level": 3
+    },
+    {
+     "text": "undervalue",
+     "meaning": "저평가하다",
+     "level": 4
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg",
+    "author": "Cjb8293",
+    "license": "CC BY-SA 4.0"
+   },
+   "sources": [
+    {
+     "name": "SBS",
+     "title": "이 대통령, 주가누르기 방지법 수정 지시…청와대 \"독소조항 걷어내\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879844",
+     "publishedAt": "2026-12-06T15:11:00+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "주가누르기 방지법 막판 손질…\"대통령 지시에 독소조항 삭제\"",
+     "url": "https://www.hankyung.com/article/2026120623791",
+     "publishedAt": "2026-12-06T18:04:49+09:00"
+    },
+    {
+     "name": "동아일보",
+     "title": "“주가 누르기 방지법 막판 수정, 李 지시”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261207/135152290/2",
+     "publishedAt": "2026-12-07T04:30:00+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "임광현 \"주가누르기 방지법… 대통령 지시로 독소조항 없애\"",
+     "url": "https://www.mk.co.kr/news/politics/12227290",
+     "publishedAt": "2026-12-06T17:34:57+09:00"
+    }
+   ]
+  }
+ ]
+}
