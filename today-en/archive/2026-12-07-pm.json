@@ -1,0 +1,2490 @@
+{
+ "edition": "2026-12-07-pm",
+ "publishedAt": "2026-12-07T09:21:14+00:00",
+ "issues": [
+  {
+   "key": "2026-12-07-pm-1",
+   "topic": "IT·과학",
+   "title": "LG Energy Solution Restarts Seven of 15 Plants After Cyberattack Halted Global Production",
+   "titleKo": "LG에너지솔루션, 사이버 공격으로 멈췄던 전 세계 공장 15곳 중 7곳 재가동",
+   "summary": "LG Energy Solution said seven of its 15 production sites worldwide had resumed output as of 3 p.m. on the 7th after an outside cyberattack halted production. The remaining sites will restart in turn once safety checks are finished.",
+   "why": "Batteries are a key part of electric vehicles and electronics, so one company's security breach can raise safety concerns across the manufacturing supply chain.",
+   "paragraphs": [
+    {
+     "en": "LG Energy Solution disclosed on the 7th that it confirmed an outside cyberattack in the early hours of the 6th. It said it first cut off its domestic and overseas networks to keep the damage from spreading. Because production lines are linked to the network, output stopped at every site, including Ochang Plants 1 and 2 in North Chungcheong Province and overseas production subsidiaries. A company official said the attack occurred at 4:30 a.m. on the 6th. The production system was shut down two and a half hours later, at 7 a.m.",
+     "ko": "LG에너지솔루션은 6일 새벽 외부 사이버 공격을 확인했다고 7일 공시했다. 피해가 퍼지지 않도록 국내외 네트워크를 먼저 차단했다고 밝혔다. 생산라인이 네트워크와 연결돼 있어 충북 오창 1·2공장과 해외 생산법인을 포함해 모든 곳의 생산이 멈췄다. 회사 관계자는 공격이 6일 새벽 4시 30분에 있었다고 말했다. 생산 시스템은 2시간 30분 뒤인 오전 7시에 차단됐다.",
+     "sents": [
+      {
+       "en": "LG Energy Solution disclosed on the 7th that it confirmed an outside cyberattack in the early hours of the 6th.",
+       "ko": "LG에너지솔루션은 6일 새벽 외부 사이버 공격을 확인했다고 7일 공시했다."
+      },
+      {
+       "en": "It said it first cut off its domestic and overseas networks to keep the damage from spreading.",
+       "ko": "피해가 퍼지지 않도록 국내외 네트워크를 먼저 차단했다고 밝혔다."
+      },
+      {
+       "en": "Because production lines are linked to the network, output stopped at every site, including Ochang Plants 1 and 2 in North Chungcheong Province and overseas production subsidiaries.",
+       "ko": "생산라인이 네트워크와 연결돼 있어 충북 오창 1·2공장과 해외 생산법인을 포함해 모든 곳의 생산이 멈췄다."
+      },
+      {
+       "en": "A company official said the attack occurred at 4:30 a.m. on the 6th.",
+       "ko": "회사 관계자는 공격이 6일 새벽 4시 30분에 있었다고 말했다."
+      },
+      {
+       "en": "The production system was shut down two and a half hours later, at 7 a.m.",
+       "ko": "생산 시스템은 2시간 30분 뒤인 오전 7시에 차단됐다."
+      }
+     ]
+    },
+    {
+     "en": "As of 3 p.m. on the 7th, the company said, seven of its 15 production sites worldwide had finished system checks and resumed production. The restarted sites are all U.S. facilities, including the Holland and Lansing plants in Michigan, plants in Arizona, and joint-venture plants with GM, Honda and Hyundai Motor. The other eight sites, including the Ochang Energy Plant and plants in Poland, Canada, Indonesia and China, will restart in turn after safety checks. No date has been set for a full restart.",
+     "ko": "회사는 7일 오후 3시 기준 전 세계 생산시설 15곳 중 7곳이 시스템 점검을 마치고 생산을 재개했다고 밝혔다. 재개한 곳은 미시간의 홀란드·랜싱 공장, 애리조나 공장들, GM·혼다·현대차와의 합작 공장 등 모두 미국 내 시설이다. 오창 에너지플랜트와 폴란드, 캐나다, 인도네시아, 중국 공장 등 나머지 8곳은 안전성 점검 뒤 순서대로 재가동할 계획이다. 전체 재개 시점은 정해지지 않았다.",
+     "sents": [
+      {
+       "en": "As of 3 p.m. on the 7th, the company said, seven of its 15 production sites worldwide had finished system checks and resumed production.",
+       "ko": "회사는 7일 오후 3시 기준 전 세계 생산시설 15곳 중 7곳이 시스템 점검을 마치고 생산을 재개했다고 밝혔다."
+      },
+      {
+       "en": "The restarted sites are all U.S. facilities, including the Holland and Lansing plants in Michigan, plants in Arizona, and joint-venture plants with GM, Honda and Hyundai Motor.",
+       "ko": "재개한 곳은 미시간의 홀란드·랜싱 공장, 애리조나 공장들, GM·혼다·현대차와의 합작 공장 등 모두 미국 내 시설이다."
+      },
+      {
+       "en": "The other eight sites, including the Ochang Energy Plant and plants in Poland, Canada, Indonesia and China, will restart in turn after safety checks.",
+       "ko": "오창 에너지플랜트와 폴란드, 캐나다, 인도네시아, 중국 공장 등 나머지 8곳은 안전성 점검 뒤 순서대로 재가동할 계획이다."
+      },
+      {
+       "en": "No date has been set for a full restart.",
+       "ko": "전체 재개 시점은 정해지지 않았다."
+      }
+     ]
+    },
+    {
+     "en": "The Electronic Times reported that the attack is suspected to be ransomware. Based on third-quarter production, it noted, an average of about 87.9 billion won worth of output is lost each day. Experts pointed to the possibility that management networks and servers were run in one integrated system even though the plants are in different countries. They said splitting management systems by region could prevent such a full-scale shutdown. In November 2025, the company also briefly halted one overseas plant after a ransomware attack.",
+     "ko": "전자신문은 이번 공격이 랜섬웨어로 추정된다고 전했다. 3분기 생산실적으로 계산하면 하루 평균 약 879억 원어치 생산이 빠지는 셈이라고 짚었다. 전문가들은 공장이 나라별로 떨어져 있어도 관리 네트워크와 서버가 한곳에서 통합 운영됐을 가능성을 지적했다. 관리 시스템을 지역별로 나눠 두면 이런 전면 중단을 막을 수 있다고 말했다. 이 회사는 2025년 11월에도 랜섬웨어 공격으로 해외 공장 한 곳이 잠시 멈춘 적이 있다.",
+     "sents": [
+      {
+       "en": "The Electronic Times reported that the attack is suspected to be ransomware.",
+       "ko": "전자신문은 이번 공격이 랜섬웨어로 추정된다고 전했다."
+      },
+      {
+       "en": "Based on third-quarter production, it noted, an average of about 87.9 billion won worth of output is lost each day.",
+       "ko": "3분기 생산실적으로 계산하면 하루 평균 약 879억 원어치 생산이 빠지는 셈이라고 짚었다."
+      },
+      {
+       "en": "Experts pointed to the possibility that management networks and servers were run in one integrated system even though the plants are in different countries.",
+       "ko": "전문가들은 공장이 나라별로 떨어져 있어도 관리 네트워크와 서버가 한곳에서 통합 운영됐을 가능성을 지적했다."
+      },
+      {
+       "en": "They said splitting management systems by region could prevent such a full-scale shutdown.",
+       "ko": "관리 시스템을 지역별로 나눠 두면 이런 전면 중단을 막을 수 있다고 말했다."
+      },
+      {
+       "en": "In November 2025, the company also briefly halted one overseas plant after a ransomware attack.",
+       "ko": "이 회사는 2025년 11월에도 랜섬웨어 공격으로 해외 공장 한 곳이 잠시 멈춘 적이 있다."
+      }
+     ]
+    },
+    {
+     "en": "The company said it is investigating the exact cause and the scope of damage with relevant agencies. It added that it is keeping a 24-hour emergency response system and will work to reduce the impact on customers and partner companies. The cyber terror unit of the National Police Agency's National Investigation Headquarters has begun a preliminary inquiry before formally opening a case. The industry ministry has also launched an investigation together with the National Intelligence Service. The company is still assessing the effect on its business results.",
+     "ko": "회사는 관계 기관과 함께 정확한 경위와 피해 범위를 조사하고 있다고 밝혔다. 24시간 비상 대응 체계를 유지하며 고객과 협력사에 미치는 영향을 줄이겠다고도 했다. 경찰청 국가수사본부 사이버테러수사대는 입건 전 조사에 들어갔다. 산업통상부도 국가정보원과 함께 조사에 착수했다. 경영 실적에 미칠 영향은 회사가 파악 중이다.",
+     "sents": [
+      {
+       "en": "The company said it is investigating the exact cause and the scope of damage with relevant agencies.",
+       "ko": "회사는 관계 기관과 함께 정확한 경위와 피해 범위를 조사하고 있다고 밝혔다."
+      },
+      {
+       "en": "It added that it is keeping a 24-hour emergency response system and will work to reduce the impact on customers and partner companies.",
+       "ko": "24시간 비상 대응 체계를 유지하며 고객과 협력사에 미치는 영향을 줄이겠다고도 했다."
+      },
+      {
+       "en": "The cyber terror unit of the National Police Agency's National Investigation Headquarters has begun a preliminary inquiry before formally opening a case.",
+       "ko": "경찰청 국가수사본부 사이버테러수사대는 입건 전 조사에 들어갔다."
+      },
+      {
+       "en": "The industry ministry has also launched an investigation together with the National Intelligence Service.",
+       "ko": "산업통상부도 국가정보원과 함께 조사에 착수했다."
+      },
+      {
+       "en": "The company is still assessing the effect on its business results.",
+       "ko": "경영 실적에 미칠 영향은 회사가 파악 중이다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "cyberattack",
+     "meaning": "사이버 공격",
+     "level": 2
+    },
+    {
+     "text": "disclosed",
+     "meaning": "공시했다, 공개했다",
+     "level": 3
+    },
+    {
+     "text": "cut off",
+     "meaning": "차단했다",
+     "level": 1
+    },
+    {
+     "text": "production subsidiaries",
+     "meaning": "생산법인",
+     "level": 3
+    },
+    {
+     "text": "system checks",
+     "meaning": "시스템 점검",
+     "level": 2
+    },
+    {
+     "text": "joint-venture",
+     "meaning": "합작(회사)의",
+     "level": 3
+    },
+    {
+     "text": "safety checks",
+     "meaning": "안전성 점검",
+     "level": 2
+    },
+    {
+     "text": "ransomware",
+     "meaning": "랜섬웨어(몸값 요구 악성코드)",
+     "level": 3
+    },
+    {
+     "text": "integrated",
+     "meaning": "통합된",
+     "level": 3
+    },
+    {
+     "text": "full-scale shutdown",
+     "meaning": "전면 중단",
+     "level": 3
+    },
+    {
+     "text": "scope of damage",
+     "meaning": "피해 범위",
+     "level": 3
+    },
+    {
+     "text": "emergency response",
+     "meaning": "비상 대응",
+     "level": 3
+    },
+    {
+     "text": "partner companies",
+     "meaning": "협력사",
+     "level": 2
+    },
+    {
+     "text": "preliminary inquiry",
+     "meaning": "입건 전 조사(예비 조사)",
+     "level": 4
+    },
+    {
+     "text": "resumed production",
+     "meaning": "생산을 재개했다",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "LG엔솔 \"글로벌 생산라인 15곳 중 7곳 생산 재개…순차 재가동\"",
+     "url": "https://www.yna.co.kr/view/AKR20261207130000003",
+     "publishedAt": "2026-12-07T16:24:38+09:00"
+    },
+    {
+     "name": "한겨레",
+     "title": "경찰 국수본, ‘LG엔솔 사이버 공격’ 조사…국정원도 조사 착수",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1290901.html"
+    },
+    {
+     "name": "동아일보",
+     "title": "LG엔솔 “가동 멈췄던 글로벌 공장, 15곳중 7곳 생산 재개",
+     "url": "https://www.donga.com/news/Economy/article/all/20261207/135156715/2",
+     "publishedAt": "2026-12-07T16:34:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "LG엔솔 \"글로벌 생산라인 15곳 중 7곳 생산 재개…순차 재가동\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881452",
+     "publishedAt": "2026-12-07T17:08:00+09:00"
+    },
+    {
+     "name": "전자신문",
+     "title": "사이버공격 산업현장 덮쳤다...LG엔솔, 랜섬웨어에 공장 가동 중단",
+     "url": "https://www.etnews.com/20261207000350",
+     "publishedAt": "2026-12-07T14:46:35+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "사이버 공격에 '셧다운' LG엔솔 \"글로벌 공장 7곳 생산 재개\"",
+     "url": "https://www.hankyung.com/article/202612074547g",
+     "publishedAt": "2026-12-07T16:21:30+09:00"
+    },
+    {
+     "name": "조선일보",
+     "title": "LG엔솔, 사이버 공격으로 멈춘 글로벌 생산 시설 15곳 중 7곳 재가동",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/07/57OQQGNIRZFPPCG3VHELWEXZUA/",
+     "publishedAt": "2026-12-07T16:05:50+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-2",
+   "topic": "일자리",
+   "title": "Four in 10 Companies Using AI Expect Fewer Youth and Entry-Level Hires, Employers Group Survey Finds",
+   "titleKo": "AI 쓰는 기업 10곳 중 4곳, 청년·신입 채용 줄어들 것으로 내다봐",
+   "summary": "In a Korea Employers Federation survey, 43.7 percent of companies using AI said its spread will reduce youth and entry-level hiring. Another 38.2 percent expected hiring to grow, with large companies leaning toward cuts and small and medium-sized firms toward increases.",
+   "why": "For college students preparing to job hunt, hiring outlooks differ by company size, and AI skills are becoming a factor in how applicants are evaluated.",
+   "paragraphs": [
+    {
+     "en": "The Korea Employers Federation (KEF) released the results of its survey on corporate AI adoption and workforce changes on the 6th. Of 395 companies with 100 or more employees nationwide, 393 (99.5 percent) said they use AI in their work. Companies that formally adopted AI made up 53.9 percent, while 45.6 percent said employees use it on their own without an official rollout.",
+     "ko": "한국경영자총협회(경총)는 6일 '기업의 AI 도입 및 활용 실태와 인력 운영 변화 조사 결과'를 발표했다. 전국 100인 이상 기업 395곳 가운데 393곳(99.5%)이 업무에 AI를 쓰고 있었다. 회사가 공식 도입한 곳은 53.9%, 임직원이 자율적으로 쓰는 비공식 도입은 45.6%였다.",
+     "sents": [
+      {
+       "en": "The Korea Employers Federation (KEF) released the results of its survey on corporate AI adoption and workforce changes on the 6th.",
+       "ko": "한국경영자총협회(경총)는 6일 '기업의 AI 도입 및 활용 실태와 인력 운영 변화 조사 결과'를 발표했다."
+      },
+      {
+       "en": "Of 395 companies with 100 or more employees nationwide, 393 (99.5 percent) said they use AI in their work.",
+       "ko": "전국 100인 이상 기업 395곳 가운데 393곳(99.5%)이 업무에 AI를 쓰고 있었다."
+      },
+      {
+       "en": "Companies that formally adopted AI made up 53.9 percent, while 45.6 percent said employees use it on their own without an official rollout.",
+       "ko": "회사가 공식 도입한 곳은 53.9%, 임직원이 자율적으로 쓰는 비공식 도입은 45.6%였다."
+      }
+     ]
+    },
+    {
+     "en": "Among companies using AI, 96.2 percent said working hours had fallen, and the most common reduction, at 40.5 percent, was in the range of 21 to 30 percent. The most common use of the saved time, cited by 57.7 percent, was improving the quality of existing work or handling additional tasks. In addition, 87.7 percent expect the way work is done in their industry to change within five years.",
+     "ko": "AI를 쓰는 기업의 96.2%는 업무 시간이 줄었다고 답했고, 줄어든 폭은 '21~30%'가 40.5%로 가장 많았다. 줄어든 시간은 기존 업무의 완성도를 높이거나 추가 업무를 처리하는 데 쓰인다는 답이 57.7%로 가장 많았다. 또 87.7%는 앞으로 5년 안에 자기 산업의 일하는 방식이 바뀔 것으로 내다봤다.",
+     "sents": [
+      {
+       "en": "Among companies using AI, 96.2 percent said working hours had fallen, and the most common reduction, at 40.5 percent, was in the range of 21 to 30 percent.",
+       "ko": "AI를 쓰는 기업의 96.2%는 업무 시간이 줄었다고 답했고, 줄어든 폭은 '21~30%'가 40.5%로 가장 많았다."
+      },
+      {
+       "en": "The most common use of the saved time, cited by 57.7 percent, was improving the quality of existing work or handling additional tasks.",
+       "ko": "줄어든 시간은 기존 업무의 완성도를 높이거나 추가 업무를 처리하는 데 쓰인다는 답이 57.7%로 가장 많았다."
+      },
+      {
+       "en": "In addition, 87.7 percent expect the way work is done in their industry to change within five years.",
+       "ko": "또 87.7%는 앞으로 5년 안에 자기 산업의 일하는 방식이 바뀔 것으로 내다봤다."
+      }
+     ]
+    },
+    {
+     "en": "On youth and entry-level hiring, 43.7 percent said AI's spread would shrink the scale of recruitment, while 38.2 percent said it would grow. Large companies (49.5 percent) and mid-sized companies (46.3 percent) gave more answers pointing to a decrease. Small and medium-sized firms, which usually struggle with labor shortages, showed a higher share expecting an increase, at 45.7 percent. Overall, 90.1 percent of companies already reflect applicants' AI skills in new-hire evaluations or are preparing to, and the share among large companies was 96.1 percent.",
+     "ko": "청년·신입 채용에 대해서는 AI 확산으로 규모가 줄 것이라는 응답이 43.7%, 늘 것이라는 응답이 38.2%였다. 대기업(49.5%)과 중견기업(46.3%)은 축소 응답이 많았다. 평소 인력난을 겪는 중소기업은 확대 응답이 45.7%로 높았다. 신규 채용 때 지원자의 AI 활용 역량을 평가에 반영하거나 준비 중인 기업은 90.1%였고, 대기업은 96.1%였다.",
+     "sents": [
+      {
+       "en": "On youth and entry-level hiring, 43.7 percent said AI's spread would shrink the scale of recruitment, while 38.2 percent said it would grow.",
+       "ko": "청년·신입 채용에 대해서는 AI 확산으로 규모가 줄 것이라는 응답이 43.7%, 늘 것이라는 응답이 38.2%였다."
+      },
+      {
+       "en": "Large companies (49.5 percent) and mid-sized companies (46.3 percent) gave more answers pointing to a decrease.",
+       "ko": "대기업(49.5%)과 중견기업(46.3%)은 축소 응답이 많았다."
+      },
+      {
+       "en": "Small and medium-sized firms, which usually struggle with labor shortages, showed a higher share expecting an increase, at 45.7 percent.",
+       "ko": "평소 인력난을 겪는 중소기업은 확대 응답이 45.7%로 높았다."
+      },
+      {
+       "en": "Overall, 90.1 percent of companies already reflect applicants' AI skills in new-hire evaluations or are preparing to, and the share among large companies was 96.1 percent.",
+       "ko": "신규 채용 때 지원자의 AI 활용 역량을 평가에 반영하거나 준비 중인 기업은 90.1%였고, 대기업은 96.1%였다."
+      }
+     ]
+    },
+    {
+     "en": "Lee Sang-chul, head of the KEF's employment and social policy division, said that if AI spreads across entire companies, the way firms work is likely to be fundamentally reshaped. The KEF stressed that universities and vocational training should be overhauled to produce talent with AI skills. It also said support for retraining current employees should be expanded significantly. Training AI specialists and retraining current employees (41.8 percent) was the task most often named as the most urgent for the government to pursue.",
+     "ko": "경총 이상철 고용·사회정책본부장은 AI가 전사적으로 확산되면 기업의 일하는 방식이 근본적으로 재편될 가능성이 크다고 말했다. 경총은 대학 교육과 직업훈련을 개편해 AI 역량을 갖춘 인재를 길러야 한다고 강조했다. 재직자 재교육 지원도 크게 늘려야 한다고 했다. 정부가 가장 시급히 추진할 과제로는 AI 전문인력 양성 및 재직자 재교육(41.8%)이 가장 많이 꼽혔다.",
+     "sents": [
+      {
+       "en": "Lee Sang-chul, head of the KEF's employment and social policy division, said that if AI spreads across entire companies, the way firms work is likely to be fundamentally reshaped.",
+       "ko": "경총 이상철 고용·사회정책본부장은 AI가 전사적으로 확산되면 기업의 일하는 방식이 근본적으로 재편될 가능성이 크다고 말했다."
+      },
+      {
+       "en": "The KEF stressed that universities and vocational training should be overhauled to produce talent with AI skills.",
+       "ko": "경총은 대학 교육과 직업훈련을 개편해 AI 역량을 갖춘 인재를 길러야 한다고 강조했다."
+      },
+      {
+       "en": "It also said support for retraining current employees should be expanded significantly.",
+       "ko": "재직자 재교육 지원도 크게 늘려야 한다고 했다."
+      },
+      {
+       "en": "Training AI specialists and retraining current employees (41.8 percent) was the task most often named as the most urgent for the government to pursue.",
+       "ko": "정부가 가장 시급히 추진할 과제로는 AI 전문인력 양성 및 재직자 재교육(41.8%)이 가장 많이 꼽혔다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "adoption",
+     "meaning": "도입",
+     "level": 2
+    },
+    {
+     "text": "workforce",
+     "meaning": "인력, 노동력",
+     "level": 2
+    },
+    {
+     "text": "formally adopted",
+     "meaning": "공식 도입했다",
+     "level": 3
+    },
+    {
+     "text": "rollout",
+     "meaning": "(공식) 도입, 배포",
+     "level": 3
+    },
+    {
+     "text": "working hours",
+     "meaning": "업무 시간",
+     "level": 1
+    },
+    {
+     "text": "entry-level",
+     "meaning": "신입 수준의, 초급의",
+     "level": 2
+    },
+    {
+     "text": "recruitment",
+     "meaning": "채용",
+     "level": 2
+    },
+    {
+     "text": "labor shortages",
+     "meaning": "인력난",
+     "level": 3
+    },
+    {
+     "text": "new-hire",
+     "meaning": "신규 채용(자)의",
+     "level": 2
+    },
+    {
+     "text": "applicants",
+     "meaning": "지원자",
+     "level": 1
+    },
+    {
+     "text": "fundamentally reshaped",
+     "meaning": "근본적으로 재편된",
+     "level": 4
+    },
+    {
+     "text": "vocational training",
+     "meaning": "직업훈련",
+     "level": 3
+    },
+    {
+     "text": "retraining",
+     "meaning": "재교육",
+     "level": 3
+    },
+    {
+     "text": "current employees",
+     "meaning": "재직자",
+     "level": 2
+    },
+    {
+     "text": "urgent",
+     "meaning": "시급한",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "SBS",
+     "title": "\"AI 활용기업 44%, AI 확산으로 청년·신입 채용 축소 전망\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879775",
+     "publishedAt": "2026-12-06T13:31:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "AI가 일자리 진짜 뺏을까…\"44%가 채용 축소 전망\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879787",
+     "publishedAt": "2026-12-06T18:08:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "AI 활용 기업 10곳 중 4곳 \"청년·신입 채용 축소\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880464",
+     "publishedAt": "2026-12-07T10:28:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-3",
+   "topic": "사회",
+   "title": "Government to Place at Least One Security Professional in Every School by 2030 After Sejong Knife Attack",
+   "titleKo": "정부, 2030년까지 모든 학교에 보안 전문인력 1명 이상 배치한다",
+   "summary": "The Ministry of Education and the police announced a school safety plan on the 7th. By 2030, every school will have at least one security professional, and outsiders without an advance reservation will be barred from entering.",
+   "why": "College students may deal with schools later as teachers, parents or community members, and it is worth knowing how responses to relationship-based crimes such as stalking are changing.",
+   "paragraphs": [
+    {
+     "en": "Acting Education Minister Choi Eun-ok announced a school safety reinforcement plan at a briefing at the Government Complex Seoul on the 7th. The plan is the government's follow-up to a knife attack at a middle school in Sejong on Nov. 30. Its core is to place at least one security professional in every school by 2030. These are personnel who can actually carry out guard and security work, such as school security officers, petition police officers and staff from private security firms.",
+     "ko": "최은옥 교육부 장관 직무대행은 7일 정부서울청사 브리핑에서 '학교 안전 강화 방안'을 발표했다. 이번 방안은 11월 30일 세종의 한 중학교에서 일어난 흉기 사건에 따른 정부의 후속 대책이다. 핵심은 2030년까지 모든 학교에 보안 전문인력을 1명 이상 배치하는 것이다. 학교보안관, 청원경찰, 민간 보안업체 인력 등 실제 경비·보안 업무를 할 수 있는 사람들이다.",
+     "sents": [
+      {
+       "en": "Acting Education Minister Choi Eun-ok announced a school safety reinforcement plan at a briefing at the Government Complex Seoul on the 7th.",
+       "ko": "최은옥 교육부 장관 직무대행은 7일 정부서울청사 브리핑에서 '학교 안전 강화 방안'을 발표했다."
+      },
+      {
+       "en": "The plan is the government's follow-up to a knife attack at a middle school in Sejong on Nov. 30.",
+       "ko": "이번 방안은 11월 30일 세종의 한 중학교에서 일어난 흉기 사건에 따른 정부의 후속 대책이다."
+      },
+      {
+       "en": "Its core is to place at least one security professional in every school by 2030.",
+       "ko": "핵심은 2030년까지 모든 학교에 보안 전문인력을 1명 이상 배치하는 것이다."
+      },
+      {
+       "en": "These are personnel who can actually carry out guard and security work, such as school security officers, petition police officers and staff from private security firms.",
+       "ko": "학교보안관, 청원경찰, 민간 보안업체 인력 등 실제 경비·보안 업무를 할 수 있는 사람들이다."
+      }
+     ]
+    },
+    {
+     "en": "Control of outsiders will also be tightened. The government plans to amend the Elementary and Secondary Education Act to introduce an advance visit reservation system. The amendment will also make it mandatory to call the police if an outsider ignores access controls or an order to leave. Schools will install remote locking devices and intelligent CCTV at their entrances, along with emergency bells linked to the police. For offenders in relationship-based crimes such as stalking and sexual violence against students and staff, restraining orders or electronic monitoring devices will be actively applied from the early stage. A legal basis will also be created to notify victims and police of disciplinary results for public officials and school staff punished for stalking.",
+     "ko": "외부인 관리도 강화된다. 정부는 초·중등교육법을 고쳐 사전 방문 예약제를 도입할 예정이다. 외부인이 출입 통제나 퇴거 명령을 따르지 않으면 경찰 신고를 의무화하는 내용도 담는다. 학교 출입구에는 원격 잠금장치와 지능형 CCTV를 설치하고, 경찰과 연계된 비상벨도 단다. 학생·교직원 대상 스토킹·성폭력 같은 관계성 범죄 가해자에게는 초기부터 접근 금지나 전자장치 부착을 적극 적용한다. 스토킹으로 징계받은 공무원·교직원의 결과를 피해자와 경찰에 알리는 근거도 마련한다.",
+     "sents": [
+      {
+       "en": "Control of outsiders will also be tightened.",
+       "ko": "외부인 관리도 강화된다."
+      },
+      {
+       "en": "The government plans to amend the Elementary and Secondary Education Act to introduce an advance visit reservation system.",
+       "ko": "정부는 초·중등교육법을 고쳐 사전 방문 예약제를 도입할 예정이다."
+      },
+      {
+       "en": "The amendment will also make it mandatory to call the police if an outsider ignores access controls or an order to leave.",
+       "ko": "외부인이 출입 통제나 퇴거 명령을 따르지 않으면 경찰 신고를 의무화하는 내용도 담는다."
+      },
+      {
+       "en": "Schools will install remote locking devices and intelligent CCTV at their entrances, along with emergency bells linked to the police.",
+       "ko": "학교 출입구에는 원격 잠금장치와 지능형 CCTV를 설치하고, 경찰과 연계된 비상벨도 단다."
+      },
+      {
+       "en": "For offenders in relationship-based crimes such as stalking and sexual violence against students and staff, restraining orders or electronic monitoring devices will be actively applied from the early stage.",
+       "ko": "학생·교직원 대상 스토킹·성폭력 같은 관계성 범죄 가해자에게는 초기부터 접근 금지나 전자장치 부착을 적극 적용한다."
+      },
+      {
+       "en": "A legal basis will also be created to notify victims and police of disciplinary results for public officials and school staff punished for stalking.",
+       "ko": "스토킹으로 징계받은 공무원·교직원의 결과를 피해자와 경찰에 알리는 근거도 마련한다."
+      }
+     ]
+    },
+    {
+     "en": "Teachers' groups offered both a welcome and demands for improvement. The Korean Teachers and Education Workers Union said the 2030 target should be moved earlier and urged the government not to shift the necessary funding onto education offices and schools. The Korean Teachers' Union Federation said real implementation at schools matters more than announcing measures and demanded that the expansion of school facility opening be halted. The Korean Federation of Teachers' Associations criticized the failure to carry out past measures. It said the control rate linked to integrated control centers, included in a 2012 plan, is only 7.5 percent today.",
+     "ko": "교원단체들은 환영과 보완 요구를 함께 내놓았다. 전교조는 배치 목표 시점인 2030년을 앞당겨야 하고, 필요한 재정을 교육청과 학교에 떠넘기지 말라고 요구했다. 교사노동조합연맹은 대책 발표보다 현장에서의 실질적 이행이 중요하다며 학교시설 개방 확대를 중단하라고 주장했다. 한국교원단체총연합회는 과거 대책의 미이행을 비판했다. 2012년 대책에 포함된 통합관제센터 연계 관제율이 현재 7.5%에 그친다고 했다.",
+     "sents": [
+      {
+       "en": "Teachers' groups offered both a welcome and demands for improvement.",
+       "ko": "교원단체들은 환영과 보완 요구를 함께 내놓았다."
+      },
+      {
+       "en": "The Korean Teachers and Education Workers Union said the 2030 target should be moved earlier and urged the government not to shift the necessary funding onto education offices and schools.",
+       "ko": "전교조는 배치 목표 시점인 2030년을 앞당겨야 하고, 필요한 재정을 교육청과 학교에 떠넘기지 말라고 요구했다."
+      },
+      {
+       "en": "The Korean Teachers' Union Federation said real implementation at schools matters more than announcing measures and demanded that the expansion of school facility opening be halted.",
+       "ko": "교사노동조합연맹은 대책 발표보다 현장에서의 실질적 이행이 중요하다며 학교시설 개방 확대를 중단하라고 주장했다."
+      },
+      {
+       "en": "The Korean Federation of Teachers' Associations criticized the failure to carry out past measures.",
+       "ko": "한국교원단체총연합회는 과거 대책의 미이행을 비판했다."
+      },
+      {
+       "en": "It said the control rate linked to integrated control centers, included in a 2012 plan, is only 7.5 percent today.",
+       "ko": "2012년 대책에 포함된 통합관제센터 연계 관제율이 현재 7.5%에 그친다고 했다."
+      }
+     ]
+    },
+    {
+     "en": "The Ministry of Education will conduct a full survey of each school's security risk. The National Police Agency will also seek to give priority support in security personnel and equipment to high-risk schools. Local offices of education and police stations plan to exchange information on crime concerns regularly and as needed.",
+     "ko": "교육부는 학교별 보안 위험도를 전수조사한다. 경찰청은 고위험 학교에 보안 인력과 설비를 우선 지원하는 방안도 추진한다. 지역 교육(지원)청과 경찰서는 범죄 우려 정보를 정기·수시로 주고받을 계획이다.",
+     "sents": [
+      {
+       "en": "The Ministry of Education will conduct a full survey of each school's security risk.",
+       "ko": "교육부는 학교별 보안 위험도를 전수조사한다."
+      },
+      {
+       "en": "The National Police Agency will also seek to give priority support in security personnel and equipment to high-risk schools.",
+       "ko": "경찰청은 고위험 학교에 보안 인력과 설비를 우선 지원하는 방안도 추진한다."
+      },
+      {
+       "en": "Local offices of education and police stations plan to exchange information on crime concerns regularly and as needed.",
+       "ko": "지역 교육(지원)청과 경찰서는 범죄 우려 정보를 정기·수시로 주고받을 계획이다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "security professional",
+     "meaning": "보안 전문인력",
+     "level": 2
+    },
+    {
+     "text": "follow-up",
+     "meaning": "후속 (조치)",
+     "level": 2
+    },
+    {
+     "text": "knife attack",
+     "meaning": "흉기 사건",
+     "level": 2
+    },
+    {
+     "text": "school security officers",
+     "meaning": "학교보안관",
+     "level": 3
+    },
+    {
+     "text": "amend",
+     "meaning": "(법을) 고치다",
+     "level": 3
+    },
+    {
+     "text": "advance visit reservation",
+     "meaning": "사전 방문 예약",
+     "level": 2
+    },
+    {
+     "text": "mandatory",
+     "meaning": "의무적인",
+     "level": 3
+    },
+    {
+     "text": "access controls",
+     "meaning": "출입 통제",
+     "level": 3
+    },
+    {
+     "text": "order to leave",
+     "meaning": "퇴거 명령",
+     "level": 3
+    },
+    {
+     "text": "intelligent CCTV",
+     "meaning": "지능형 CCTV",
+     "level": 2
+    },
+    {
+     "text": "relationship-based crimes",
+     "meaning": "관계성 범죄",
+     "level": 4
+    },
+    {
+     "text": "stalking",
+     "meaning": "스토킹",
+     "level": 2
+    },
+    {
+     "text": "restraining orders",
+     "meaning": "접근 금지 명령",
+     "level": 4
+    },
+    {
+     "text": "electronic monitoring devices",
+     "meaning": "전자장치(전자발찌 등)",
+     "level": 4
+    },
+    {
+     "text": "disciplinary",
+     "meaning": "징계의",
+     "level": 3
+    },
+    {
+     "text": "implementation",
+     "meaning": "이행, 실행",
+     "level": 3
+    },
+    {
+     "text": "full survey",
+     "meaning": "전수조사",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "전교조, 학교 안전강화 방안에 \"전문보안인력 배치 앞당겨야\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261207117151530",
+     "publishedAt": "2026-12-07T16:23:22+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "2030년까지 모든 학교에 보안 전문인력 1명 이상…스토킹 가해자 학교 접근 차단 강화",
+     "url": "https://www.khan.co.kr/article/202612071558001/",
+     "publishedAt": "2026-12-07T15:58:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "\"학교마다 보안 전문 인력…스토킹 가해자 조기 차단\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881314",
+     "publishedAt": "2026-12-07T17:09:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "'교직원 스토킹범' 학교 접근금지…모든 학교에 '전문 경비인력' 배치한다",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881285",
+     "publishedAt": "2026-12-07T15:26:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-4",
+   "topic": "경제",
+   "title": "U.S. Stock Trading Extends to 23 Hours a Day as Korean Investors Gain Daytime Access on Regular Exchanges",
+   "titleKo": "미국 증시 하루 23시간 거래 시작, 한국 낮에도 정규 거래소에서 매매",
+   "summary": "Overnight trading has been added on exchanges such as Nasdaq, extending U.S. stock trading to 23 hours a day. Korean investors can now buy and sell U.S. shares during the daytime on regular exchanges rather than alternative trading venues.",
+   "why": "College students who invest in U.S. stocks or Nasdaq ETFs should know how trading hours, price gaps and year-end tax calculations may change.",
+   "paragraphs": [
+    {
+     "en": "According to Bloomberg, overnight trading began at 9 p.m. Eastern Time on the 6th on Nasdaq and NYSE Arca. On top of regular trading, premarket and after-hours sessions, a new overnight session now runs from 9 p.m. to 4 a.m. the next day. In Korea, it opened at 11 a.m. on the 7th. Until now, Korean investors trading during the daytime had to go through alternative trading venues, but they can now do so on regular exchanges too.",
+     "ko": "블룸버그통신에 따르면 6일 오후 9시(미국 동부시간) 나스닥과 NYSE 아카에서 야간거래가 시작됐다. 기존 정규 거래, 프리마켓, 시간 외 거래에 더해 오후 9시부터 다음 날 오전 4시까지 야간거래가 새로 생겼다. 한국 시간으로는 7일 오전 11시에 문을 열었다. 그동안 한국 투자자의 낮 시간 거래는 대체거래소를 거쳐야 했지만 이제 정규 거래소에서도 가능하다.",
+     "sents": [
+      {
+       "en": "According to Bloomberg, overnight trading began at 9 p.m. Eastern Time on the 6th on Nasdaq and NYSE Arca.",
+       "ko": "블룸버그통신에 따르면 6일 오후 9시(미국 동부시간) 나스닥과 NYSE 아카에서 야간거래가 시작됐다."
+      },
+      {
+       "en": "On top of regular trading, premarket and after-hours sessions, a new overnight session now runs from 9 p.m. to 4 a.m. the next day.",
+       "ko": "기존 정규 거래, 프리마켓, 시간 외 거래에 더해 오후 9시부터 다음 날 오전 4시까지 야간거래가 새로 생겼다."
+      },
+      {
+       "en": "In Korea, it opened at 11 a.m. on the 7th.",
+       "ko": "한국 시간으로는 7일 오전 11시에 문을 열었다."
+      },
+      {
+       "en": "Until now, Korean investors trading during the daytime had to go through alternative trading venues, but they can now do so on regular exchanges too.",
+       "ko": "그동안 한국 투자자의 낮 시간 거래는 대체거래소를 거쳐야 했지만 이제 정규 거래소에서도 가능하다."
+      }
+     ]
+    },
+    {
+     "en": "In the first hour and a half after the opening, Nvidia led in trading value at $464 million, or about 609.7 billion won. Micron and SanDisk followed, and trading was concentrated in AI-related tech stocks. Lynn Martin, president of NYSE Group, said the exchange is focused at first on market data delivery and the stability of its trading infrastructure. She expected trading volume to be light in the first few days.",
+     "ko": "개장 후 첫 1시간 30분 동안 거래대금이 가장 컸던 종목은 엔비디아로 4억 6400만 달러(약 6097억 원)였다. 마이크론, 샌디스크 등이 뒤를 이었고 AI 관련 기술주에 거래가 몰렸다. 린 마틴 NYSE그룹 회장은 초기에는 시장 정보 전달과 거래 인프라의 안정성에 주목하고 있다고 말했다. 그는 첫 며칠은 거래량이 많지 않을 것이라고 전망했다.",
+     "sents": [
+      {
+       "en": "In the first hour and a half after the opening, Nvidia led in trading value at $464 million, or about 609.7 billion won.",
+       "ko": "개장 후 첫 1시간 30분 동안 거래대금이 가장 컸던 종목은 엔비디아로 4억 6400만 달러(약 6097억 원)였다."
+      },
+      {
+       "en": "Micron and SanDisk followed, and trading was concentrated in AI-related tech stocks.",
+       "ko": "마이크론, 샌디스크 등이 뒤를 이었고 AI 관련 기술주에 거래가 몰렸다."
+      },
+      {
+       "en": "Lynn Martin, president of NYSE Group, said the exchange is focused at first on market data delivery and the stability of its trading infrastructure.",
+       "ko": "린 마틴 NYSE그룹 회장은 초기에는 시장 정보 전달과 거래 인프라의 안정성에 주목하고 있다고 말했다."
+      },
+      {
+       "en": "She expected trading volume to be light in the first few days.",
+       "ko": "그는 첫 며칠은 거래량이 많지 않을 것이라고 전망했다."
+      }
+     ]
+    },
+    {
+     "en": "According to the Korea Exchange, there are 333 domestic ETFs holding Nasdaq stocks, with net assets of about 132 trillion won, or 32.3 percent of all domestic ETFs. Brokerage analysts see a chance that some money will move to U.S.-listed ETFs, and say taxes, management fees and trading costs will be key variables in choosing ETFs. SBS, however, noted that the new daytime session accepts only limit orders and that bid-ask spreads can be wider than in regular trading hours.",
+     "ko": "한국거래소에 따르면 나스닥 종목을 담은 국내 ETF는 333개, 순자산 약 132조 원으로 국내 ETF 전체의 32.3%다. 증권가에서는 일부 자금이 미국 상장 ETF로 옮겨 갈 가능성이 있고, 세금·운용보수·거래비용이 ETF 선택의 핵심 변수가 될 것으로 본다. 다만 SBS는 새 낮 시간대 장은 지정가 주문만 받고, 호가 차이가 정규장보다 벌어질 수 있다는 점을 짚었다.",
+     "sents": [
+      {
+       "en": "According to the Korea Exchange, there are 333 domestic ETFs holding Nasdaq stocks, with net assets of about 132 trillion won, or 32.3 percent of all domestic ETFs.",
+       "ko": "한국거래소에 따르면 나스닥 종목을 담은 국내 ETF는 333개, 순자산 약 132조 원으로 국내 ETF 전체의 32.3%다."
+      },
+      {
+       "en": "Brokerage analysts see a chance that some money will move to U.S.-listed ETFs, and say taxes, management fees and trading costs will be key variables in choosing ETFs.",
+       "ko": "증권가에서는 일부 자금이 미국 상장 ETF로 옮겨 갈 가능성이 있고, 세금·운용보수·거래비용이 ETF 선택의 핵심 변수가 될 것으로 본다."
+      },
+      {
+       "en": "SBS, however, noted that the new daytime session accepts only limit orders and that bid-ask spreads can be wider than in regular trading hours.",
+       "ko": "다만 SBS는 새 낮 시간대 장은 지정가 주문만 받고, 호가 차이가 정규장보다 벌어질 수 있다는 점을 짚었다."
+      }
+     ]
+    },
+    {
+     "en": "SBS also passed on year-end tax-saving information. For overseas stocks, gains and losses on shares actually sold this year are added up, 2.5 million won is deducted, and 22 percent is paid as tax. Because tax is based on the settlement date, investors should check with their brokerages for the last sale date that settles within the year. It added that investment decisions are the investor's own responsibility, so details should be checked against individual circumstances.",
+     "ko": "SBS는 연말 절세 정보도 전했다. 해외주식은 올해 실제로 판 종목의 이익과 손실을 합친 뒤 250만 원을 공제하고 22%를 세금으로 낸다. 세금은 결제일 기준이라 연내 결제되는 마지막 매도일을 증권사에 확인해야 한다고 했다. 투자 판단은 본인 책임이니 개별 상황에 맞게 확인이 필요하다고 덧붙였다.",
+     "sents": [
+      {
+       "en": "SBS also passed on year-end tax-saving information.",
+       "ko": "SBS는 연말 절세 정보도 전했다."
+      },
+      {
+       "en": "For overseas stocks, gains and losses on shares actually sold this year are added up, 2.5 million won is deducted, and 22 percent is paid as tax.",
+       "ko": "해외주식은 올해 실제로 판 종목의 이익과 손실을 합친 뒤 250만 원을 공제하고 22%를 세금으로 낸다."
+      },
+      {
+       "en": "Because tax is based on the settlement date, investors should check with their brokerages for the last sale date that settles within the year.",
+       "ko": "세금은 결제일 기준이라 연내 결제되는 마지막 매도일을 증권사에 확인해야 한다고 했다."
+      },
+      {
+       "en": "It added that investment decisions are the investor's own responsibility, so details should be checked against individual circumstances.",
+       "ko": "투자 판단은 본인 책임이니 개별 상황에 맞게 확인이 필요하다고 덧붙였다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "overnight trading",
+     "meaning": "야간거래",
+     "level": 2
+    },
+    {
+     "text": "premarket",
+     "meaning": "프리마켓(정규장 개장 전 거래)",
+     "level": 3
+    },
+    {
+     "text": "after-hours",
+     "meaning": "시간 외(거래)",
+     "level": 3
+    },
+    {
+     "text": "alternative trading venues",
+     "meaning": "대체거래소",
+     "level": 4
+    },
+    {
+     "text": "regular exchanges",
+     "meaning": "정규 거래소",
+     "level": 3
+    },
+    {
+     "text": "trading value",
+     "meaning": "거래대금",
+     "level": 3
+    },
+    {
+     "text": "infrastructure",
+     "meaning": "(거래) 인프라, 기반 시설",
+     "level": 3
+    },
+    {
+     "text": "trading volume",
+     "meaning": "거래량",
+     "level": 2
+    },
+    {
+     "text": "net assets",
+     "meaning": "순자산",
+     "level": 4
+    },
+    {
+     "text": "brokerage",
+     "meaning": "증권사",
+     "level": 3
+    },
+    {
+     "text": "management fees",
+     "meaning": "운용보수",
+     "level": 3
+    },
+    {
+     "text": "limit orders",
+     "meaning": "지정가 주문",
+     "level": 4
+    },
+    {
+     "text": "bid-ask spreads",
+     "meaning": "호가 차이(매수·매도 호가의 간격)",
+     "level": 4
+    },
+    {
+     "text": "deducted",
+     "meaning": "공제된",
+     "level": 3
+    },
+    {
+     "text": "settlement date",
+     "meaning": "결제일",
+     "level": 4
+    },
+    {
+     "text": "settles",
+     "meaning": "(거래가) 결제되다",
+     "level": 4
+    }
+   ],
+   "sources": [
+    {
+     "name": "조선일보",
+     "title": "오늘부터 美 증시 23시간 거래… 서학개미 투자환경 어떻게 달라지나",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/07/HE4DIOLEMMZTIMBWHA3WEMRXG4/",
+     "publishedAt": "2026-12-07T16:40:34+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "나스닥 담은 국내 ETF 132조…'23시간 거래'에 투자 셈법 바뀐다",
+     "url": "https://www.hankyung.com/article/202612074414i",
+     "publishedAt": "2026-12-07T17:09:01+09:00"
+    },
+    {
+     "name": "한국경제",
+     "title": "美 주식 낮에도 산다…엔비디아 90분 만에 6100억 거래",
+     "url": "https://www.hankyung.com/article/2026120746127",
+     "publishedAt": "2026-12-07T16:34:56+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "[친절한 경제] 나스닥 '낮 거래' 정식 개장…연말 해외주식 절세 팁은?",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880116",
+     "publishedAt": "2026-12-07T09:39:00+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "미국 증시 야간거래 개막…엔비디아 등 기술주에 투자 몰렸다",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881364",
+     "publishedAt": "2026-12-07T15:59:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-5",
+   "topic": "국제",
+   "title": "Israeli Opposition Leader Eisenkot Completes New Government, Setting Up Confidence Vote Against Netanyahu",
+   "titleKo": "이스라엘 야권 아이젠코트, 새 정부 구성 마쳐 신임투표 앞둬",
+   "summary": "Gadi Eisenkot, head of Israel's opposition Yashar party, told the president on the 6th that he had finished forming a new government. If it passes a parliamentary confidence vote, it will end the rule of Benjamin Netanyahu, the country's longest-serving prime minister.",
+   "why": "A change of government in Israel could bring big shifts to Middle East affairs and international relations, so it is worth following for anyone who reads international news.",
+   "paragraphs": [
+    {
+     "en": "Gadi Eisenkot, head of the opposition Yashar party, told President Isaac Herzog on the 6th (local time) that he had succeeded in forming a new government. He reportedly finished three hours before the deadline for forming a coalition. If the government wins a parliamentary vote of confidence, the rule of Benjamin Netanyahu, the longest-serving prime minister in Israel's history, will come to an end.",
+     "ko": "이스라엘 야권 지도자인 가디 아이젠코트 야샤르당 대표가 6일(현지시간) 이츠하크 헤르초그 대통령에게 새 정부 구성에 성공했다고 알렸다. 연정 구성 마감 시한을 세 시간 남기고 마무리했다고 한다. 의회 신임투표를 통과하면 이스라엘 역사상 가장 오래 총리를 지낸 베냐민 네타냐후의 집권이 막을 내린다.",
+     "sents": [
+      {
+       "en": "Gadi Eisenkot, head of the opposition Yashar party, told President Isaac Herzog on the 6th (local time) that he had succeeded in forming a new government.",
+       "ko": "이스라엘 야권 지도자인 가디 아이젠코트 야샤르당 대표가 6일(현지시간) 이츠하크 헤르초그 대통령에게 새 정부 구성에 성공했다고 알렸다."
+      },
+      {
+       "en": "He reportedly finished three hours before the deadline for forming a coalition.",
+       "ko": "연정 구성 마감 시한을 세 시간 남기고 마무리했다고 한다."
+      },
+      {
+       "en": "If the government wins a parliamentary vote of confidence, the rule of Benjamin Netanyahu, the longest-serving prime minister in Israel's history, will come to an end.",
+       "ko": "의회 신임투표를 통과하면 이스라엘 역사상 가장 오래 총리를 지낸 베냐민 네타냐후의 집권이 막을 내린다."
+      }
+     ]
+    },
+    {
+     "en": "The new government will be a minority government built around 47 lawmakers from Eisenkot's camp. Yashar, Yesh Atid, the center-left Democrats and Yisrael Beytenu are joining the coalition. Talks with ultra-Orthodox parties continued until the last minute but ended without agreement, and Eisenkot said negotiations can go on until the vote. Arab parties will not join the coalition but are expected to vote in favor in the confidence vote.",
+     "ko": "새 정부는 아이젠코트 진영 의원 47명을 중심으로 꾸려지는 소수 정부다. 야샤르당, 예시 아티드당, 중도좌파 성향 민주당, 이스라엘 베이테누당이 연정에 참여한다. 초정통파 정당과는 막판까지 협상했지만 합의하지 못했고, 아이젠코트 대표는 표결 전까지 협상을 이어갈 수 있다고 밝혔다. 아랍계 정당들은 연정에는 들어가지 않지만 신임투표에서 찬성표를 던질 것으로 보인다.",
+     "sents": [
+      {
+       "en": "The new government will be a minority government built around 47 lawmakers from Eisenkot's camp.",
+       "ko": "새 정부는 아이젠코트 진영 의원 47명을 중심으로 꾸려지는 소수 정부다."
+      },
+      {
+       "en": "Yashar, Yesh Atid, the center-left Democrats and Yisrael Beytenu are joining the coalition.",
+       "ko": "야샤르당, 예시 아티드당, 중도좌파 성향 민주당, 이스라엘 베이테누당이 연정에 참여한다."
+      },
+      {
+       "en": "Talks with ultra-Orthodox parties continued until the last minute but ended without agreement, and Eisenkot said negotiations can go on until the vote.",
+       "ko": "초정통파 정당과는 막판까지 협상했지만 합의하지 못했고, 아이젠코트 대표는 표결 전까지 협상을 이어갈 수 있다고 밝혔다."
+      },
+      {
+       "en": "Arab parties will not join the coalition but are expected to vote in favor in the confidence vote.",
+       "ko": "아랍계 정당들은 연정에는 들어가지 않지만 신임투표에서 찬성표를 던질 것으로 보인다."
+      }
+     ]
+    },
+    {
+     "en": "Once the parliament speaker formally notifies the plenary session that the government is complete, a confidence vote must be held within seven days. The vote does not require a majority of 61 seats, and the government is approved if more of the lawmakers voting are in favor than against. Eisenkot is reported to want to hold the vote within a few days rather than using the full week.",
+     "ko": "의회 의장이 정부 구성 완료를 본회의에 공식 통지하면 7일 안에 신임투표를 해야 한다. 이 표결은 재적 과반인 61석이 필요하지 않고, 투표에 참여한 의원 중 찬성이 반대보다 많으면 승인된다. 아이젠코트 대표는 일주일을 다 채우지 않고 며칠 안에 표결하려는 뜻이 있는 것으로 전해졌다.",
+     "sents": [
+      {
+       "en": "Once the parliament speaker formally notifies the plenary session that the government is complete, a confidence vote must be held within seven days.",
+       "ko": "의회 의장이 정부 구성 완료를 본회의에 공식 통지하면 7일 안에 신임투표를 해야 한다."
+      },
+      {
+       "en": "The vote does not require a majority of 61 seats, and the government is approved if more of the lawmakers voting are in favor than against.",
+       "ko": "이 표결은 재적 과반인 61석이 필요하지 않고, 투표에 참여한 의원 중 찬성이 반대보다 많으면 승인된다."
+      },
+      {
+       "en": "Eisenkot is reported to want to hold the vote within a few days rather than using the full week.",
+       "ko": "아이젠코트 대표는 일주일을 다 채우지 않고 며칠 안에 표결하려는 뜻이 있는 것으로 전해졌다."
+      }
+     ]
+    },
+    {
+     "en": "Eisenkot said it is time to change the country's direction and that he will start by ending the current government's term. President Herzog said a broad and stable government representing as many groups as possible is needed. Prime Minister Netanyahu, for his part, wrote on X that his Likud party and the right-wing bloc would use every means to bring down the Eisenkot government. Likud will remain the largest opposition party with 27 seats even if the coalition is formed.",
+     "ko": "아이젠코트 대표는 지금이 국가의 방향을 바꿔야 할 때이며 현 정부의 임기를 끝내는 것부터 시작하겠다고 말했다. 헤르초그 대통령은 가능한 한 많은 집단을 대표하는 폭넓고 안정적인 정부가 필요하다고 했다. 반면 네타냐후 총리는 리쿠드당과 우파 연합이 아이젠코트 정부를 무너뜨리기 위해 모든 수단을 동원하겠다고 엑스에 썼다. 리쿠드당은 연정이 구성돼도 27석의 제1야당으로 남는다.",
+     "sents": [
+      {
+       "en": "Eisenkot said it is time to change the country's direction and that he will start by ending the current government's term.",
+       "ko": "아이젠코트 대표는 지금이 국가의 방향을 바꿔야 할 때이며 현 정부의 임기를 끝내는 것부터 시작하겠다고 말했다."
+      },
+      {
+       "en": "President Herzog said a broad and stable government representing as many groups as possible is needed.",
+       "ko": "헤르초그 대통령은 가능한 한 많은 집단을 대표하는 폭넓고 안정적인 정부가 필요하다고 했다."
+      },
+      {
+       "en": "Prime Minister Netanyahu, for his part, wrote on X that his Likud party and the right-wing bloc would use every means to bring down the Eisenkot government.",
+       "ko": "반면 네타냐후 총리는 리쿠드당과 우파 연합이 아이젠코트 정부를 무너뜨리기 위해 모든 수단을 동원하겠다고 엑스에 썼다."
+      },
+      {
+       "en": "Likud will remain the largest opposition party with 27 seats even if the coalition is formed.",
+       "ko": "리쿠드당은 연정이 구성돼도 27석의 제1야당으로 남는다."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "opposition",
+     "meaning": "야권, 야당",
+     "level": 2
+    },
+    {
+     "text": "coalition",
+     "meaning": "연정",
+     "level": 3
+    },
+    {
+     "text": "confidence vote",
+     "meaning": "신임투표",
+     "level": 4
+    },
+    {
+     "text": "deadline",
+     "meaning": "마감 시한",
+     "level": 2
+    },
+    {
+     "text": "longest-serving",
+     "meaning": "가장 오래 재임한",
+     "level": 3
+    },
+    {
+     "text": "come to an end",
+     "meaning": "막을 내리다",
+     "level": 2
+    },
+    {
+     "text": "minority government",
+     "meaning": "소수 정부",
+     "level": 4
+    },
+    {
+     "text": "ultra-Orthodox",
+     "meaning": "초정통파의",
+     "level": 3
+    },
+    {
+     "text": "negotiations",
+     "meaning": "협상",
+     "level": 2
+    },
+    {
+     "text": "plenary session",
+     "meaning": "본회의",
+     "level": 4
+    },
+    {
+     "text": "notifies",
+     "meaning": "통지하다",
+     "level": 3
+    },
+    {
+     "text": "majority",
+     "meaning": "과반",
+     "level": 3
+    },
+    {
+     "text": "approved",
+     "meaning": "승인된",
+     "level": 2
+    },
+    {
+     "text": "term",
+     "meaning": "임기",
+     "level": 2
+    },
+    {
+     "text": "bring down",
+     "meaning": "무너뜨리다",
+     "level": 3
+    },
+    {
+     "text": "right-wing bloc",
+     "meaning": "우파 연합",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "SBS",
+     "title": "아이젠코트 \"새 정부 구성 완료\"…네타냐후 실각 초읽기",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880870",
+     "publishedAt": "2026-12-07T12:21:00+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "승부수 던진 아이젠코트의 47석 소수정부···‘최장수 총리’ 네타냐후 시대 막내리나",
+     "url": "https://www.khan.co.kr/article/202612071620001/",
+     "publishedAt": "2026-12-07T16:20:00+09:00"
+    },
+    {
+     "name": "동아일보",
+     "title": "네타냐후 장기집권 종식 초읽기…이스라엘 야권, 연정 구성 성공",
+     "url": "https://www.donga.com/news/Inter/article/all/20261207/135155804/1",
+     "publishedAt": "2026-12-07T15:54:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-6",
+   "topic": "일자리",
+   "title": "Public Institution Hiring Exams Will Require Metal Detector Screening for All Applicants",
+   "titleKo": "공공기관 채용시험, 응시자 전원 금속탐지기 검사 받는다",
+   "summary": "A metal detector check is being introduced for public institution hiring exams to stop cheating with AI through devices such as smart glasses. The Ministry of Economy and Finance drew up guidelines that apply right away to exams already under way.",
+   "why": "For students preparing for public sector jobs, the entry procedure at exam sites is changing, and more safeguards are being added to keep competition fair.",
+   "paragraphs": [
+    {
+     "en": "The Ministry of Economy and Finance said on Dec. 7 that it has issued guidelines to stop cheating with AI and smart devices in public institution hiring exams. Every applicant will be screened with a metal detector, and the rule will take effect immediately for exams that are already under way. The measure will cover not only written tests but also other stages such as interviews, adapted to the characteristics of each.",
+     "ko": "재정경제부가 7일 공공기관 채용시험에서 AI와 스마트기기를 이용한 부정행위를 막기 위한 가이드라인을 마련했다고 밝혔어요. 응시자 전원이 금속탐지기 검사를 받으며, 현재 진행 중인 시험부터 바로 적용돼요. 이 조치는 필기시험뿐 아니라 면접 같은 다른 전형에도 각각의 특성에 맞게 적용돼요.",
+     "sents": [
+      {
+       "en": "The Ministry of Economy and Finance said on Dec. 7 that it has issued guidelines to stop cheating with AI and smart devices in public institution hiring exams.",
+       "ko": "재정경제부가 7일 공공기관 채용시험에서 AI와 스마트기기를 이용한 부정행위를 막기 위한 가이드라인을 마련했다고 밝혔어요."
+      },
+      {
+       "en": "Every applicant will be screened with a metal detector, and the rule will take effect immediately for exams that are already under way.",
+       "ko": "응시자 전원이 금속탐지기 검사를 받으며, 현재 진행 중인 시험부터 바로 적용돼요."
+      },
+      {
+       "en": "The measure will cover not only written tests but also other stages such as interviews, adapted to the characteristics of each.",
+       "ko": "이 조치는 필기시험뿐 아니라 면접 같은 다른 전형에도 각각의 특성에 맞게 적용돼요."
+      }
+     ]
+    },
+    {
+     "en": "On exam day, proctors will check phones, smartwatches, smart glasses and other electronic and communication devices in person and collect them. During the exam, a proctor in the hallway will use a radio-wave detector to check Wi-Fi and Bluetooth signals at random and keep a record of the results. After the exam, officials will analyze scores for signs of irregularities before finalizing successful candidates, and they will review answer sheets again in suspicious cases.",
+     "ko": "시험 당일에는 감독관이 휴대전화, 스마트워치, 스마트안경 같은 전자·통신기기를 직접 확인해 수거해요. 시험 중에는 복도 감독관이 전파탐지기로 와이파이와 블루투스 신호를 수시로 확인하고 기록해요. 시험이 끝난 뒤에는 합격자를 확정하기 전에 성적에 이상 징후가 있는지 분석하고, 의심스러운 경우 답안지를 다시 살펴봐요.",
+     "sents": [
+      {
+       "en": "On exam day, proctors will check phones, smartwatches, smart glasses and other electronic and communication devices in person and collect them.",
+       "ko": "시험 당일에는 감독관이 휴대전화, 스마트워치, 스마트안경 같은 전자·통신기기를 직접 확인해 수거해요."
+      },
+      {
+       "en": "During the exam, a proctor in the hallway will use a radio-wave detector to check Wi-Fi and Bluetooth signals at random and keep a record of the results.",
+       "ko": "시험 중에는 복도 감독관이 전파탐지기로 와이파이와 블루투스 신호를 수시로 확인하고 기록해요."
+      },
+      {
+       "en": "After the exam, officials will analyze scores for signs of irregularities before finalizing successful candidates, and they will review answer sheets again in suspicious cases.",
+       "ko": "시험이 끝난 뒤에는 합격자를 확정하기 전에 성적에 이상 징후가 있는지 분석하고, 의심스러운 경우 답안지를 다시 살펴봐요."
+      }
+     ]
+    },
+    {
+     "en": "Exam materials will be kept for at least three years, while answer sheets and documents on penalties for cheating will be kept permanently. The government plans to reflect its efforts and results in preventing cheating in the evaluations of public corporations, quasi-governmental agencies and their heads. It is also considering extending the typical five-year ban on applying for those caught cheating, as well as adding more staff to manage exams.",
+     "ko": "시험 자료는 3년 이상 보존하되 답안지와 부정행위 처분 관련 서류는 영구 보존해요. 정부는 부정행위 방지 노력과 성과를 공기업·준정부기관 평가와 기관장 평가에 반영할 예정이에요. 보통 5년인 부정행위자 응시 제한 기간을 늘리는 방안과 시험 관리 인력을 늘리는 방안도 검토하고 있어요.",
+     "sents": [
+      {
+       "en": "Exam materials will be kept for at least three years, while answer sheets and documents on penalties for cheating will be kept permanently.",
+       "ko": "시험 자료는 3년 이상 보존하되 답안지와 부정행위 처분 관련 서류는 영구 보존해요."
+      },
+      {
+       "en": "The government plans to reflect its efforts and results in preventing cheating in the evaluations of public corporations, quasi-governmental agencies and their heads.",
+       "ko": "정부는 부정행위 방지 노력과 성과를 공기업·준정부기관 평가와 기관장 평가에 반영할 예정이에요."
+      },
+      {
+       "en": "It is also considering extending the typical five-year ban on applying for those caught cheating, as well as adding more staff to manage exams.",
+       "ko": "보통 5년인 부정행위자 응시 제한 기간을 늘리는 방안과 시험 관리 인력을 늘리는 방안도 검토하고 있어요."
+      }
+     ]
+    },
+    {
+     "en": "The measure is based on discussions by a government-wide task force on exam fairness, launched on Nov. 24, and on common guidelines from the Ministry of Employment and Labor. A Ministry of Economy and Finance official said the government will continue policy support to create an environment where applicants who prepare earnestly are evaluated fairly.",
+     "ko": "이번 조치는 지난달 24일 출범한 범정부 국가시험 공정성 확보 태스크포스의 논의와 고용노동부의 공통 가이드라인을 바탕으로 만들어졌어요. 재경부 관계자는 성실하게 준비한 응시자가 공정하게 평가받는 환경을 만들기 위해 정책 지원을 이어가겠다고 밝혔어요.",
+     "sents": [
+      {
+       "en": "The measure is based on discussions by a government-wide task force on exam fairness, launched on Nov. 24, and on common guidelines from the Ministry of Employment and Labor.",
+       "ko": "이번 조치는 지난달 24일 출범한 범정부 국가시험 공정성 확보 태스크포스의 논의와 고용노동부의 공통 가이드라인을 바탕으로 만들어졌어요."
+      },
+      {
+       "en": "A Ministry of Economy and Finance official said the government will continue policy support to create an environment where applicants who prepare earnestly are evaluated fairly.",
+       "ko": "재경부 관계자는 성실하게 준비한 응시자가 공정하게 평가받는 환경을 만들기 위해 정책 지원을 이어가겠다고 밝혔어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "metal detector",
+     "meaning": "금속탐지기",
+     "level": 1
+    },
+    {
+     "text": "guidelines",
+     "meaning": "가이드라인, 지침",
+     "level": 2
+    },
+    {
+     "text": "cheating",
+     "meaning": "부정행위",
+     "level": 2
+    },
+    {
+     "text": "under way",
+     "meaning": "진행 중인",
+     "level": 2
+    },
+    {
+     "text": "proctors",
+     "meaning": "시험 감독관",
+     "level": 3
+    },
+    {
+     "text": "radio-wave detector",
+     "meaning": "전파탐지기",
+     "level": 3
+    },
+    {
+     "text": "at random",
+     "meaning": "수시로, 무작위로",
+     "level": 2
+    },
+    {
+     "text": "irregularities",
+     "meaning": "이상 징후, 부정",
+     "level": 3
+    },
+    {
+     "text": "finalizing",
+     "meaning": "확정하는",
+     "level": 3
+    },
+    {
+     "text": "answer sheets",
+     "meaning": "답안지",
+     "level": 1
+    },
+    {
+     "text": "penalties",
+     "meaning": "처분, 처벌",
+     "level": 3
+    },
+    {
+     "text": "permanently",
+     "meaning": "영구적으로",
+     "level": 2
+    },
+    {
+     "text": "public corporations",
+     "meaning": "공기업",
+     "level": 3
+    },
+    {
+     "text": "quasi-governmental agencies",
+     "meaning": "준정부기관",
+     "level": 4
+    },
+    {
+     "text": "task force",
+     "meaning": "태스크포스, 전담 조직",
+     "level": 2
+    },
+    {
+     "text": "earnestly",
+     "meaning": "성실하게",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "공공기관 'AI 커닝' 막는다…채용시험 응시자 전원 금속탐지",
+     "url": "https://www.yna.co.kr/view/AKR20261207128700002",
+     "publishedAt": "2026-12-07T17:00:00+09:00"
+    },
+    {
+     "name": "한겨레",
+     "title": "공공기관 시험장에 금속탐지기…‘AI 부정 방지’ 성과 기관장 평가에 반영",
+     "url": "https://www.hani.co.kr/arti/economy/economy_general/1290894.html"
+    },
+    {
+     "name": "경향신문",
+     "title": "공공기관 채용시험에 금속·전파탐지기 동원…AI 부정행위 막는다",
+     "url": "https://www.khan.co.kr/article/202612071704001/",
+     "publishedAt": "2026-12-07T17:04:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-7",
+   "topic": "스포츠",
+   "title": "Ulsan's Lee Dong-gyeong Wins K League 1 MVP for Second Straight Year",
+   "titleKo": "울산 이동경, K리그1 MVP 2년 연속 수상",
+   "summary": "Ulsan HD's Lee Dong-gyeong was named K League 1 Most Valuable Player at the K League 2026 Awards on Dec. 7. It is the first time a player from a non-champion team has won the MVP award two years in a row.",
+   "why": "The record came in pro soccer, a sport enjoyed by people your age, and it shows how steady play across a whole season gets rewarded.",
+   "paragraphs": [
+    {
+     "en": "Ulsan HD's Lee Dong-gyeong, 29, was named K League 1 MVP at the Hana Bank K League 2026 Awards, held on Dec. 7 at Grand Walkerhill Seoul in Gwangjin District, Seoul. He also won the award last year, and he is the first player from a non-champion team to take the MVP two years in a row.",
+     "ko": "프로축구 울산 HD의 이동경(29) 선수가 7일 서울 광진구 그랜드 워커힐 서울에서 열린 하나은행 K리그 2026 대상 시상식에서 K리그1 MVP로 선정됐어요. 지난해에 이어 2년 연속 수상이고, 비우승팀 선수가 MVP를 2년 연속 받은 것은 처음이에요.",
+     "sents": [
+      {
+       "en": "Ulsan HD's Lee Dong-gyeong, 29, was named K League 1 MVP at the Hana Bank K League 2026 Awards, held on Dec. 7 at Grand Walkerhill Seoul in Gwangjin District, Seoul.",
+       "ko": "프로축구 울산 HD의 이동경(29) 선수가 7일 서울 광진구 그랜드 워커힐 서울에서 열린 하나은행 K리그 2026 대상 시상식에서 K리그1 MVP로 선정됐어요."
+      },
+      {
+       "en": "He also won the award last year, and he is the first player from a non-champion team to take the MVP two years in a row.",
+       "ko": "지난해에 이어 2년 연속 수상이고, 비우승팀 선수가 MVP를 2년 연속 받은 것은 처음이에요."
+      }
+     ]
+    },
+    {
+     "en": "The MVP is decided by combining votes from club managers at 30 percent, team captains at 30 percent and the media at 40 percent, among three candidates picked by a nominating committee. Lee received 7 votes from managers, 6 from captains and 68 from the media, finishing first in all three groups with a combined 57.69 points. Kim Jin-su, captain of league champion FC Seoul, followed with 33.33 points, and Kim Dae-won of Gangwon FC had 8.98 points.",
+     "ko": "MVP는 후보선정위원회가 추린 3명을 두고 각 구단 감독 30%, 주장 30%, 미디어 40%의 투표를 합산해 정해요. 이동경은 감독 7표, 주장 6표, 미디어 68표로 세 부문 모두 1위를 했고 합산 57.69점을 얻었어요. 리그 우승팀 FC서울의 주장 김진수가 33.33점, 강원FC의 김대원이 8.98점으로 뒤를 이었어요.",
+     "sents": [
+      {
+       "en": "The MVP is decided by combining votes from club managers at 30 percent, team captains at 30 percent and the media at 40 percent, among three candidates picked by a nominating committee.",
+       "ko": "MVP는 후보선정위원회가 추린 3명을 두고 각 구단 감독 30%, 주장 30%, 미디어 40%의 투표를 합산해 정해요."
+      },
+      {
+       "en": "Lee received 7 votes from managers, 6 from captains and 68 from the media, finishing first in all three groups with a combined 57.69 points.",
+       "ko": "이동경은 감독 7표, 주장 6표, 미디어 68표로 세 부문 모두 1위를 했고 합산 57.69점을 얻었어요."
+      },
+      {
+       "en": "Kim Jin-su, captain of league champion FC Seoul, followed with 33.33 points, and Kim Dae-won of Gangwon FC had 8.98 points.",
+       "ko": "리그 우승팀 FC서울의 주장 김진수가 33.33점, 강원FC의 김대원이 8.98점으로 뒤를 이었어요."
+      }
+     ]
+    },
+    {
+     "en": "Lee recorded 13 goals and 13 assists in 37 games this season, becoming the first Korean player to reach double figures in both goals and assists in two straight seasons. He won the assists title for the first time in his career and led Ulsan to third place in the league. Adding the top assists award, a Best XI midfielder spot and the Adidas Points Award, he took home four honors in all.",
+     "ko": "이동경은 이번 시즌 37경기에서 13골 13도움을 기록해 한국 선수로는 처음으로 두 시즌 연속 10골-10도움을 달성했어요. 생애 첫 도움왕에 올랐고 울산을 리그 3위로 이끌었어요. 최다도움상, 베스트11 미드필더, 아디다스 포인트 대상까지 더해 4관왕이 됐어요.",
+     "sents": [
+      {
+       "en": "Lee recorded 13 goals and 13 assists in 37 games this season, becoming the first Korean player to reach double figures in both goals and assists in two straight seasons.",
+       "ko": "이동경은 이번 시즌 37경기에서 13골 13도움을 기록해 한국 선수로는 처음으로 두 시즌 연속 10골-10도움을 달성했어요."
+      },
+      {
+       "en": "He won the assists title for the first time in his career and led Ulsan to third place in the league.",
+       "ko": "생애 첫 도움왕에 올랐고 울산을 리그 3위로 이끌었어요."
+      },
+      {
+       "en": "Adding the top assists award, a Best XI midfielder spot and the Adidas Points Award, he took home four honors in all.",
+       "ko": "최다도움상, 베스트11 미드필더, 아디다스 포인트 대상까지 더해 4관왕이 됐어요."
+      }
+     ]
+    },
+    {
+     "en": "Ulsan has now produced the season MVP for five straight years and nine times overall, making it the club with the most MVPs. Head coach Kim Ki-dong won the Manager of the Year award.",
+     "ko": "울산에서는 5년 연속이자 통산 9번째 시즌 MVP가 나와, 울산은 가장 많은 MVP를 배출한 구단이 됐어요. 감독상은 김기동 감독이 받았어요.",
+     "sents": [
+      {
+       "en": "Ulsan has now produced the season MVP for five straight years and nine times overall, making it the club with the most MVPs.",
+       "ko": "울산에서는 5년 연속이자 통산 9번째 시즌 MVP가 나와, 울산은 가장 많은 MVP를 배출한 구단이 됐어요."
+      },
+      {
+       "en": "Head coach Kim Ki-dong won the Manager of the Year award.",
+       "ko": "감독상은 김기동 감독이 받았어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "MVP",
+     "meaning": "최우수선수(MVP)",
+     "level": 1
+    },
+    {
+     "text": "non-champion",
+     "meaning": "우승하지 못한",
+     "level": 2
+    },
+    {
+     "text": "nominating committee",
+     "meaning": "후보선정위원회",
+     "level": 3
+    },
+    {
+     "text": "combining",
+     "meaning": "합산하여",
+     "level": 2
+    },
+    {
+     "text": "club managers",
+     "meaning": "구단 감독",
+     "level": 1
+    },
+    {
+     "text": "captains",
+     "meaning": "주장",
+     "level": 1
+    },
+    {
+     "text": "media",
+     "meaning": "언론, 미디어",
+     "level": 1
+    },
+    {
+     "text": "double figures",
+     "meaning": "두 자릿수",
+     "level": 2
+    },
+    {
+     "text": "assists",
+     "meaning": "도움",
+     "level": 1
+    },
+    {
+     "text": "took home",
+     "meaning": "차지했다",
+     "level": 2
+    },
+    {
+     "text": "Best XI",
+     "meaning": "베스트11",
+     "level": 2
+    },
+    {
+     "text": "midfielder",
+     "meaning": "미드필더",
+     "level": 1
+    },
+    {
+     "text": "Manager of the Year",
+     "meaning": "감독상",
+     "level": 2
+    },
+    {
+     "text": "overall",
+     "meaning": "통산, 전체로",
+     "level": 2
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Munsu_20121110_204310_5.jpg/1280px-Munsu_20121110_204310_5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Munsu_20121110_204310_5.jpg",
+    "author": "Darksy07",
+    "license": "CC BY-SA 3.0"
+   },
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "이동경, 비우승팀선수 최초 2년 연속 K리그1 MVP…감독상 김기동",
+     "url": "https://www.yna.co.kr/view/AKR20261207109500007",
+     "publishedAt": "2026-12-07T16:44:51+09:00"
+    },
+    {
+     "name": "한겨레",
+     "title": "2026 K리그 별 중의 별은 울산 이동경…“한 번도 받기 힘든 상 2년 연속 기뻐”",
+     "url": "https://www.hani.co.kr/arti/sports/soccer/1290904.html"
+    },
+    {
+     "name": "한국경제",
+     "title": "[속보] 울산 이동경, K리그1 MVP…2년 연속 수상",
+     "url": "https://www.hankyung.com/article/2026120746807",
+     "publishedAt": "2026-12-07T16:46:15+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-8",
+   "topic": "경제",
+   "title": "Share of Rising-Price Apartment Deals in Seoul Falls Below Half for First Time in Six Months",
+   "titleKo": "서울 아파트 상승 거래 비중, 6개월 만에 절반 아래로",
+   "summary": "In November, the share of Seoul apartment sales that fetched more than the previous deal fell to 48.9 percent. It was the fifth straight monthly decline, and the three Gangnam districts had more falling-price deals than rising ones.",
+   "why": "Housing trends affect students too, through monthly rent, living costs and future plans to buy a home, so the shift in market mood is worth knowing.",
+   "paragraphs": [
+    {
+     "en": "Real estate platform Zigbang said on Dec. 7 that it had analyzed actual transaction price data from the Ministry of Land, Infrastructure and Transport. Of the Seoul apartment sales in November that could be compared with a previous deal, 48.9 percent were rising-price deals. That was down 3.0 percentage points from 51.9 percent in October, and the first time in six months, since May, that the share of rising deals fell below 50 percent.",
+     "ko": "부동산 플랫폼 직방이 국토교통부 실거래가를 분석한 결과를 7일 밝혔어요. 11월 서울 아파트 매매 중 직전 거래와 비교할 수 있는 거래의 48.9%가 상승 거래였어요. 10월의 51.9%보다 3.0%포인트 낮아졌고, 상승 거래 비중이 50%를 밑돈 것은 5월 이후 6개월 만이에요.",
+     "sents": [
+      {
+       "en": "Real estate platform Zigbang said on Dec. 7 that it had analyzed actual transaction price data from the Ministry of Land, Infrastructure and Transport.",
+       "ko": "부동산 플랫폼 직방이 국토교통부 실거래가를 분석한 결과를 7일 밝혔어요."
+      },
+      {
+       "en": "Of the Seoul apartment sales in November that could be compared with a previous deal, 48.9 percent were rising-price deals.",
+       "ko": "11월 서울 아파트 매매 중 직전 거래와 비교할 수 있는 거래의 48.9%가 상승 거래였어요."
+      },
+      {
+       "en": "That was down 3.0 percentage points from 51.9 percent in October, and the first time in six months, since May, that the share of rising deals fell below 50 percent.",
+       "ko": "10월의 51.9%보다 3.0%포인트 낮아졌고, 상승 거래 비중이 50%를 밑돈 것은 5월 이후 6개월 만이에요."
+      }
+     ]
+    },
+    {
+     "en": "Zigbang classified a sale as a rising deal if it was at least 1 percent higher than the previous sale in the same complex and floor area. A sale at least 1 percent lower than the previous one counted as a falling deal. In the three Gangnam districts, the share of rising deals fell for four straight months, from 55.7 percent in July to 38.0 percent in November, and falling deals have outnumbered rising ones since October.",
+     "ko": "직방은 같은 단지, 같은 전용면적의 직전 거래보다 1% 이상 비싸면 상승 거래로 나눴어요. 1% 이상 싸면 하락 거래로 봤어요. 강남 3구는 상승 거래 비중이 7월 55.7%에서 11월 38.0%로 넉 달 연속 낮아졌고, 10월부터는 하락 거래가 더 많았어요.",
+     "sents": [
+      {
+       "en": "Zigbang classified a sale as a rising deal if it was at least 1 percent higher than the previous sale in the same complex and floor area.",
+       "ko": "직방은 같은 단지, 같은 전용면적의 직전 거래보다 1% 이상 비싸면 상승 거래로 나눴어요."
+      },
+      {
+       "en": "A sale at least 1 percent lower than the previous one counted as a falling deal.",
+       "ko": "1% 이상 싸면 하락 거래로 봤어요."
+      },
+      {
+       "en": "In the three Gangnam districts, the share of rising deals fell for four straight months, from 55.7 percent in July to 38.0 percent in November, and falling deals have outnumbered rising ones since October.",
+       "ko": "강남 3구는 상승 거래 비중이 7월 55.7%에서 11월 38.0%로 넉 달 연속 낮아졌고, 10월부터는 하락 거래가 더 많았어요."
+      }
+     ]
+    },
+    {
+     "en": "In the six districts of the Han River belt, including Mapo, Yongsan, Seongdong, Gwangjin, Dongjak and Gangdong, the share dropped 12.4 percentage points, from 60.2 percent in July to 47.8 percent in November. The share in Nowon, Dobong and Gangbuk districts also fell 6.1 percentage points in a month to 47.7 percent in November. By contrast, Yeongdeungpo, Yangcheon and Gangseo districts held in the 50 percent range at 53.1 percent, as did Geumcheon, Gwanak and Guro at 52.2 percent.",
+     "ko": "마포·용산·성동·광진·동작·강동 등 한강벨트 6개 구는 상승 거래 비중이 7월 60.2%에서 11월 47.8%로 12.4%포인트 떨어졌어요. 노원·도봉·강북구도 11월에 47.7%로 한 달 새 6.1%포인트 낮아졌어요. 반면 영등포·양천·강서구는 53.1%, 금천·관악·구로구는 52.2%로 50%대를 유지했어요.",
+     "sents": [
+      {
+       "en": "In the six districts of the Han River belt, including Mapo, Yongsan, Seongdong, Gwangjin, Dongjak and Gangdong, the share dropped 12.4 percentage points, from 60.2 percent in July to 47.8 percent in November.",
+       "ko": "마포·용산·성동·광진·동작·강동 등 한강벨트 6개 구는 상승 거래 비중이 7월 60.2%에서 11월 47.8%로 12.4%포인트 떨어졌어요."
+      },
+      {
+       "en": "The share in Nowon, Dobong and Gangbuk districts also fell 6.1 percentage points in a month to 47.7 percent in November.",
+       "ko": "노원·도봉·강북구도 11월에 47.7%로 한 달 새 6.1%포인트 낮아졌어요."
+      },
+      {
+       "en": "By contrast, Yeongdeungpo, Yangcheon and Gangseo districts held in the 50 percent range at 53.1 percent, as did Geumcheon, Gwanak and Guro at 52.2 percent.",
+       "ko": "반면 영등포·양천·강서구는 53.1%, 금천·관악·구로구는 52.2%로 50%대를 유지했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "Real estate",
+     "meaning": "부동산",
+     "level": 1
+    },
+    {
+     "text": "transaction price",
+     "meaning": "실거래가, 거래 가격",
+     "level": 3
+    },
+    {
+     "text": "percentage points",
+     "meaning": "퍼센트포인트",
+     "level": 2
+    },
+    {
+     "text": "rising-price",
+     "meaning": "가격이 오른",
+     "level": 2
+    },
+    {
+     "text": "classified",
+     "meaning": "분류했다",
+     "level": 2
+    },
+    {
+     "text": "complex",
+     "meaning": "(아파트) 단지",
+     "level": 2
+    },
+    {
+     "text": "floor area",
+     "meaning": "전용면적",
+     "level": 3
+    },
+    {
+     "text": "falling deal",
+     "meaning": "하락 거래",
+     "level": 3
+    },
+    {
+     "text": "outnumbered",
+     "meaning": "수가 더 많았다",
+     "level": 3
+    },
+    {
+     "text": "Han River belt",
+     "meaning": "한강벨트",
+     "level": 2
+    },
+    {
+     "text": "By contrast",
+     "meaning": "반면",
+     "level": 2
+    },
+    {
+     "text": "held in",
+     "meaning": "(수준을) 유지했다",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "SBS",
+     "title": "11월 서울 아파트 매매 상승거래 비중 6개월 만에 절반 아래로",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880796",
+     "publishedAt": "2026-12-07T11:28:00+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "서울 아파트 상승거래 5개월째 감소",
+     "url": "https://www.mk.co.kr/news/realestate/12227963",
+     "publishedAt": "2026-12-07T16:48:17+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-9",
+   "topic": "경제",
+   "title": "Trade Chief Says 25% U.S. Tariff Is Not Yet Cause for Concern, Comments Due by Jan. 5",
+   "titleKo": "통상본부장 \"미국 25% 관세 우려할 단계 아니다\"…1월 5일까지 의견서 제출",
+   "summary": "Trade negotiations chief Park Jung-seong said the key point is that the 15 percent tariff deal holds, responding to worries that a U.S. Section 301 probe could raise tariffs to 25 percent. The government will submit comments to the United States by Jan. 5 next year and plans to visit in person around the turn of the year.",
+   "why": "Tariffs can affect the business environment of exporters, so the news is worth watching for students who hope to work for export-driven companies.",
+   "paragraphs": [
+    {
+     "en": "Park Jung-seong, head of trade negotiations at the Ministry of Industry and Trade, said at a briefing at the Government Complex Sejong on Dec. 7 that a possible 25 percent U.S. tariff is not a major worry. He said the United States has been sending the message that it will honor the Korea-U.S. tariff deal, and that Korea is asking Washington to keep its side just as Seoul keeps its own.",
+     "ko": "박정성 산업통상부 통상교섭본부장이 7일 정부세종청사 간담회에서 미국이 한국에 25% 관세를 적용할 가능성에 대해 크게 걱정할 일은 아니라는 입장을 밝혔어요. 그는 미국이 한미 관세 합의를 지키겠다는 메시지를 내고 있고, 한국도 합의를 지키는 만큼 미국도 지키라고 요구하고 있다고 설명했어요.",
+     "sents": [
+      {
+       "en": "Park Jung-seong, head of trade negotiations at the Ministry of Industry and Trade, said at a briefing at the Government Complex Sejong on Dec. 7 that a possible 25 percent U.S. tariff is not a major worry.",
+       "ko": "박정성 산업통상부 통상교섭본부장이 7일 정부세종청사 간담회에서 미국이 한국에 25% 관세를 적용할 가능성에 대해 크게 걱정할 일은 아니라는 입장을 밝혔어요."
+      },
+      {
+       "en": "He said the United States has been sending the message that it will honor the Korea-U.S. tariff deal, and that Korea is asking Washington to keep its side just as Seoul keeps its own.",
+       "ko": "그는 미국이 한미 관세 합의를 지키겠다는 메시지를 내고 있고, 한국도 합의를 지키는 만큼 미국도 지키라고 요구하고 있다고 설명했어요."
+      }
+     ]
+    },
+    {
+     "en": "The background is an announcement by the Office of the U.S. Trade Representative (USTR). On Nov. 25, the USTR released the results of a Trade Act Section 301 investigation into overproduction in 14 economies, including Korea, Japan and the European Union. It said the tariff ceiling would stay at 15 percent as previously agreed. It added that it could raise the tariff rate to 25 percent if follow-up talks or the implementation of the deal run into problems. On Dec. 4, President Donald Trump also said that those who want to sell goods in the United States without building factories there will pay very high tariffs.",
+     "ko": "배경에는 미국 무역대표부(USTR)의 발표가 있어요. USTR은 지난달 25일 한국, 일본, 유럽연합 등 14개 경제권을 대상으로 한 과잉생산 관련 무역법 301조 조사 결과를 내놓았어요. 관세 상한은 기존 합의대로 15%로 두겠다고 했어요. 다만 후속 협의나 합의 이행에 차질이 생기면 관세율을 25%까지 올릴 수 있다는 점도 함께 밝혔어요. 트럼프 대통령은 지난 4일 미국에 공장을 짓지 않고 물건을 팔려는 경우 매우 높은 관세를 내게 될 것이라고도 말했어요.",
+     "sents": [
+      {
+       "en": "The background is an announcement by the Office of the U.S. Trade Representative (USTR).",
+       "ko": "배경에는 미국 무역대표부(USTR)의 발표가 있어요."
+      },
+      {
+       "en": "On Nov. 25, the USTR released the results of a Trade Act Section 301 investigation into overproduction in 14 economies, including Korea, Japan and the European Union.",
+       "ko": "USTR은 지난달 25일 한국, 일본, 유럽연합 등 14개 경제권을 대상으로 한 과잉생산 관련 무역법 301조 조사 결과를 내놓았어요."
+      },
+      {
+       "en": "It said the tariff ceiling would stay at 15 percent as previously agreed.",
+       "ko": "관세 상한은 기존 합의대로 15%로 두겠다고 했어요."
+      },
+      {
+       "en": "It added that it could raise the tariff rate to 25 percent if follow-up talks or the implementation of the deal run into problems.",
+       "ko": "다만 후속 협의나 합의 이행에 차질이 생기면 관세율을 25%까지 올릴 수 있다는 점도 함께 밝혔어요."
+      },
+      {
+       "en": "On Dec. 4, President Donald Trump also said that those who want to sell goods in the United States without building factories there will pay very high tariffs.",
+       "ko": "트럼프 대통령은 지난 4일 미국에 공장을 짓지 않고 물건을 팔려는 경우 매우 높은 관세를 내게 될 것이라고도 말했어요."
+      }
+     ]
+    },
+    {
+     "en": "Park said the pledge to apply the 15 percent rate is the key point, and that prior communication on it with the USTR took place as recently as the day before. He added that the policies listed in the USTR investigation are wide-ranging, from fostering heavy and chemical industries to advanced industry infrastructure, labor and pensions. Korea opposes unilateral rule-making and enforcement aimed at resolving the overproduction problem, he said. On U.S. demands for more investment by semiconductor companies, he stated the principled position that firms should be given room for their own strategic judgment.",
+     "ko": "박 본부장은 15%를 적용하겠다는 약속이 핵심이고, 이에 관한 사전 소통이 바로 전날까지 USTR과 이뤄졌다고 말했어요. 한편 USTR 조사에 나열된 정책이 중화학공업 육성부터 첨단산업 인프라, 노동, 연금까지 넓다고 했어요. 과잉생산 문제를 풀겠다는 일방적인 규범화와 집행에는 반대한다고 했어요. 반도체 기업에 대한 미국의 투자 확대 요구에는 기업의 전략적 판단 여지를 줘야 한다는 원칙적인 입장을 밝혔어요.",
+     "sents": [
+      {
+       "en": "Park said the pledge to apply the 15 percent rate is the key point, and that prior communication on it with the USTR took place as recently as the day before.",
+       "ko": "박 본부장은 15%를 적용하겠다는 약속이 핵심이고, 이에 관한 사전 소통이 바로 전날까지 USTR과 이뤄졌다고 말했어요."
+      },
+      {
+       "en": "He added that the policies listed in the USTR investigation are wide-ranging, from fostering heavy and chemical industries to advanced industry infrastructure, labor and pensions.",
+       "ko": "한편 USTR 조사에 나열된 정책이 중화학공업 육성부터 첨단산업 인프라, 노동, 연금까지 넓다고 했어요."
+      },
+      {
+       "en": "Korea opposes unilateral rule-making and enforcement aimed at resolving the overproduction problem, he said.",
+       "ko": "과잉생산 문제를 풀겠다는 일방적인 규범화와 집행에는 반대한다고 했어요."
+      },
+      {
+       "en": "On U.S. demands for more investment by semiconductor companies, he stated the principled position that firms should be given room for their own strategic judgment.",
+       "ko": "반도체 기업에 대한 미국의 투자 확대 요구에는 기업의 전략적 판단 여지를 줘야 한다는 원칙적인 입장을 밝혔어요."
+      }
+     ]
+    },
+    {
+     "en": "The government will submit comments on the overproduction investigation by Jan. 5 next year and plans to discuss digital discrimination issues at the same time. Because it will be hard to hold the Korea-U.S. Joint Committee within the year, Park plans to visit the United States himself around the end of the year or early next year to make Korea's case.",
+     "ko": "정부는 내년 1월 5일까지 과잉생산 조사 관련 의견서를 내고, 디지털 차별 문제도 함께 협의할 계획이에요. 한미공동위원회는 연내 열리기 어려워서, 박 본부장이 연말이나 연초에 직접 미국을 방문해 설득에 나설 예정이에요.",
+     "sents": [
+      {
+       "en": "The government will submit comments on the overproduction investigation by Jan. 5 next year and plans to discuss digital discrimination issues at the same time.",
+       "ko": "정부는 내년 1월 5일까지 과잉생산 조사 관련 의견서를 내고, 디지털 차별 문제도 함께 협의할 계획이에요."
+      },
+      {
+       "en": "Because it will be hard to hold the Korea-U.S. Joint Committee within the year, Park plans to visit the United States himself around the end of the year or early next year to make Korea's case.",
+       "ko": "한미공동위원회는 연내 열리기 어려워서, 박 본부장이 연말이나 연초에 직접 미국을 방문해 설득에 나설 예정이에요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "tariff",
+     "meaning": "관세",
+     "level": 2
+    },
+    {
+     "text": "honor",
+     "meaning": "(약속을) 지키다",
+     "level": 2
+    },
+    {
+     "text": "Office of the U.S. Trade Representative",
+     "meaning": "미국 무역대표부",
+     "level": 3
+    },
+    {
+     "text": "Section 301",
+     "meaning": "(미국) 무역법 301조",
+     "level": 4
+    },
+    {
+     "text": "overproduction",
+     "meaning": "과잉생산",
+     "level": 3
+    },
+    {
+     "text": "ceiling",
+     "meaning": "상한",
+     "level": 3
+    },
+    {
+     "text": "follow-up talks",
+     "meaning": "후속 협의",
+     "level": 2
+    },
+    {
+     "text": "implementation",
+     "meaning": "이행, 실행",
+     "level": 3
+    },
+    {
+     "text": "wide-ranging",
+     "meaning": "범위가 넓은",
+     "level": 3
+    },
+    {
+     "text": "heavy and chemical industries",
+     "meaning": "중화학공업",
+     "level": 3
+    },
+    {
+     "text": "unilateral",
+     "meaning": "일방적인",
+     "level": 4
+    },
+    {
+     "text": "semiconductor",
+     "meaning": "반도체",
+     "level": 2
+    },
+    {
+     "text": "strategic judgment",
+     "meaning": "전략적 판단",
+     "level": 3
+    },
+    {
+     "text": "digital discrimination",
+     "meaning": "디지털 차별",
+     "level": 3
+    },
+    {
+     "text": "comments",
+     "meaning": "의견서",
+     "level": 2
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Government_Complex_Sejong_%28N%29.jpg/1280px-Government_Complex_Sejong_%28N%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_(N).jpg",
+    "author": "Minseong Kim",
+    "license": "CC BY-SA 4.0"
+   },
+   "sources": [
+    {
+     "name": "경향신문",
+     "title": "박정성 통상교섭본부장 “미국 관세 25% 압박, 크게 염려할 부분 아니다”",
+     "url": "https://www.khan.co.kr/article/202612071637001/",
+     "publishedAt": "2026-12-07T16:37:00+09:00"
+    },
+    {
+     "name": "동아일보",
+     "title": "박정성 “美, 관세 합의 지킬 것…25% 적용 우려할 필요없어”",
+     "url": "https://www.donga.com/news/Economy/article/all/20261207/135156431/1",
+     "publishedAt": "2026-12-07T17:12:00+09:00"
+    },
+    {
+     "name": "조선일보",
+     "title": "통상본부장 “美 25% 관세 가능성 크게 우려 안 해”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/07/NX6ERNHRYNHTPIQOLSTUSSJ6MI/",
+     "publishedAt": "2026-12-07T16:18:15+09:00"
+    },
+    {
+     "name": "전자신문",
+     "title": "한미공동위 연내 무산…박정성, 美 직접 찾아 301조·디지털 대응",
+     "url": "https://www.etnews.com/20261207000336",
+     "publishedAt": "2026-12-07T16:00:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-10",
+   "topic": "사회",
+   "title": "Jeju Reaches 24.6 Degrees on 'Major Snow' Solar Term, Second-Highest December High as Warmth Hits East Asia",
+   "titleKo": "절기상 대설에 제주 24.6도, 12월 기온 역대 2위…동아시아도 이상고온",
+   "summary": "The daytime high on Jeju Island reached 24.6 degrees Celsius on the 7th, the second-highest December reading on record, even though the date marks the solar term of heavy snow. Unusually mild weather is also continuing in Japan, China, Canada and elsewhere, partly because of El Nino.",
+   "why": "Big shifts in winter weather can affect everyday matters such as what to wear and how to look after your health, so it helps to understand climate trends.",
+   "paragraphs": [
+    {
+     "en": "The daytime high at the Jeju weather station reached 24.6 degrees Celsius as of 5 p.m. on the 7th. That was the second-highest December reading since records began in 1923, behind the 25.2 degrees logged on the 5th. Other stations also topped 20 degrees, including 21.7 at Seongsan, 21.2 at Seogwipo and 20.4 at Gosan. The previous day's lowest temperature also ranked first on record for December, at 17.5 degrees in Jeju and 18.3 in Seogwipo, among other places.",
+     "ko": "7일 오후 5시 기준 제주 지점의 낮 최고기온은 24.6도에 이르렀어요. 이는 1923년 관측 이래 12월 기록으로 역대 2위이며, 5일의 25.2도에 이어서예요. 성산 21.7도, 서귀포 21.2도, 고산 20.4도 등 다른 지점도 20도를 넘었어요. 전날 일 최저기온도 제주 17.5도, 서귀포 18.3도 등으로 12월 중 역대 1위를 기록했어요.",
+     "sents": [
+      {
+       "en": "The daytime high at the Jeju weather station reached 24.6 degrees Celsius as of 5 p.m. on the 7th.",
+       "ko": "7일 오후 5시 기준 제주 지점의 낮 최고기온은 24.6도에 이르렀어요."
+      },
+      {
+       "en": "That was the second-highest December reading since records began in 1923, behind the 25.2 degrees logged on the 5th.",
+       "ko": "이는 1923년 관측 이래 12월 기록으로 역대 2위이며, 5일의 25.2도에 이어서예요."
+      },
+      {
+       "en": "Other stations also topped 20 degrees, including 21.7 at Seongsan, 21.2 at Seogwipo and 20.4 at Gosan.",
+       "ko": "성산 21.7도, 서귀포 21.2도, 고산 20.4도 등 다른 지점도 20도를 넘었어요."
+      },
+      {
+       "en": "The previous day's lowest temperature also ranked first on record for December, at 17.5 degrees in Jeju and 18.3 in Seogwipo, among other places.",
+       "ko": "전날 일 최저기온도 제주 17.5도, 서귀포 18.3도 등으로 12월 중 역대 1위를 기록했어요."
+      }
+     ]
+    },
+    {
+     "en": "The Korea Meteorological Administration forecast that temperatures on Jeju will stay above normal for the time being, when normal lows are 4 to 7 degrees and highs are 12 to 14. On the 8th, morning lows are expected at 14 to 17 degrees and daytime highs at 15 to 21 degrees. Occasional rain is also expected, with about 5 to 20 millimeters forecast for the 9th.",
+     "ko": "기상청은 당분간 제주 기온이 평년(최저 4~7도, 최고 12~14도)보다 높겠다고 예보했어요. 8일에는 아침 최저 14~17도, 낮 최고 15~21도로 예상돼요. 비도 가끔 내리겠고, 9일에는 5~20mm가량이 예상돼요.",
+     "sents": [
+      {
+       "en": "The Korea Meteorological Administration forecast that temperatures on Jeju will stay above normal for the time being, when normal lows are 4 to 7 degrees and highs are 12 to 14.",
+       "ko": "기상청은 당분간 제주 기온이 평년(최저 4~7도, 최고 12~14도)보다 높겠다고 예보했어요."
+      },
+      {
+       "en": "On the 8th, morning lows are expected at 14 to 17 degrees and daytime highs at 15 to 21 degrees.",
+       "ko": "8일에는 아침 최저 14~17도, 낮 최고 15~21도로 예상돼요."
+      },
+      {
+       "en": "Occasional rain is also expected, with about 5 to 20 millimeters forecast for the 9th.",
+       "ko": "비도 가끔 내리겠고, 9일에는 5~20mm가량이 예상돼요."
+      }
+     ]
+    },
+    {
+     "en": "The unusual warmth was not limited to South Korea. In Okinawa, Japan, the Naha Marathon was halted partway through for the first time in its 40th running, as daytime temperatures reached 27.7 degrees. Record rainfall for December in northern Kyushu led to the cancellation of the Fukuoka International Marathon. In downtown Shanghai, China, the temperature hit 26.7 degrees on the 6th, topping the December record of 24.1 degrees set in 1921.",
+     "ko": "이런 현상은 한국에만 나타난 게 아니에요. 일본 오키나와 나하 마라톤은 낮 기온 27.7도의 더위로 40회째를 맞은 대회에서 처음으로 도중에 중단됐어요. 규슈 북부에는 12월로는 기록적인 폭우가 내려 후쿠오카 국제 마라톤이 취소됐어요. 중국 상하이 도심은 6일 26.7도로 1921년의 12월 최고 기록 24.1도를 넘어섰어요.",
+     "sents": [
+      {
+       "en": "The unusual warmth was not limited to South Korea.",
+       "ko": "이런 현상은 한국에만 나타난 게 아니에요."
+      },
+      {
+       "en": "In Okinawa, Japan, the Naha Marathon was halted partway through for the first time in its 40th running, as daytime temperatures reached 27.7 degrees.",
+       "ko": "일본 오키나와 나하 마라톤은 낮 기온 27.7도의 더위로 40회째를 맞은 대회에서 처음으로 도중에 중단됐어요."
+      },
+      {
+       "en": "Record rainfall for December in northern Kyushu led to the cancellation of the Fukuoka International Marathon.",
+       "ko": "규슈 북부에는 12월로는 기록적인 폭우가 내려 후쿠오카 국제 마라톤이 취소됐어요."
+      },
+      {
+       "en": "In downtown Shanghai, China, the temperature hit 26.7 degrees on the 6th, topping the December record of 24.1 degrees set in 1921.",
+       "ko": "중국 상하이 도심은 6일 26.7도로 1921년의 12월 최고 기록 24.1도를 넘어섰어요."
+      }
+     ]
+    },
+    {
+     "en": "The Kyunghyang Shinmun reported that no snow was observed in Toronto or Ottawa in Canada last month. It said unusually high temperatures also appeared in Britain, the United States, Hong Kong and Taiwan. The World Meteorological Organization said on the 3rd that a very strong El Nino is expected to continue from this month through February next year. It explained that, because of El Nino, abnormal weather such as heat, heavy rain or drought can appear depending on the region.",
+     "ko": "경향신문은 캐나다 토론토와 오타와에서 지난달 눈이 한 번도 관측되지 않았다고 전했어요. 영국과 미국, 홍콩, 대만에서도 이례적인 고온이 나타났다고 했어요. 세계기상기구(WMO)는 지난 3일 이달부터 내년 2월까지 매우 강한 엘니뇨가 이어질 것으로 전망했어요. 엘니뇨 때문에 고온이나 폭우, 가뭄 같은 이상기후가 지역에 따라 나타날 수 있다고 설명했어요.",
+     "sents": [
+      {
+       "en": "The Kyunghyang Shinmun reported that no snow was observed in Toronto or Ottawa in Canada last month.",
+       "ko": "경향신문은 캐나다 토론토와 오타와에서 지난달 눈이 한 번도 관측되지 않았다고 전했어요."
+      },
+      {
+       "en": "It said unusually high temperatures also appeared in Britain, the United States, Hong Kong and Taiwan.",
+       "ko": "영국과 미국, 홍콩, 대만에서도 이례적인 고온이 나타났다고 했어요."
+      },
+      {
+       "en": "The World Meteorological Organization said on the 3rd that a very strong El Nino is expected to continue from this month through February next year.",
+       "ko": "세계기상기구(WMO)는 지난 3일 이달부터 내년 2월까지 매우 강한 엘니뇨가 이어질 것으로 전망했어요."
+      },
+      {
+       "en": "It explained that, because of El Nino, abnormal weather such as heat, heavy rain or drought can appear depending on the region.",
+       "ko": "엘니뇨 때문에 고온이나 폭우, 가뭄 같은 이상기후가 지역에 따라 나타날 수 있다고 설명했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "second-highest",
+     "meaning": "역대 2위의, 두 번째로 높은",
+     "level": 1
+    },
+    {
+     "text": "records began",
+     "meaning": "기록(관측)이 시작됐다",
+     "level": 2
+    },
+    {
+     "text": "topped",
+     "meaning": "넘어섰다",
+     "level": 2
+    },
+    {
+     "text": "forecast",
+     "meaning": "예보했다, 예보",
+     "level": 2
+    },
+    {
+     "text": "above normal",
+     "meaning": "평년보다 높은",
+     "level": 2
+    },
+    {
+     "text": "halted",
+     "meaning": "중단된",
+     "level": 2
+    },
+    {
+     "text": "Record rainfall",
+     "meaning": "기록적인 강수량",
+     "level": 3
+    },
+    {
+     "text": "cancellation",
+     "meaning": "취소",
+     "level": 2
+    },
+    {
+     "text": "topping",
+     "meaning": "넘어서며",
+     "level": 2
+    },
+    {
+     "text": "unusually high",
+     "meaning": "이례적으로 높은",
+     "level": 3
+    },
+    {
+     "text": "expected to continue",
+     "meaning": "이어질 것으로 전망되는",
+     "level": 3
+    },
+    {
+     "text": "abnormal weather",
+     "meaning": "이상기후",
+     "level": 3
+    },
+    {
+     "text": "drought",
+     "meaning": "가뭄",
+     "level": 2
+    },
+    {
+     "text": "heavy rain",
+     "meaning": "폭우",
+     "level": 2
+    },
+    {
+     "text": "not limited to",
+     "meaning": "~에만 그치지 않는",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "'대설'에도 따뜻했던 제주…일 최고 24.6도 역대 2위",
+     "url": "https://www.yna.co.kr/view/AKR20261207143600056",
+     "publishedAt": "2026-12-07T17:08:14+09:00"
+    },
+    {
+     "name": "SBS",
+     "title": "[에디터픽] \"12월에 이게 맞아?\" 두 눈 의심..결국 '신기록' 세웠다",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881158",
+     "publishedAt": "2026-12-07T15:14:00+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "[날씨가 왜 이래] 겨울 실종, 한국만 아니다…세계 곳곳 12월 ‘이상고온’",
+     "url": "https://www.khan.co.kr/article/202612071624001/",
+     "publishedAt": "2026-12-07T16:24:00+09:00"
+    },
+    {
+     "name": "연합뉴스 (종합)",
+     "title": "아시아 곳곳 겨울철 이상기후 속출…日·中도 무더위·폭우(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261207059451073",
+     "publishedAt": "2026-12-07T17:01:14+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-11",
+   "topic": "교육·대학",
+   "title": "Beauty Designer Ranks Third Among Middle and High Schoolers' Dream Jobs as Electronics Engineer Enters Top 10",
+   "titleKo": "중고생 희망 직업 3위에 뷰티디자이너, 고교생 9위엔 전기·전자 연구원",
+   "summary": "Beauty designer ranked third among both middle and high school students in the Ministry of Education's career education survey. Electrical and electronics engineer and researcher newly entered ninth place among high schoolers, while doctor fell to 13th.",
+   "why": "Younger students' career preferences are shifting alongside the mood in industries such as semiconductors, which offers a reference point for college students thinking about their majors and jobs.",
+   "paragraphs": [
+    {
+     "en": "The Ministry of Education and the Korea Research Institute for Vocational Education and Training announced the results of the 2026 survey on elementary and secondary career education on the 7th. The online survey ran from June 8 to July 10 this year and covered 37,356 students, parents and teachers at 1,200 elementary, middle and high schools nationwide.",
+     "ko": "교육부와 한국직업능력연구원은 7일 '2026년 초·중등 진로교육 현황조사' 결과를 발표했어요. 올해 6월 8일부터 7월 10일까지 전국 초·중·고 1200개교의 학생, 학부모, 교원 3만7356명을 온라인으로 조사한 결과예요.",
+     "sents": [
+      {
+       "en": "The Ministry of Education and the Korea Research Institute for Vocational Education and Training announced the results of the 2026 survey on elementary and secondary career education on the 7th.",
+       "ko": "교육부와 한국직업능력연구원은 7일 '2026년 초·중등 진로교육 현황조사' 결과를 발표했어요."
+      },
+      {
+       "en": "The online survey ran from June 8 to July 10 this year and covered 37,356 students, parents and teachers at 1,200 elementary, middle and high schools nationwide.",
+       "ko": "올해 6월 8일부터 7월 10일까지 전국 초·중·고 1200개교의 학생, 학부모, 교원 3만7356명을 온라인으로 조사한 결과예요."
+      }
+     ]
+    },
+    {
+     "en": "Teacher was the top career choice among middle and high school students, as it was last year, while athlete ranked first among elementary students for the ninth straight year at 14.7 percent. Among middle school students, athlete, beauty designer (3.7 percent), nurse and doctor followed, in that order. Among high school students, nurse (6.0 percent) and beauty designer (3.4 percent) were among the top choices. Beauty designer jumped from eighth place last year to third among both middle and high school students this year.",
+     "ko": "중학생과 고등학생 희망 직업 1위는 지난해처럼 교사였고, 초등학생은 운동선수(14.7%)가 9년 연속 1위였어요. 중학생은 운동선수, 뷰티디자이너(3.7%), 간호사, 의사 순으로 뒤를 이었어요. 고등학생은 간호사(6.0%), 뷰티디자이너(3.4%) 등이 상위에 올랐어요. 뷰티디자이너는 지난해 8위에서 올해 중·고교생 모두 3위로 뛰어올랐어요.",
+     "sents": [
+      {
+       "en": "Teacher was the top career choice among middle and high school students, as it was last year, while athlete ranked first among elementary students for the ninth straight year at 14.7 percent.",
+       "ko": "중학생과 고등학생 희망 직업 1위는 지난해처럼 교사였고, 초등학생은 운동선수(14.7%)가 9년 연속 1위였어요."
+      },
+      {
+       "en": "Among middle school students, athlete, beauty designer (3.7 percent), nurse and doctor followed, in that order.",
+       "ko": "중학생은 운동선수, 뷰티디자이너(3.7%), 간호사, 의사 순으로 뒤를 이었어요."
+      },
+      {
+       "en": "Among high school students, nurse (6.0 percent) and beauty designer (3.4 percent) were among the top choices.",
+       "ko": "고등학생은 간호사(6.0%), 뷰티디자이너(3.4%) 등이 상위에 올랐어요."
+      },
+      {
+       "en": "Beauty designer jumped from eighth place last year to third among both middle and high school students this year.",
+       "ko": "뷰티디자이너는 지난해 8위에서 올해 중·고교생 모두 3위로 뛰어올랐어요."
+      }
+     ]
+    },
+    {
+     "en": "Among high school students, electrical and electronics engineer and researcher, which was outside the top 20 last year, rose to ninth. Doctor, which ranked ninth last year, fell to 13th. News reports interpreted the shifts as influenced by interest in K-beauty and the boom in the semiconductor industry. On preferred fields of study for college, students ranked engineering (13.9 percent), arts (12.8 percent) and health (11.4 percent) in that order.",
+     "ko": "고등학생 희망 직업에서는 지난해 20위권 밖이던 전기·전자공학자 및 연구원이 9위로 올랐어요. 반면 지난해 9위였던 의사는 13위로 내려갔어요. 기사들은 K뷰티에 대한 관심과 반도체 업계 호황이 영향을 준 것으로 풀이했어요. 대학 진학 때 희망 전공 계열은 공학(13.9%), 예술(12.8%), 보건(11.4%) 순이었어요.",
+     "sents": [
+      {
+       "en": "Among high school students, electrical and electronics engineer and researcher, which was outside the top 20 last year, rose to ninth.",
+       "ko": "고등학생 희망 직업에서는 지난해 20위권 밖이던 전기·전자공학자 및 연구원이 9위로 올랐어요."
+      },
+      {
+       "en": "Doctor, which ranked ninth last year, fell to 13th.",
+       "ko": "반면 지난해 9위였던 의사는 13위로 내려갔어요."
+      },
+      {
+       "en": "News reports interpreted the shifts as influenced by interest in K-beauty and the boom in the semiconductor industry.",
+       "ko": "기사들은 K뷰티에 대한 관심과 반도체 업계 호황이 영향을 준 것으로 풀이했어요."
+      },
+      {
+       "en": "On preferred fields of study for college, students ranked engineering (13.9 percent), arts (12.8 percent) and health (11.4 percent) in that order.",
+       "ko": "대학 진학 때 희망 전공 계열은 공학(13.9%), 예술(12.8%), 보건(11.4%) 순이었어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "career education",
+     "meaning": "진로교육",
+     "level": 2
+    },
+    {
+     "text": "survey",
+     "meaning": "조사",
+     "level": 1
+    },
+    {
+     "text": "nationwide",
+     "meaning": "전국의",
+     "level": 2
+    },
+    {
+     "text": "straight year",
+     "meaning": "연속",
+     "level": 2
+    },
+    {
+     "text": "ranked first",
+     "meaning": "1위를 차지했다",
+     "level": 2
+    },
+    {
+     "text": "followed",
+     "meaning": "뒤를 이었다",
+     "level": 2
+    },
+    {
+     "text": "jumped",
+     "meaning": "뛰어올랐다",
+     "level": 2
+    },
+    {
+     "text": "outside the top 20",
+     "meaning": "20위권 밖",
+     "level": 2
+    },
+    {
+     "text": "fell to",
+     "meaning": "~로 내려갔다",
+     "level": 1
+    },
+    {
+     "text": "interpreted",
+     "meaning": "풀이했다",
+     "level": 3
+    },
+    {
+     "text": "boom",
+     "meaning": "호황",
+     "level": 3
+    },
+    {
+     "text": "preferred fields of study",
+     "meaning": "희망 전공 계열",
+     "level": 2
+    },
+    {
+     "text": "elementary",
+     "meaning": "초등의",
+     "level": 1
+    },
+    {
+     "text": "in that order",
+     "meaning": "그 순서대로",
+     "level": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "한국경제",
+     "title": "의사 제치고 단숨에 9위…요즘 고교생들 꿈꾸는 직업 뭐길래",
+     "url": "https://www.hankyung.com/article/202612074482i",
+     "publishedAt": "2026-12-07T16:27:03+09:00"
+    },
+    {
+     "name": "동아일보",
+     "title": "의사도 제치고 중고생 희망 직업 3위 껑충…이 직업은?",
+     "url": "https://www.donga.com/news/Society/article/all/20261207/135156284/1",
+     "publishedAt": "2026-12-07T16:52:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-12",
+   "topic": "일자리",
+   "title": "KDI Urges Keeping the 52-Hour Workweek Cap but Lengthening the Averaging Period for Flexible Work Schedules",
+   "titleKo": "KDI, 주 52시간제 상한 유지하되 유연근무 단위기간은 늘리자",
+   "summary": "The Korea Development Institute found that, across all workplaces with 30 or more employees, the 52-hour workweek brought no clear change in employment or sales. However, regular employment fell in manufacturing, and the researchers proposed keeping the cap while lengthening the averaging period for flexible work.",
+   "why": "With debate continuing over jobs and how people work, college students about to enter the workforce may want to know how working hour rules could change.",
+   "paragraphs": [
+    {
+     "en": "The Korea Development Institute (KDI) released a report on the 7th titled \"How Should the Working Hour Cap Be Improved?\" It argues that the current cap should be kept, because the 52-hour workweek introduced in 2018 has had little effect on companies' employment and business performance.",
+     "ko": "한국개발연구원(KDI)이 7일 '근로시간 상한 규제, 어떻게 개선할까?' 보고서를 냈어요. 2018년 도입된 주 52시간제가 기업의 고용과 경영 실적에 미친 영향이 크지 않으니 현행 상한은 유지할 필요가 있다는 내용이에요.",
+     "sents": [
+      {
+       "en": "The Korea Development Institute (KDI) released a report on the 7th titled \"How Should the Working Hour Cap Be Improved?\"",
+       "ko": "한국개발연구원(KDI)이 7일 '근로시간 상한 규제, 어떻게 개선할까?' 보고서를 냈어요."
+      },
+      {
+       "en": "It argues that the current cap should be kept, because the 52-hour workweek introduced in 2018 has had little effect on companies' employment and business performance.",
+       "ko": "2018년 도입된 주 52시간제가 기업의 고용과 경영 실적에 미친 영향이 크지 않으니 현행 상한은 유지할 필요가 있다는 내용이에요."
+      }
+     ]
+    },
+    {
+     "en": "Across all workplaces with 30 or more employees, the analysis found no meaningful change in regular employment, sales or sales per worker. In the service sector, employment and performance actually appeared to improve. In manufacturing, however, regular employment at workplaces with 300 or more employees was estimated to have fallen 8.2 percent and sales 13.7 percent. At workplaces with 30 to 299 employees, regular employment dropped 6.6 percent.",
+     "ko": "분석 결과 30인 이상 사업체 전체로 보면 정규직 고용, 매출, 1인당 매출에서 의미 있는 변화는 나타나지 않았어요. 서비스업에서는 고용과 성과가 오히려 나아지는 모습이었어요. 반면 제조업에서는 300인 이상 사업체의 정규직 고용이 8.2%, 매출이 13.7% 줄어든 것으로 추산됐어요. 30~299인 사업체는 정규직 고용이 6.6% 줄었어요.",
+     "sents": [
+      {
+       "en": "Across all workplaces with 30 or more employees, the analysis found no meaningful change in regular employment, sales or sales per worker.",
+       "ko": "분석 결과 30인 이상 사업체 전체로 보면 정규직 고용, 매출, 1인당 매출에서 의미 있는 변화는 나타나지 않았어요."
+      },
+      {
+       "en": "In the service sector, employment and performance actually appeared to improve.",
+       "ko": "서비스업에서는 고용과 성과가 오히려 나아지는 모습이었어요."
+      },
+      {
+       "en": "In manufacturing, however, regular employment at workplaces with 300 or more employees was estimated to have fallen 8.2 percent and sales 13.7 percent.",
+       "ko": "반면 제조업에서는 300인 이상 사업체의 정규직 고용이 8.2%, 매출이 13.7% 줄어든 것으로 추산됐어요."
+      },
+      {
+       "en": "At workplaces with 30 to 299 employees, regular employment dropped 6.6 percent.",
+       "ko": "30~299인 사업체는 정규직 고용이 6.6% 줄었어요."
+      }
+     ]
+    },
+    {
+     "en": "Kim Min-seop, the research fellow who wrote the report, explained that many manufacturers face irregular workloads and have difficulty adjusting staffing and working hours. He said the cap was therefore likely to have led to reduced labor input and output. He added the caveat that factors such as business conditions, minimum wage increases and COVID-19 may also be reflected in the results. The report proposed lengthening the averaging period of the flexible work arrangement known as the elastic working hours system. South Korea's period is two weeks by default and up to six months. Germany's is 24 weeks by default, and 10 countries including Germany are known to allow up to one year.",
+     "ko": "보고서를 쓴 김민섭 연구위원은 제조업은 일감이 불규칙하고 인력과 근로시간을 조정하기 어려운 곳이 많다고 설명했어요. 그래서 상한 규제가 노동 투입과 생산량 감소로 이어졌을 가능성이 크다는 거예요. 다만 업황, 최저임금 인상, 코로나19 같은 요인이 함께 반영됐을 수 있다고도 전제했어요. 보고서는 유연근무제인 탄력적 근로시간제의 단위기간을 늘리자고 제안했어요. 한국은 기본 2주에 최대 6개월이에요. 독일은 기본 24주, 독일 등 10개국은 최대 1년으로 알려졌어요.",
+     "sents": [
+      {
+       "en": "Kim Min-seop, the research fellow who wrote the report, explained that many manufacturers face irregular workloads and have difficulty adjusting staffing and working hours.",
+       "ko": "보고서를 쓴 김민섭 연구위원은 제조업은 일감이 불규칙하고 인력과 근로시간을 조정하기 어려운 곳이 많다고 설명했어요."
+      },
+      {
+       "en": "He said the cap was therefore likely to have led to reduced labor input and output.",
+       "ko": "그래서 상한 규제가 노동 투입과 생산량 감소로 이어졌을 가능성이 크다는 거예요."
+      },
+      {
+       "en": "He added the caveat that factors such as business conditions, minimum wage increases and COVID-19 may also be reflected in the results.",
+       "ko": "다만 업황, 최저임금 인상, 코로나19 같은 요인이 함께 반영됐을 수 있다고도 전제했어요."
+      },
+      {
+       "en": "The report proposed lengthening the averaging period of the flexible work arrangement known as the elastic working hours system.",
+       "ko": "보고서는 유연근무제인 탄력적 근로시간제의 단위기간을 늘리자고 제안했어요."
+      },
+      {
+       "en": "South Korea's period is two weeks by default and up to six months.",
+       "ko": "한국은 기본 2주에 최대 6개월이에요."
+      },
+      {
+       "en": "Germany's is 24 weeks by default, and 10 countries including Germany are known to allow up to one year.",
+       "ko": "독일은 기본 24주, 독일 등 10개국은 최대 1년으로 알려졌어요."
+      }
+     ]
+    },
+    {
+     "en": "The announcement came as the government and ruling party discuss allowing exceptions to the 52-hour week for high-income research jobs in so-called mega special zones. Kim said the study did not address such exceptions. He said its aim was to adjust when people work while keeping total annual working hours unchanged.",
+     "ko": "이번 발표는 정부·여당이 이른바 메가특구의 고소득 연구직종에 주 52시간 예외를 허용하는 방안을 논의하는 시기에 나왔어요. 김 연구위원은 이번 연구가 그 예외를 다룬 것은 아니라고 밝혔어요. 연간 근로시간 총량은 유지하면서 일하는 시기를 조정하자는 취지라고 했어요.",
+     "sents": [
+      {
+       "en": "The announcement came as the government and ruling party discuss allowing exceptions to the 52-hour week for high-income research jobs in so-called mega special zones.",
+       "ko": "이번 발표는 정부·여당이 이른바 메가특구의 고소득 연구직종에 주 52시간 예외를 허용하는 방안을 논의하는 시기에 나왔어요."
+      },
+      {
+       "en": "Kim said the study did not address such exceptions.",
+       "ko": "김 연구위원은 이번 연구가 그 예외를 다룬 것은 아니라고 밝혔어요."
+      },
+      {
+       "en": "He said its aim was to adjust when people work while keeping total annual working hours unchanged.",
+       "ko": "연간 근로시간 총량은 유지하면서 일하는 시기를 조정하자는 취지라고 했어요."
+      }
+     ]
+    },
+    {
+     "en": "Counterarguments also emerged. Kim Yu-seon, head of the Korea Labor and Society Institute, pointed out that business conditions and automation, rather than the cap, are the main causes of the decline in manufacturing jobs. He also voiced concern that a longer averaging period could force workers to endure long hours when work piles up.",
+     "ko": "반론도 나왔어요. 김유선 한국노동사회연구소 이사장은 제조업 고용 감소의 주된 요인이 상한제보다 업황과 자동화라고 지적했어요. 또 단위기간을 늘리면 일감이 몰리는 시기에 노동자가 장시간 노동을 감당해야 할 수 있다고 우려했어요.",
+     "sents": [
+      {
+       "en": "Counterarguments also emerged.",
+       "ko": "반론도 나왔어요."
+      },
+      {
+       "en": "Kim Yu-seon, head of the Korea Labor and Society Institute, pointed out that business conditions and automation, rather than the cap, are the main causes of the decline in manufacturing jobs.",
+       "ko": "김유선 한국노동사회연구소 이사장은 제조업 고용 감소의 주된 요인이 상한제보다 업황과 자동화라고 지적했어요."
+      },
+      {
+       "en": "He also voiced concern that a longer averaging period could force workers to endure long hours when work piles up.",
+       "ko": "또 단위기간을 늘리면 일감이 몰리는 시기에 노동자가 장시간 노동을 감당해야 할 수 있다고 우려했어요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "Working Hour Cap",
+     "meaning": "근로시간 상한",
+     "level": 3
+    },
+    {
+     "text": "regular employment",
+     "meaning": "정규직 고용",
+     "level": 3
+    },
+    {
+     "text": "manufacturing",
+     "meaning": "제조업",
+     "level": 2
+    },
+    {
+     "text": "estimated",
+     "meaning": "추산됐다",
+     "level": 3
+    },
+    {
+     "text": "workloads",
+     "meaning": "일감, 업무량",
+     "level": 2
+    },
+    {
+     "text": "labor input",
+     "meaning": "노동 투입",
+     "level": 3
+    },
+    {
+     "text": "caveat",
+     "meaning": "전제, 단서",
+     "level": 3
+    },
+    {
+     "text": "minimum wage",
+     "meaning": "최저임금",
+     "level": 2
+    },
+    {
+     "text": "averaging period",
+     "meaning": "단위기간",
+     "level": 4
+    },
+    {
+     "text": "elastic working hours",
+     "meaning": "탄력적 근로시간",
+     "level": 4
+    },
+    {
+     "text": "ruling party",
+     "meaning": "여당",
+     "level": 2
+    },
+    {
+     "text": "exceptions",
+     "meaning": "예외",
+     "level": 2
+    },
+    {
+     "text": "Counterarguments",
+     "meaning": "반론",
+     "level": 3
+    },
+    {
+     "text": "automation",
+     "meaning": "자동화",
+     "level": 2
+    },
+    {
+     "text": "voiced concern",
+     "meaning": "우려를 나타냈다",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "SBS",
+     "title": "KDI \"주 52시간제 기업 활동 영향 미미…상한 유지해야\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881138",
+     "publishedAt": "2026-12-07T14:28:00+09:00"
+    },
+    {
+     "name": "경향신문",
+     "title": "KDI “주 52시간제 도입 후 300인 이상 제조업 고용 줄어”",
+     "url": "https://www.khan.co.kr/article/202612071707011/",
+     "publishedAt": "2026-12-07T17:07:01+09:00"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-07-pm-13",
+   "topic": "생활",
+   "title": "Korea Plans 16.4 Trillion Won in Airport Investment Over Five Years, Leaves Incheon Phase 5 Timing Open",
+   "titleKo": "정부, 5년간 공항에 16조4천억 투입 계획…인천공항 5단계 확장은 시기 검토",
+   "summary": "The Ministry of Land, Infrastructure and Transport unveiled a draft seventh comprehensive airport development plan that would spend 16.4 trillion won on airports through 2030. It calls for a full overhaul of Incheon Airport's Terminal 1 and a review of the timing of the fifth-phase expansion.",
+   "why": "The plan sets the direction for airport facilities and routes tied to college students' travel, such as trips abroad, exchange programs and use of regional airports.",
+   "paragraphs": [
+    {
+     "en": "The Ministry of Land, Infrastructure and Transport held a public hearing on the 7th and unveiled a draft of the seventh comprehensive airport development plan for 2026 to 2030. It estimated that a total of 16.4 trillion won will be needed over five years, about 1.9 times the 8.7 trillion won in the previous sixth plan. Of that, 12.8 trillion won is expected to go to new airports such as Gadeokdo, Daegu-Gyeongbuk and Saemangeum, and 3.6 trillion won to expanding and maintaining existing airports.",
+     "ko": "국토교통부는 7일 공청회를 열고 제7차 공항개발 종합계획(2026~2030년)안을 공개했어요. 5년간 총 16조4천억원이 들 것으로 추산했는데, 직전 6차 계획의 8조7천억원보다 약 1.9배 많아요. 가덕도·대구경북·새만금 등 신공항 건설에 12조8천억원, 기존 공항 시설 확장과 유지관리에 3조6천억원이 쓰일 전망이에요.",
+     "sents": [
+      {
+       "en": "The Ministry of Land, Infrastructure and Transport held a public hearing on the 7th and unveiled a draft of the seventh comprehensive airport development plan for 2026 to 2030.",
+       "ko": "국토교통부는 7일 공청회를 열고 제7차 공항개발 종합계획(2026~2030년)안을 공개했어요."
+      },
+      {
+       "en": "It estimated that a total of 16.4 trillion won will be needed over five years, about 1.9 times the 8.7 trillion won in the previous sixth plan.",
+       "ko": "5년간 총 16조4천억원이 들 것으로 추산했는데, 직전 6차 계획의 8조7천억원보다 약 1.9배 많아요."
+      },
+      {
+       "en": "Of that, 12.8 trillion won is expected to go to new airports such as Gadeokdo, Daegu-Gyeongbuk and Saemangeum, and 3.6 trillion won to expanding and maintaining existing airports.",
+       "ko": "가덕도·대구경북·새만금 등 신공항 건설에 12조8천억원, 기존 공항 시설 확장과 유지관리에 3조6천억원이 쓰일 전망이에요."
+      }
+     ]
+    },
+    {
+     "en": "At Incheon International Airport, the plan calls for a full overhaul of Terminal 1, which opened in 2000. As of last year, 95 percent of its mechanical facilities had passed their service life, and aging pipes cause about 10 leaks each year, signs of deterioration. The plan also includes diversifying transfer routes and gradually raising slots, the number of takeoffs and landings allowed per hour.",
+     "ko": "인천공항에서는 2000년 문을 연 제1여객터미널을 전면 개선하기로 했어요. 지난해 기준 기계시설의 95%가 내구연한을 넘겼고, 낡은 배관에서는 매년 10여 건의 누수가 나는 등 노후화가 진행됐다고 해요. 계획에는 환승 노선을 다양하게 만들고 시간당 이착륙 허용 횟수인 슬롯을 단계적으로 늘리는 방안도 담겼어요.",
+     "sents": [
+      {
+       "en": "At Incheon International Airport, the plan calls for a full overhaul of Terminal 1, which opened in 2000.",
+       "ko": "인천공항에서는 2000년 문을 연 제1여객터미널을 전면 개선하기로 했어요."
+      },
+      {
+       "en": "As of last year, 95 percent of its mechanical facilities had passed their service life, and aging pipes cause about 10 leaks each year, signs of deterioration.",
+       "ko": "지난해 기준 기계시설의 95%가 내구연한을 넘겼고, 낡은 배관에서는 매년 10여 건의 누수가 나는 등 노후화가 진행됐다고 해요."
+      },
+      {
+       "en": "The plan also includes diversifying transfer routes and gradually raising slots, the number of takeoffs and landings allowed per hour.",
+       "ko": "계획에는 환승 노선을 다양하게 만들고 시간당 이착륙 허용 횟수인 슬롯을 단계적으로 늘리는 방안도 담겼어요."
+      }
+     ]
+    },
+    {
+     "en": "The fifth-phase expansion, which would build a fifth runway and a third passenger terminal, was not reflected in the draft. The ministry said only that it would review the timing after weighing growth in air travel demand and whether the capital region's airspace, air traffic control and air routes can accommodate it. According to Incheon International Airport Corp., the total project cost is 6 trillion won, and once completed, annual passenger capacity would rise from 106 million to 131 million. The corporation expects the airport to reach saturation around 2033, but forecasts also suggested that regional airport revitalization could push that back to 2038.",
+     "ko": "제5활주로와 제3여객터미널을 짓는 5단계 확장사업은 이번 계획안에 반영되지 않았어요. 항공 수요 증가 추이와 수도권 공역·관제·항공로 수용 가능성을 따져 시기를 검토하겠다고만 했어요. 인천공항공사에 따르면 총사업비는 6조원이고, 완료되면 연간 여객 수용 능력이 1억600만명에서 1억3천100만명으로 늘어요. 공사는 인천공항이 2033년쯤 포화될 것으로 보고 있지만, 지방공항 활성화로 2038년까지 늦춰질 수 있다는 전망도 나왔어요.",
+     "sents": [
+      {
+       "en": "The fifth-phase expansion, which would build a fifth runway and a third passenger terminal, was not reflected in the draft.",
+       "ko": "제5활주로와 제3여객터미널을 짓는 5단계 확장사업은 이번 계획안에 반영되지 않았어요."
+      },
+      {
+       "en": "The ministry said only that it would review the timing after weighing growth in air travel demand and whether the capital region's airspace, air traffic control and air routes can accommodate it.",
+       "ko": "항공 수요 증가 추이와 수도권 공역·관제·항공로 수용 가능성을 따져 시기를 검토하겠다고만 했어요."
+      },
+      {
+       "en": "According to Incheon International Airport Corp., the total project cost is 6 trillion won, and once completed, annual passenger capacity would rise from 106 million to 131 million.",
+       "ko": "인천공항공사에 따르면 총사업비는 6조원이고, 완료되면 연간 여객 수용 능력이 1억600만명에서 1억3천100만명으로 늘어요."
+      },
+      {
+       "en": "The corporation expects the airport to reach saturation around 2033, but forecasts also suggested that regional airport revitalization could push that back to 2038.",
+       "ko": "공사는 인천공항이 2033년쯤 포화될 것으로 보고 있지만, 지방공항 활성화로 2038년까지 늦춰질 수 있다는 전망도 나왔어요."
+      }
+     ]
+    },
+    {
+     "en": "Civic groups in Incheon objected immediately. They demanded that the grounds for the air travel demand forecasts be disclosed and that the fifth phase be put into the plan. They also argued that, since building an airport usually takes eight to 10 years, delaying investment could create safety problems. Incheon International Airport Corp. also plans to ask for the fifth phase to be included during the consultation process.",
+     "ko": "인천 지역 시민단체들은 곧바로 반발했어요. 항공 수요 예측의 근거를 공개하고 5단계 사업을 계획에 넣으라고 요구했어요. 또 공항 건설에 통상 8~10년이 걸리는 만큼 투자를 미루면 안전 문제가 생길 수 있다고 주장했어요. 인천공항공사도 의견 수렴 과정에서 5단계 반영을 건의할 방침이에요.",
+     "sents": [
+      {
+       "en": "Civic groups in Incheon objected immediately.",
+       "ko": "인천 지역 시민단체들은 곧바로 반발했어요."
+      },
+      {
+       "en": "They demanded that the grounds for the air travel demand forecasts be disclosed and that the fifth phase be put into the plan.",
+       "ko": "항공 수요 예측의 근거를 공개하고 5단계 사업을 계획에 넣으라고 요구했어요."
+      },
+      {
+       "en": "They also argued that, since building an airport usually takes eight to 10 years, delaying investment could create safety problems.",
+       "ko": "또 공항 건설에 통상 8~10년이 걸리는 만큼 투자를 미루면 안전 문제가 생길 수 있다고 주장했어요."
+      },
+      {
+       "en": "Incheon International Airport Corp. also plans to ask for the fifth phase to be included during the consultation process.",
+       "ko": "인천공항공사도 의견 수렴 과정에서 5단계 반영을 건의할 방침이에요."
+      }
+     ]
+    },
+    {
+     "en": "Elsewhere in the plan, Gadeokdo New Airport is targeted to open in 2035. Domestic flights from Gwangju Airport will move to Muan Airport when the second phase of the Honam high-speed railway opens. Cheongju Airport will push to begin construction of a civilian-only runway by 2030. After revising the draft to reflect opinions from the hearing, the ministry plans to finalize and announce it within the year.",
+     "ko": "이 밖에 가덕도신공항은 2035년 개항을 목표로 해요. 광주공항 국내선은 호남고속철도 2단계 개통 시기에 맞춰 무안공항으로 옮겨요. 청주공항은 2030년까지 민간 전용 활주로 착공을 추진해요. 국토부는 공청회 의견을 반영해 계획안을 보완한 뒤 연내에 확정·고시할 예정이에요.",
+     "sents": [
+      {
+       "en": "Elsewhere in the plan, Gadeokdo New Airport is targeted to open in 2035.",
+       "ko": "이 밖에 가덕도신공항은 2035년 개항을 목표로 해요."
+      },
+      {
+       "en": "Domestic flights from Gwangju Airport will move to Muan Airport when the second phase of the Honam high-speed railway opens.",
+       "ko": "광주공항 국내선은 호남고속철도 2단계 개통 시기에 맞춰 무안공항으로 옮겨요."
+      },
+      {
+       "en": "Cheongju Airport will push to begin construction of a civilian-only runway by 2030.",
+       "ko": "청주공항은 2030년까지 민간 전용 활주로 착공을 추진해요."
+      },
+      {
+       "en": "After revising the draft to reflect opinions from the hearing, the ministry plans to finalize and announce it within the year.",
+       "ko": "국토부는 공청회 의견을 반영해 계획안을 보완한 뒤 연내에 확정·고시할 예정이에요."
+      }
+     ]
+    }
+   ],
+   "glosses": [
+    {
+     "text": "public hearing",
+     "meaning": "공청회",
+     "level": 3
+    },
+    {
+     "text": "unveiled",
+     "meaning": "공개했다",
+     "level": 3
+    },
+    {
+     "text": "comprehensive",
+     "meaning": "종합적인",
+     "level": 2
+    },
+    {
+     "text": "estimated",
+     "meaning": "추산했다",
+     "level": 3
+    },
+    {
+     "text": "maintaining",
+     "meaning": "유지관리",
+     "level": 2
+    },
+    {
+     "text": "overhaul",
+     "meaning": "전면 개선",
+     "level": 3
+    },
+    {
+     "text": "service life",
+     "meaning": "내구연한",
+     "level": 4
+    },
+    {
+     "text": "deterioration",
+     "meaning": "노후화",
+     "level": 3
+    },
+    {
+     "text": "slots",
+     "meaning": "(시간당 이착륙) 슬롯",
+     "level": 3
+    },
+    {
+     "text": "accommodate",
+     "meaning": "수용하다",
+     "level": 3
+    },
+    {
+     "text": "saturation",
+     "meaning": "포화",
+     "level": 3
+    },
+    {
+     "text": "Civic groups",
+     "meaning": "시민단체",
+     "level": 2
+    },
+    {
+     "text": "objected",
+     "meaning": "반발했다",
+     "level": 3
+    },
+    {
+     "text": "disclosed",
+     "meaning": "공개되다",
+     "level": 3
+    },
+    {
+     "text": "finalize",
+     "meaning": "확정하다",
+     "level": 3
+    }
+   ],
+   "sources": [
+    {
+     "name": "연합뉴스",
+     "title": "공항에 5년간 16조4천억원 투자…인천공항 5단계 확장 검토(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261207100251003",
+     "publishedAt": "2026-12-07T17:10:21+09:00"
+    },
+    {
+     "name": "연합뉴스",
+     "title": "'연간 1억3천100만명 수용' 인천공항 5단계 확장사업 적기는",
+     "url": "https://www.yna.co.kr/view/AKR20261207140800065",
+     "publishedAt": "2026-12-07T17:00:45+09:00"
+    },
+    {
+     "name": "매일경제",
+     "title": "인천공항 낡은 1터미널 전면 리모델링...5단계 확장은 검토 후 추진",
+     "url": "https://www.mk.co.kr/news/business/12227887",
+     "publishedAt": "2026-12-07T16:19:38+09:00"
+    }
+   ]
+  }
+ ]
+}
